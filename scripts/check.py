@@ -40,9 +40,10 @@ def md_links(text):
 
 
 def status(url):
+    clean = url.split("#")[0]
     for method in ("HEAD", "GET"):
         try:
-            req = urllib.request.Request(url, headers=UA, method=method)
+            req = urllib.request.Request(clean, headers=UA, method=method)
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.status
         except urllib.error.HTTPError as e:
