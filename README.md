@@ -62,7 +62,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/tiktok-shop-seller-store-scraper`](https://apify.com/studio001/tiktok-shop-seller-store-scraper) | Audit a TikTok Shop seller storefront: shop sold count, followers, rating and the full product catalog. | $2.50 Free / $1.80 Gold per 1K (event: TikTok Shop store product scraped) | Live |
 | [`studio001/oliveyoung-global-kr-beauty-api`](https://apify.com/studio001/oliveyoung-global-kr-beauty-api) | Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings. | $2.50 Free / $1.80 Gold per 1K (event: OliveYoung product or keyword extracted) | Live |
 | [`studio001/coupang-search-detail-pro-api`](https://apify.com/studio001/coupang-search-detail-pro-api) | Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag. | $2.00 Free / $1.40 Gold per 1K (event: Coupang search product scraped) | Live |
-| [`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api) | Search Shopify App Store apps, pricing plans, Built for Shopify badges, developer metadata and merchant reviews. | $1.50 / 1K at Gold (announced, launching tonight) | Launching |
+| [`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api) | Search Shopify App Store apps, pricing plans, Built for Shopify badges, developer metadata and merchant reviews. | $2.20 Free / $1.50 Gold per 1K (event: Shopify app record extracted) | Live |
 
 ### Watch competitors: ads, traffic, AI-search presence, demand
 
@@ -79,14 +79,14 @@ It returns the input schema and the charged events. Reading Actor details costs 
 |---|---|---|---|
 | [`studio001/b2b-email-finder-smtp-mx-verifier`](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier) | Verify B2B email deliverability with MX, SMTP and DNS (SPF/DMARC) checks. | $0.75 Free / $0.49 Gold per 1K (event: Verified deliverable email) | Live |
 | [`studio001/ats-jobs-direct-api`](https://apify.com/studio001/ats-jobs-direct-api) | Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals. | $2.00 Free / $1.20 Gold per 1K (event: ATS job posting extracted) | Live |
-| [`studio001/website-tech-stack-whois-profiler`](https://apify.com/studio001/website-tech-stack-whois-profiler) | Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness. | $2.00 / 1K at Gold (announced, launching tonight) | Launching |
-| [`studio001/ycombinator-companies-founders-api`](https://apify.com/studio001/ycombinator-companies-founders-api) | Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles. | $1.50–$2.50 / 1K at Gold (announced, launching tonight) | Launching |
+| [`studio001/website-tech-stack-whois-profiler`](https://apify.com/studio001/website-tech-stack-whois-profiler) | Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness. | $3.00 Free / $2.00 Gold per 1K (event: Website domain profiled) | Live |
+| [`studio001/ycombinator-companies-founders-api`](https://apify.com/studio001/ycombinator-companies-founders-api) | Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles. | $2.00 Free / $1.50 Gold per 1K (event: YC company extracted (catalog)) | Live |
 
 ### Track SEC filings, insider trades and financial disclosures
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
-| [`studio001/sec-edgar-filings-insider-api`](https://apify.com/studio001/sec-edgar-filings-insider-api) | Pull official SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider trading XML and US-GAAP XBRL key financials by ticker or CIK. | $1.80–$2.50 / 1K at Gold (announced, launching tomorrow) | Launching |
+| [`studio001/sec-edgar-filings-insider-api`](https://apify.com/studio001/sec-edgar-filings-insider-api) | Pull official SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider trading XML and US-GAAP XBRL key financials by ticker or CIK. | $2.50 Free / $1.80 Gold per 1K (event: SEC EDGAR filing extracted) | Live |
 
 ### Turn video, newsletters and social posts into text for AI and RAG
 
@@ -96,7 +96,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/instagram-reels-ai-transcript-hook-extractor`](https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor) | Transcribe public Instagram Reels and extract the opening 3-second hook. | $5.00 Free / $3.80 Gold per 1K (event: Reel transcribed) | Live |
 | [`studio001/youtube-channel-search-pro-api`](https://apify.com/studio001/youtube-channel-search-pro-api) | Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds. | $2.50 Free / $1.50 Gold per 1K (event: YouTube channel discovered or resolved) | Live |
 | [`studio001/naver-blog-cafe-pro-scraper`](https://apify.com/studio001/naver-blog-cafe-pro-scraper) | Collect Korean Naver Blog and Naver Cafe posts by keyword, with comments. | $2.00 Free / $1.40 Gold per 1K (event: Naver Blog/Cafe post extracted) | Live |
-| [`studio001/substack-newsletters-rag-api`](https://apify.com/studio001/substack-newsletters-rag-api) | Extract Substack newsletter posts (custom domains or *.substack.com) into clean denoised RAG Markdown with engagement stats. | $1.50 / 1K at Gold (announced, launching tonight) | Launching |
+| [`studio001/substack-newsletters-rag-api`](https://apify.com/studio001/substack-newsletters-rag-api) | Extract Substack newsletter posts (custom domains or *.substack.com) into clean denoised RAG Markdown with engagement stats. | $2.20 Free / $1.50 Gold per 1K (event: Substack post extracted) | Live |
 
 ### Monitor hotel prices across booking sites
 
@@ -104,7 +104,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 |---|---|---|---|
 | [`studio001/google-hotels-multi-ota-monitor`](https://apify.com/studio001/google-hotels-multi-ota-monitor) | Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. | $3.00 Free / $2.00 Gold per 1K (event: Hotel item scraped) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-01T08:03:04Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-01T14:25:50Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Agent skill
