@@ -1,9 +1,10 @@
 # Studio 001 agent tools
 
-One MCP server URL that pins all 16 Studio 001 Actors on Apify into a single tool list, so an AI agent
+One MCP server URL that pins all 21 Studio 001 Actors on Apify into a single tool list, so an AI agent
 can call them directly without browsing a store. TikTok Shop products, best sellers and seller stores;
-Google Ads Transparency; Similarweb traffic; AI-search (AI Overviews, Perplexity, ChatGPT) visibility;
-B2B email verification; ATS job boards; YouTube and Instagram transcripts; Korean e-commerce; Google Hotels.
+Shopify App Store; Y Combinator startups & founders; SEC EDGAR filings & Form 4; website tech stack & WHOIS;
+Substack newsletters RAG; Google Ads Transparency; Similarweb traffic; AI-search visibility; B2B email
+verification; ATS job boards; YouTube and Instagram transcripts; Korean e-commerce; Google Hotels.
 
 Every Actor is pay-per-event on Apify: you pay per delivered item at the price shown on its Store page,
 and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and current prices live at
@@ -17,7 +18,7 @@ and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and cur
 ## The pinned URL
 
 ```
-https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor
+https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api
 ```
 
 Streamable HTTP. Authenticate with `Authorization: Bearer <your Apify API token>`, or let your client
@@ -56,44 +57,54 @@ It returns the input schema and the charged events. Reading Actor details costs 
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
-| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api) | Pull TikTok Shop US products by category, keyword, store or product URL, with SKUs, sold counts, ratings, reviews and seller metrics. | $3.00 Free / $2.40 Gold per 1K · per TikTok Shop listing product scraped | Live |
-| [`studio001/tiktok-shop-best-sellers-scraper`](https://apify.com/studio001/tiktok-shop-best-sellers-scraper) | Rank TikTok Shop US best sellers per category or keyword, with estimated GMV, discount and a sales-velocity tier. | $2.50 Free / $1.80 Gold per 1K · per TikTok Shop best seller product ranked | Live |
-| [`studio001/tiktok-shop-seller-store-scraper`](https://apify.com/studio001/tiktok-shop-seller-store-scraper) | Audit a TikTok Shop seller storefront: shop sold count, followers, rating and the full product catalog. | $2.50 Free / $1.80 Gold per 1K · per TikTok Shop store product scraped | Live |
-| [`studio001/oliveyoung-global-kr-beauty-api`](https://apify.com/studio001/oliveyoung-global-kr-beauty-api) | Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings. | $2.50 Free / $1.80 Gold per 1K · per OliveYoung product or keyword extracted | Live |
-| [`studio001/coupang-search-detail-pro-api`](https://apify.com/studio001/coupang-search-detail-pro-api) | Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag. | $2.00 Free / $1.40 Gold per 1K · per Coupang search product scraped | Live |
+| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api) | Pull TikTok Shop US products by category, keyword, store or product URL, with SKUs, sold counts, ratings, reviews and seller metrics. | $3.00 Free / $2.40 Gold per 1K (event: TikTok Shop listing product scraped) | Live |
+| [`studio001/tiktok-shop-best-sellers-scraper`](https://apify.com/studio001/tiktok-shop-best-sellers-scraper) | Rank TikTok Shop US best sellers per category or keyword, with estimated GMV, discount and a sales-velocity tier. | $2.50 Free / $1.80 Gold per 1K (event: TikTok Shop best seller product ranked) | Live |
+| [`studio001/tiktok-shop-seller-store-scraper`](https://apify.com/studio001/tiktok-shop-seller-store-scraper) | Audit a TikTok Shop seller storefront: shop sold count, followers, rating and the full product catalog. | $2.50 Free / $1.80 Gold per 1K (event: TikTok Shop store product scraped) | Live |
+| [`studio001/oliveyoung-global-kr-beauty-api`](https://apify.com/studio001/oliveyoung-global-kr-beauty-api) | Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings. | $2.50 Free / $1.80 Gold per 1K (event: OliveYoung product or keyword extracted) | Live |
+| [`studio001/coupang-search-detail-pro-api`](https://apify.com/studio001/coupang-search-detail-pro-api) | Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag. | $2.00 Free / $1.40 Gold per 1K (event: Coupang search product scraped) | Live |
+| [`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api) | Search Shopify App Store apps, pricing plans, Built for Shopify badges, developer metadata and merchant reviews. | $1.50 / 1K at Gold (announced, launching tonight) | Launching |
 
 ### Watch competitors: ads, traffic, AI-search presence, demand
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
-| [`studio001/google-ads-transparency-direct-rpc`](https://apify.com/studio001/google-ads-transparency-direct-rpc) | List an advertiser's search, image and video ads from the Google Ads Transparency Center. | $1.00 Free / $0.70 Gold per 1K · per Ad creative scraped | Live |
-| [`studio001/similarweb-traffic-channel-intel-api`](https://apify.com/studio001/similarweb-traffic-channel-intel-api) | Get a domain's traffic estimate, channel mix, top keywords and competitors from public Similarweb pages. | $12.00 Free / $9.00 Gold per 1K · per Similarweb domain analyzed | Live |
-| [`studio001/ai-search-aeo-brand-monitor`](https://apify.com/studio001/ai-search-aeo-brand-monitor) | Check whether a brand shows up in Google AI Overviews, Perplexity and ChatGPT answers for your queries. | $25.00 Free / $18.00 Gold per 1K · per Google AI Overview query checked | Live |
+| [`studio001/google-ads-transparency-direct-rpc`](https://apify.com/studio001/google-ads-transparency-direct-rpc) | List an advertiser's search, image and video ads from the Google Ads Transparency Center. | $1.00 Free / $0.70 Gold per 1K (event: Ad creative scraped) | Live |
+| [`studio001/similarweb-traffic-channel-intel-api`](https://apify.com/studio001/similarweb-traffic-channel-intel-api) | Get a domain's traffic estimate, channel mix, top keywords and competitors from public Similarweb pages. | $12.00 Free / $9.00 Gold per 1K (event: Similarweb domain analyzed) | Live |
+| [`studio001/ai-search-aeo-brand-monitor`](https://apify.com/studio001/ai-search-aeo-brand-monitor) | Check whether a brand shows up in Google AI Overviews, Perplexity and ChatGPT answers for your queries. | $25.00 Free / $18.00 Gold per 1K (event: Google AI Overview query checked) | Live |
 | [`studio001/google-trends-keyword-intel-api`](https://apify.com/studio001/google-trends-keyword-intel-api) | Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords. | $2.50 / 1K at Gold (announced, not live yet) | Launching |
 
 ### Build and verify B2B lead lists
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
-| [`studio001/b2b-email-finder-smtp-mx-verifier`](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier) | Verify B2B email deliverability with MX, SMTP and DNS (SPF/DMARC) checks. | $0.75 Free / $0.49 Gold per 1K · per Verified deliverable email | Live |
-| [`studio001/ats-jobs-direct-api`](https://apify.com/studio001/ats-jobs-direct-api) | Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals. | $2.00 Free / $1.20 Gold per 1K · per ATS job posting extracted | Live |
+| [`studio001/b2b-email-finder-smtp-mx-verifier`](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier) | Verify B2B email deliverability with MX, SMTP and DNS (SPF/DMARC) checks. | $0.75 Free / $0.49 Gold per 1K (event: Verified deliverable email) | Live |
+| [`studio001/ats-jobs-direct-api`](https://apify.com/studio001/ats-jobs-direct-api) | Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals. | $2.00 Free / $1.20 Gold per 1K (event: ATS job posting extracted) | Live |
+| [`studio001/website-tech-stack-whois-profiler`](https://apify.com/studio001/website-tech-stack-whois-profiler) | Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness. | $2.00 / 1K at Gold (announced, launching tonight) | Launching |
+| [`studio001/ycombinator-companies-founders-api`](https://apify.com/studio001/ycombinator-companies-founders-api) | Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles. | $1.50–$2.50 / 1K at Gold (announced, launching tonight) | Launching |
 
-### Turn video and social posts into text for AI and RAG
+### Track SEC filings, insider trades and financial disclosures
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
-| [`studio001/youtube-transcript-chapters-pro-api`](https://apify.com/studio001/youtube-transcript-chapters-pro-api) | Turn YouTube videos into transcripts with chapters (plain text, SRT, VTT, chapter markdown) for RAG. | $2.00 Free / $1.20 Gold per 1K · per Transcript extracted | Live |
-| [`studio001/instagram-reels-ai-transcript-hook-extractor`](https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor) | Transcribe public Instagram Reels and extract the opening 3-second hook. | $5.00 Free / $3.80 Gold per 1K · per Reel transcribed | Live |
-| [`studio001/youtube-channel-search-pro-api`](https://apify.com/studio001/youtube-channel-search-pro-api) | Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds. | $2.50 Free / $1.50 Gold per 1K · per YouTube channel discovered or resolved | Live |
-| [`studio001/naver-blog-cafe-pro-scraper`](https://apify.com/studio001/naver-blog-cafe-pro-scraper) | Collect Korean Naver Blog and Naver Cafe posts by keyword, with comments. | $2.00 Free / $1.40 Gold per 1K · per Naver Blog/Cafe post extracted | Live |
+| [`studio001/sec-edgar-filings-insider-api`](https://apify.com/studio001/sec-edgar-filings-insider-api) | Pull official SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider trading XML and US-GAAP XBRL key financials by ticker or CIK. | $1.80–$2.50 / 1K at Gold (announced, launching tomorrow) | Launching |
+
+### Turn video, newsletters and social posts into text for AI and RAG
+
+| Actor | What it does | Main price (Free / Gold tier) | Status |
+|---|---|---|---|
+| [`studio001/youtube-transcript-chapters-pro-api`](https://apify.com/studio001/youtube-transcript-chapters-pro-api) | Turn YouTube videos into transcripts with chapters (plain text, SRT, VTT, chapter markdown) for RAG. | $2.00 Free / $1.20 Gold per 1K (event: Transcript extracted) | Live |
+| [`studio001/instagram-reels-ai-transcript-hook-extractor`](https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor) | Transcribe public Instagram Reels and extract the opening 3-second hook. | $5.00 Free / $3.80 Gold per 1K (event: Reel transcribed) | Live |
+| [`studio001/youtube-channel-search-pro-api`](https://apify.com/studio001/youtube-channel-search-pro-api) | Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds. | $2.50 Free / $1.50 Gold per 1K (event: YouTube channel discovered or resolved) | Live |
+| [`studio001/naver-blog-cafe-pro-scraper`](https://apify.com/studio001/naver-blog-cafe-pro-scraper) | Collect Korean Naver Blog and Naver Cafe posts by keyword, with comments. | $2.00 Free / $1.40 Gold per 1K (event: Naver Blog/Cafe post extracted) | Live |
+| [`studio001/substack-newsletters-rag-api`](https://apify.com/studio001/substack-newsletters-rag-api) | Extract Substack newsletter posts (custom domains or *.substack.com) into clean denoised RAG Markdown with engagement stats. | $1.50 / 1K at Gold (announced, launching tonight) | Launching |
 
 ### Monitor hotel prices across booking sites
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
-| [`studio001/google-hotels-multi-ota-monitor`](https://apify.com/studio001/google-hotels-multi-ota-monitor) | Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. | $3.00 Free / $2.00 Gold per 1K · per Hotel item scraped | Live |
+| [`studio001/google-hotels-multi-ota-monitor`](https://apify.com/studio001/google-hotels-multi-ota-monitor) | Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. | $3.00 Free / $2.00 Gold per 1K (event: Hotel item scraped) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-01T01:22:28Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-01T08:03:04Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Agent skill

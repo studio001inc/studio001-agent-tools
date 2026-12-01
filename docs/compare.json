@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-01T01:22:28Z",
-  "finished_at": "2026-12-01T01:22:55Z",
+  "fetched_at": "2026-12-01T08:03:04Z",
+  "finished_at": "2026-12-01T08:03:56Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:31Z",
+      "fetched_at": "2026-12-01T08:03:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -111,7 +111,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:32Z",
+      "fetched_at": "2026-12-01T08:03:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -210,7 +210,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:34Z",
+      "fetched_at": "2026-12-01T08:03:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -308,7 +308,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:35Z",
+      "fetched_at": "2026-12-01T08:03:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -406,7 +406,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:37Z",
+      "fetched_at": "2026-12-01T08:03:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -505,7 +505,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:38Z",
+      "fetched_at": "2026-12-01T08:03:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:40Z",
+      "fetched_at": "2026-12-01T08:03:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -701,7 +701,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:42Z",
+      "fetched_at": "2026-12-01T08:03:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -799,7 +799,7 @@
         "trends"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-01T01:22:43Z",
+      "fetched_at": "2026-12-01T08:03:26Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -887,7 +887,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:45Z",
+      "fetched_at": "2026-12-01T08:03:28Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -985,7 +985,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:46Z",
+      "fetched_at": "2026-12-01T08:03:30Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1083,7 +1083,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:48Z",
+      "fetched_at": "2026-12-01T08:03:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1182,7 +1182,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:49Z",
+      "fetched_at": "2026-12-01T08:03:35Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1253,7 +1253,7 @@
           "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
           "url": "https://apify.com/tubetext/instagram-reels-transcript",
           "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
-          "users30d": 1009,
+          "users30d": 1007,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1281,7 +1281,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:51Z",
+      "fetched_at": "2026-12-01T08:03:37Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1379,7 +1379,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:52Z",
+      "fetched_at": "2026-12-01T08:03:39Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1477,7 +1477,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T01:22:54Z",
+      "fetched_at": "2026-12-01T08:03:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1562,6 +1562,447 @@
             "start_fee": null,
             "monthly": null,
             "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "shopify-app-store-intel-api",
+      "group": "ecommerce",
+      "job": "Search Shopify App Store apps, pricing plans, Built for Shopify badges, developer metadata and merchant reviews.",
+      "query": "shopify app store",
+      "must": [
+        "shopify",
+        "app"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T08:03:44Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/shopify-app-store-intel-api",
+        "title": "Shopify App Store & Reviews Intelligence API",
+        "url": "https://apify.com/studio001/shopify-app-store-intel-api",
+        "description": "Search Shopify App Store apps, pricing plans, Built for Shopify badges, developer metadata and merchant reviews.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (announced, launching tonight)"
+      },
+      "competitors": [
+        {
+          "id": "fatihtahta/shopify-app-store-scraper",
+          "title": "Shopify App Store Scraper | $2 / 1k | All-In-One",
+          "url": "https://apify.com/fatihtahta/shopify-app-store-scraper",
+          "description": "Captures rich profiles for listed apps on Shopify App Store Marketplace. Get deduped clean results including pricing, ratings, developer info, and highlights and more. Ideal for product research, competitive tracking or partner discovery.",
+          "users30d": 8,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "outputrecord",
+            "event_title": "App Listings",
+            "free_per_1k": 1.99,
+            "gold_per_1k": 1.49,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "scrapesage/shopify-app-store-scraper",
+          "title": "Shopify App Store Scraper - Apps, Reviews & Developer Leads",
+          "url": "https://apify.com/scrapesage/shopify-app-store-scraper",
+          "description": "Scrape the Shopify App Store: app listings, pricing plans, ratings, ratings histogram, reviews, Built for Shopify badges, categories, languages & developer contact leads. Search by keyword, category, developer or URL. No login. Monitoring mode. Export JSON, CSV, Excel.",
+          "users30d": 1,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "app",
+            "event_title": "App Scraped",
+            "free_per_1k": 4.0,
+            "gold_per_1k": 3.54,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "scrapewise/shopify-app-store-stats",
+          "title": "Shopify App Store Scraper - Reviews, Ratings, Pricing",
+          "url": "https://apify.com/scrapewise/shopify-app-store-stats",
+          "description": "Scrape Shopify App Store apps by keyword, category or URL: rank, rating, every pricing plan, developer, launch date. Review texts, newest first, with the developer's reply. No login.",
+          "users30d": 24,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "resultado-entregue",
+            "event_title": "App delivered",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.7,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "website-tech-stack-whois-profiler",
+      "group": "leads",
+      "job": "Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness.",
+      "query": "tech stack",
+      "must": [
+        "tech"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T08:03:46Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/website-tech-stack-whois-profiler",
+        "title": "Website Tech Stack, DNS, RDAP WHOIS & AI-Readiness Profiler",
+        "url": "https://apify.com/studio001/website-tech-stack-whois-profiler",
+        "description": "Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$2.00 / 1K at Gold (announced, launching tonight)"
+      },
+      "competitors": [
+        {
+          "id": "automation-lab/tech-stack-detector",
+          "title": "Tech Stack Detector",
+          "url": "https://apify.com/automation-lab/tech-stack-detector",
+          "description": "Affordable BuiltWith and Wappalyzer alternative. Detect 85+ technologies on any website — CMS, e-commerce, payments, ad pixels, analytics, marketing automation, live chat, frameworks, CDN and hosting — with evidence for every match. Bulk lead qualification; failed URLs are not charged.",
+          "users30d": 26,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "url-analyzed",
+            "event_title": "URL analyzed",
+            "free_per_1k": 2.3,
+            "gold_per_1k": 1.2,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "apivault_labs/tech-stack-lookup",
+          "title": "BuiltWith Alternative — Tech Stack, Emails & Phones API",
+          "url": "https://apify.com/apivault_labs/tech-stack-lookup",
+          "description": "Look up website technologies or discover indexed technology leads; distinguish indexed evidence from live checks. Bulk export: JSON, CSV, Excel and API. PPE: $3/1K website results; start fee extra.",
+          "users30d": 28,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "website-after-included",
+            "event_title": "Website or change row after first 10",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 3.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "zaver.api/shopify-store-finder",
+          "title": "Shopify Store Leads Scraper - Emails, Revenue & Tech Stack",
+          "url": "https://apify.com/zaver.api/shopify-store-finder",
+          "description": "Build Shopify store leads from 6.6M Shopify websites: filter by country, industry, traffic rank, tech stack or Shopify Plus, then attach emails, phones and socials, revenue estimates, apps and ad pixels. A storeleads alternative with no subscription - pay per store. CSV, Excel or JSON.",
+          "users30d": 43,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "store-listed",
+            "event_title": "Dataset item stored",
+            "free_per_1k": 0.99,
+            "gold_per_1k": 0.99,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ycombinator-companies-founders-api",
+      "group": "leads",
+      "job": "Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles.",
+      "query": "ycombinator companies",
+      "must": [
+        "combinator"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T08:03:49Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/ycombinator-companies-founders-api",
+        "title": "Y Combinator Companies, Founders & Hiring Jobs API",
+        "url": "https://apify.com/studio001/ycombinator-companies-founders-api",
+        "description": "Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50–$2.50 / 1K at Gold (announced, launching tonight)"
+      },
+      "competitors": [
+        {
+          "id": "haketa/ycombinator-companies-scraper",
+          "title": "YCombinator Companies Scraper | 5,900+ YC Startup Directory",
+          "url": "https://apify.com/haketa/ycombinator-companies-scraper",
+          "description": "Y Combinator companies scraper & API: export the YC startup directory by batch, industry & status — company name, description, website, batch, team size, location, founders, tags and YC profile URL. Startup intelligence, VC research and B2B lead lists — fast, no login.",
+          "users30d": 13,
+          "rating": 1,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.5,
+            "gold_per_1k": 1.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "clearpath/ycombinator-api-scraper",
+          "title": "Y Combinator Scraper | Companies, Founders & Jobs",
+          "url": "https://apify.com/clearpath/ycombinator-api-scraper",
+          "description": "Find YC companies, founders and startup jobs by batch, keyword and location. Choose a small export or all matching results, keep founders and jobs linked to their companies, and schedule searches for new records. Export JSON, CSV or Excel.",
+          "users30d": 14,
+          "rating": 4.339455668725997,
+          "reviews": 2,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 3.5,
+            "gold_per_1k": 2.5,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "scrapesage/ycombinator-scraper",
+          "title": "Y Combinator Scraper - Companies, Founders & Jobs",
+          "url": "https://apify.com/scrapesage/ycombinator-scraper",
+          "description": "Scrape the full Y Combinator startup directory: company profile, batch, status, team size, industry, location, website, plus founders with LinkedIn/Twitter, company socials and open jobs. Filter by batch, industry, region or status. Monitor mode for new companies. No login.",
+          "users30d": 35,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "company",
+            "event_title": "Company Scraped",
+            "free_per_1k": 4.0,
+            "gold_per_1k": 2.31,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "substack-newsletters-rag-api",
+      "group": "content",
+      "job": "Extract Substack newsletter posts (custom domains or *.substack.com) into clean denoised RAG Markdown with engagement stats.",
+      "query": "substack",
+      "must": [
+        "substack"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T08:03:51Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/substack-newsletters-rag-api",
+        "title": "Substack Newsletters & Posts to RAG Markdown API",
+        "url": "https://apify.com/studio001/substack-newsletters-rag-api",
+        "description": "Extract Substack newsletter posts (custom domains or *.substack.com) into clean denoised RAG Markdown with engagement stats.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (announced, launching tonight)"
+      },
+      "competitors": [
+        {
+          "id": "easyapi/substack-posts-scraper",
+          "title": "Substack Posts Scraper 📚",
+          "url": "https://apify.com/easyapi/substack-posts-scraper",
+          "description": "Scrape Substack posts and articles by keywords. Extract comprehensive post data including title, author, publication details, podcast information, reactions, and more. Perfect for content analysis and research.",
+          "users30d": 26,
+          "rating": 2.597076057557823,
+          "reviews": 3,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.99,
+            "gold_per_1k": 4.99,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.09,
+            "monthly": null,
+            "note": "plus $0.09 per run (start fee)"
+          }
+        },
+        {
+          "id": "cryptosignals/substack-scraper",
+          "title": "Substack Scraper — Posts, Comments & Newsletter Intelligence",
+          "url": "https://apify.com/cryptosignals/substack-scraper",
+          "description": "Turn the newsletter economy into a dataset. Scrape any Substack publication — posts with full text, likes, comments, paywall status, reader comments, and metadata — or search by keyword across all of Substack. No login. For competitive intel, sponsor research, and media monitoring. $0.005/result.",
+          "users30d": 7,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "result",
+            "event_title": "Result scraped",
+            "free_per_1k": 5.0,
+            "gold_per_1k": 5.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "fatihtahta/substack-scraper",
+          "title": "Substack Scraper | All-In-One",
+          "url": "https://apify.com/fatihtahta/substack-scraper",
+          "description": "Get full articles, user profiles, and search results with All-in-One Substack Scraper. Extract rich data including titles, bios, subscriber counts, social links and engagement metrics. ideal for market research, creator discovery, trend tracking, and audience analysis.",
+          "users30d": 45,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "outputrecord",
+            "event_title": "Results",
+            "free_per_1k": 2.5,
+            "gold_per_1k": 1.99,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sec-edgar-filings-insider-api",
+      "group": "finance",
+      "job": "Pull official SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider trading XML and US-GAAP XBRL key financials by ticker or CIK.",
+      "query": "sec edgar",
+      "must": [
+        "sec"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T08:03:54Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/sec-edgar-filings-insider-api",
+        "title": "SEC EDGAR Filings, Form 4 Insider XML & XBRL Financials API",
+        "url": "https://apify.com/studio001/sec-edgar-filings-insider-api",
+        "description": "Pull official SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider trading XML and US-GAAP XBRL key financials by ticker or CIK.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.80–$2.50 / 1K at Gold (announced, launching tomorrow)"
+      },
+      "competitors": [
+        {
+          "id": "nexgendata/startup-funding-tracker",
+          "title": "Startup Funding Rounds Tracker — SEC Form D, TechCrunch & YC",
+          "url": "https://apify.com/nexgendata/startup-funding-tracker",
+          "description": "Generate leads from newly funded startups: funding rounds from SEC EDGAR Form D, TechCrunch and Y Combinator in one call — company, amount, round, investors, date. Filter by industry, minimum and maximum amount, date, country and stage. No API key. Pay per record.",
+          "users30d": 16,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Funding round record",
+            "free_per_1k": 80.0,
+            "gold_per_1k": 80.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.01,
+            "monthly": null,
+            "note": "plus $0.01 per run (start fee)"
+          }
+        },
+        {
+          "id": "logiover/sec-edgar-form-d-scraper",
+          "title": "SEC EDGAR Form D Scraper — Funding Leads",
+          "url": "https://apify.com/logiover/sec-edgar-form-d-scraper",
+          "description": "Scrape SEC EDGAR Form D filings without an API key. Export Reg D private placement funding leads to CSV/JSON. Form D data extraction tool.",
+          "users30d": 8,
+          "rating": 1,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 3.5,
+            "gold_per_1k": 2.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "constructive_calm/sec-edgar-scraper",
+          "title": "SEC EDGAR Scraper",
+          "url": "https://apify.com/constructive_calm/sec-edgar-scraper",
+          "description": "Fetches SEC EDGAR filings, normalized financial statements, XBRL facts, insider trades (Form 4), institutional holdings (13F), activist stakes (13D/G), full-text search hits, and parsed 8-K items via official SEC APIs. Zero anti-bot. Optional AI summaries.",
+          "users30d": 17,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "filing-fetched",
+            "event_title": "Filing fetched",
+            "free_per_1k": 0.4,
+            "gold_per_1k": 0.4,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.01,
+            "monthly": null,
+            "note": "plus $0.01 per run (start fee)"
           }
         }
       ]
