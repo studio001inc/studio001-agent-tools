@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.yeongjunyoo/studio001-agent-tools",
   "title": "Studio 001 Apify Agent Tools",
-  "description": "21 pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify Apps, YC, SEC EDGAR, tech stack, ads, leads, transcripts.",
-  "version": "1.0.1",
+  "description": "21 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
+  "version": "1.0.2",
   "websiteUrl": "https://yeongjunyoo.github.io/studio001-agent-tools/",
   "repository": {
     "url": "https://github.com/yeongjunyoo/studio001-agent-tools",

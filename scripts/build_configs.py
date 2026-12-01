@@ -14,7 +14,7 @@ from catalog import ACTORS, REPO_URL, STORE_BASE, mcp_url  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "studio001-apify"
 URL = mcp_url()
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 DESC = (f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, "
         "Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, "
         "Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, "
@@ -89,7 +89,7 @@ def main():
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.yeongjunyoo/studio001-agent-tools",
         "title": "Studio 001 Apify Agent Tools",
-        "description": f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify Apps, YC, SEC EDGAR, tech stack, ads, leads, transcripts.",
+        "description": f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
         "version": VERSION,
         "websiteUrl": "https://yeongjunyoo.github.io/studio001-agent-tools/",
         "repository": {"url": REPO_URL, "source": "github"},
