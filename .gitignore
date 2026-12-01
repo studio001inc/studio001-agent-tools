@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+mcp-publisher
+mcp-publisher.exe
+.mcpregistry_*

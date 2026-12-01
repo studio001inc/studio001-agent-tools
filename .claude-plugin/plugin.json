@@ -1,0 +1,23 @@
+{
+  "name": "studio001-agent-tools",
+  "version": "1.0.0",
+  "description": "16 pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop products, best sellers and seller stores, Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, YouTube and Instagram transcripts, Korean e-commerce. Needs an Apify API token.",
+  "author": {
+    "name": "Studio 001",
+    "email": "studio001.kr@gmail.com"
+  },
+  "homepage": "https://apify.com/studio001",
+  "repository": "https://github.com/yeongjunyoo/studio001-agent-tools",
+  "license": "MIT",
+  "keywords": [
+    "apify",
+    "mcp",
+    "web-scraping",
+    "tiktok-shop",
+    "ecommerce",
+    "lead-generation",
+    "google-ads",
+    "transcripts"
+  ],
+  "mcpServers": "./.mcp.json"
+}

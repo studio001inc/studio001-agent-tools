@@ -1,0 +1,1570 @@
+{
+  "fetched_at": "2026-12-01T01:22:28Z",
+  "finished_at": "2026-12-01T01:22:55Z",
+  "source": "https://api.apify.com/v2/store",
+  "rows": [
+    {
+      "slug": "tiktok-shop-products-sellers-api",
+      "group": "ecommerce",
+      "job": "Pull TikTok Shop US products by category, keyword, store or product URL, with SKUs, sold counts, ratings, reviews and seller metrics.",
+      "query": "tiktok shop",
+      "must": [
+        "tiktok shop",
+        "product"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:31Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/tiktok-shop-products-sellers-api",
+        "title": "TikTok Shop US Products, Reviews & Sellers API ($2.40/1K)",
+        "url": "https://apify.com/studio001/tiktok-shop-products-sellers-api",
+        "description": "No-login TikTok Shop US scraper ($2.40/1K Gold, 256MB RAM): category listings, keyword search, SKU pricing, sold counts, seller metrics & reviews via SSR HTTP/2, REST Standby (/api/run) and native MCP (/mcp). $0 on blocks or errors.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "product-scraped",
+          "event_title": "TikTok Shop listing product scraped",
+          "free_per_1k": 3.0,
+          "gold_per_1k": 2.4,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "pratikdani/tiktok-shop-search-scraper",
+          "title": "Tiktok Shop Search Scraper ✅",
+          "url": "https://apify.com/pratikdani/tiktok-shop-search-scraper",
+          "description": "This actor scrapes TikTok Shop search results for detailed product data, including titles, prices, sellers, ratings, descriptions, and media URLs. It's designed for market research, competitor analysis, trend spotting, and e-commerce strategy optimization.",
+          "users30d": 208,
+          "rating": 3.3673660829093226,
+          "reviews": 4,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "per-result",
+            "event_title": "Per Result",
+            "free_per_1k": 15.0,
+            "gold_per_1k": 9.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.002,
+            "monthly": null,
+            "note": "plus $0.002 per run (start fee)"
+          }
+        },
+        {
+          "id": "unseenuser/TikTok-Shop-Scraper",
+          "title": "TikTok Shop Scraper [NO COOKIES] ✅",
+          "url": "https://apify.com/unseenuser/tiktok-shop-scraper",
+          "description": "Extract TikTok Shop product data, reviews, shop catalogs and creator affiliate showcases at scale. Get price, discount, units sold, rating, review count and shop name. US TikTok Shop only. Built for dropshippers, e-commerce sellers and DTC brands hunting trending products before they go viral.",
+          "users30d": 223,
+          "rating": 4.614742622091809,
+          "reviews": 6,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.5,
+            "gold_per_1k": 4.5,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "cunning_soil/tiktok-shop-product-scraper-mobile-api",
+          "title": "TikTok Shop Product Scraper (Mobile API)",
+          "url": "https://apify.com/cunning_soil/tiktok-shop-product-scraper-mobile-api",
+          "description": "Extract high-fidelity product data from TikTok Shop using mobile app endpoints. Get prices, stock, and images with zero CAPTCHAs",
+          "users30d": 146,
+          "rating": 2.753660222720207,
+          "reviews": 5,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Result scraped",
+            "free_per_1k": 10.0,
+            "gold_per_1k": 10.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.05,
+            "monthly": null,
+            "note": "plus $0.05 per run (start fee)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tiktok-shop-best-sellers-scraper",
+      "group": "ecommerce",
+      "job": "Rank TikTok Shop US best sellers per category or keyword, with estimated GMV, discount and a sales-velocity tier.",
+      "query": "tiktok shop best sellers",
+      "must": [
+        "tiktok shop"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:32Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/tiktok-shop-best-sellers-scraper",
+        "title": "TikTok Shop Best Sellers & GMV Scraper (US — $1.80/1K)",
+        "url": "https://apify.com/studio001/tiktok-shop-best-sellers-scraper",
+        "description": "Zero-browser TikTok Shop US best sellers scraper ($1.80/1K Gold, 256MB): ranks top products across 28 US categories or search queries via SSR HTTP/2, computing estimated_gmv_usd, discount_pct, sales_velocity_tier & deterministic rank_position. Standby (/api/run, /mcp). $0 on blocks.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "bestseller-scraped",
+          "event_title": "TikTok Shop best seller product ranked",
+          "free_per_1k": 2.5,
+          "gold_per_1k": 1.8,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "lergassy/tiktok-shop-top-products-scraper",
+          "title": "TikTok Shop Top Products Scraper",
+          "url": "https://apify.com/lergassy/tiktok-shop-top-products-scraper",
+          "description": "Find TikTok Shop best-sellers, fastest-growing products and top affiliate commissions: revenue (GMV), units sold, growth, video/live/shop-window split for yesterday, last 7 or 30 days or a past month. 15 markets incl. UK, DE, FR, JP, BR. By keyword, category, shop or creator's products.",
+          "users30d": 581,
+          "rating": 5,
+          "reviews": 2,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "product",
+            "event_title": "Product",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 2.1,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.025,
+            "monthly": null,
+            "note": "plus $0.025 per run (start fee)"
+          }
+        },
+        {
+          "id": "pratikdani/tiktok-shop-search-scraper",
+          "title": "Tiktok Shop Search Scraper ✅",
+          "url": "https://apify.com/pratikdani/tiktok-shop-search-scraper",
+          "description": "This actor scrapes TikTok Shop search results for detailed product data, including titles, prices, sellers, ratings, descriptions, and media URLs. It's designed for market research, competitor analysis, trend spotting, and e-commerce strategy optimization.",
+          "users30d": 208,
+          "rating": 3.3673660829093226,
+          "reviews": 4,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "per-result",
+            "event_title": "Per Result",
+            "free_per_1k": 15.0,
+            "gold_per_1k": 9.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.002,
+            "monthly": null,
+            "note": "plus $0.002 per run (start fee)"
+          }
+        },
+        {
+          "id": "unseenuser/TikTok-Shop-Scraper",
+          "title": "TikTok Shop Scraper [NO COOKIES] ✅",
+          "url": "https://apify.com/unseenuser/tiktok-shop-scraper",
+          "description": "Extract TikTok Shop product data, reviews, shop catalogs and creator affiliate showcases at scale. Get price, discount, units sold, rating, review count and shop name. US TikTok Shop only. Built for dropshippers, e-commerce sellers and DTC brands hunting trending products before they go viral.",
+          "users30d": 223,
+          "rating": 4.614742622091809,
+          "reviews": 6,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.5,
+            "gold_per_1k": 4.5,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tiktok-shop-seller-store-scraper",
+      "group": "ecommerce",
+      "job": "Audit a TikTok Shop seller storefront: shop sold count, followers, rating and the full product catalog.",
+      "query": "tiktok shop seller",
+      "must": [
+        "tiktok shop",
+        "product"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:34Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/tiktok-shop-seller-store-scraper",
+        "title": "TikTok Shop Seller Storefront & Catalog Scraper ($1.80/1K)",
+        "url": "https://apify.com/studio001/tiktok-shop-seller-store-scraper",
+        "description": "Zero-browser TikTok Shop US seller & storefront intelligence ($1.80/1K Gold, 256MB): extracts shop_name, shop_id, shop_sold_count, shop_followers, shop_rating, catalog pricing/sold breakdown + optional PDP SKU/stock enrichment via SSR HTTP/2, REST (/api/run) & MCP (/mcp). $0 on blocks.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "store-product-scraped",
+          "event_title": "TikTok Shop store product scraped",
+          "free_per_1k": 2.5,
+          "gold_per_1k": 1.8,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "toolzerhub/tiktok-shop-seller-products-scraper",
+          "title": "TikTok Shop Seller Products Scraper",
+          "url": "https://apify.com/toolzerhub/tiktok-shop-seller-products-scraper",
+          "description": "Export a TikTok Shop seller's product catalog from a seller ID or shop link. Every row carries price, rating, sold count, brand, variant, and marketing data, with optional full product, shop, and review detail added. Export scraped data, run via API, and monitor a TikTok Shop supplier's catalog.",
+          "users30d": 10,
+          "rating": 4,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 6.0,
+            "gold_per_1k": 4.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "unseenuser/TikTok-Shop-Scraper",
+          "title": "TikTok Shop Scraper [NO COOKIES] ✅",
+          "url": "https://apify.com/unseenuser/tiktok-shop-scraper",
+          "description": "Extract TikTok Shop product data, reviews, shop catalogs and creator affiliate showcases at scale. Get price, discount, units sold, rating, review count and shop name. US TikTok Shop only. Built for dropshippers, e-commerce sellers and DTC brands hunting trending products before they go viral.",
+          "users30d": 223,
+          "rating": 4.614742622091809,
+          "reviews": 6,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.5,
+            "gold_per_1k": 4.5,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "devcake/tiktok-shop-data-scraper",
+          "title": "TikTok Shop Data Scraper",
+          "url": "https://apify.com/devcake/tiktok-shop-data-scraper",
+          "description": "Extract TikTok Shop product data instantly across 18 countries, The essential TikTok shop scraper for e-commerce sellers and dropshippers.",
+          "users30d": 67,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 2.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oliveyoung-global-kr-beauty-api",
+      "group": "ecommerce",
+      "job": "Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings.",
+      "query": "olive young",
+      "must": [
+        "olive"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:35Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/oliveyoung-global-kr-beauty-api",
+        "title": "OliveYoung Global & KR Beauty Scraper — No Login ($1.80/1K)",
+        "url": "https://apify.com/studio001/oliveyoung-global-kr-beauty-api",
+        "description": "No-login OliveYoung Global & KR beauty products, Top 100 Best Sellers, and trending K-Beauty API ($1.80/1K Gold, 256MB RAM). Split-proxy routing ($0 proxy on Global) extracting USD/KRW prices, discounts, ratings & reviews—MCP & Standby ready.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "product-extracted",
+          "event_title": "OliveYoung product or keyword extracted",
+          "free_per_1k": 2.5,
+          "gold_per_1k": 1.8,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "cocomoon/oliveyoung-review-scraper",
+          "title": "Oliveyoung Review Scraper — K-Beauty, No 100 Cap [💰 $3/1K]",
+          "url": "https://apify.com/cocomoon/oliveyoung-review-scraper",
+          "description": "Scrape Olive Young reviews from both stores — Korea (oliveyoung.co.kr) and Olive Young Global. Goes past the 100-review page cap: 500 per sort on the Korean store, thousands on Global. 20+ fields: text, rating, date, photos, repurchase flags, helpful votes, reviewer skin profile in English.",
+          "users30d": 23,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 2.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "cocomoon/oliveyoung-scraper",
+          "title": "Oliveyoung Scraper — Rankings, Search, Ingredients [💰 $4/1K]",
+          "url": "https://apify.com/cocomoon/oliveyoung-scraper",
+          "description": "Olive Young (oliveyoung.co.kr), Korea's #1 beauty retailer: official best-seller rankings (top 100 by category, period, gender, age), keyword search in its own popularity order, and full ingredient lists in Korean + English INCI. Prices, discounts, ratings, review counts and barcodes as clean JSON.",
+          "users30d": 41,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.0,
+            "gold_per_1k": 3.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "sian.agency/olive-young-product-scraper",
+          "title": "Olive Young Product Scraper",
+          "url": "https://apify.com/sian.agency/olive-young-product-scraper",
+          "description": "Scrape Olive Young (Global) beauty & cosmetics products — price in USD, ratings, images, ingredients & specs. Keyword search, full detail enrichment, clean JSON/CSV, no code.",
+          "users30d": 12,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "OverviewProductExtracted",
+            "event_title": "Overview Product",
+            "free_per_1k": 7.8,
+            "gold_per_1k": 1.3,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.05,
+            "monthly": null,
+            "note": "plus $0.05 per run (start fee)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "coupang-search-detail-pro-api",
+      "group": "ecommerce",
+      "job": "Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag.",
+      "query": "coupang",
+      "must": [
+        "coupang"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:37Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/coupang-search-detail-pro-api",
+        "title": "Coupang Search & Product Detail Pro API — No Login ($1.40/1K)",
+        "url": "https://apify.com/studio001/coupang-search-detail-pro-api",
+        "description": "No-login Coupang Korea search, Rocket Delivery & product detail API ($1.40/1K Gold, 256MB RAM vs 2GB browsers). Extracts organicRank, prices, discounts, unit prices, ratings, reviews, options, specs & vendor IDs via Unblocker—$0 on failed queries.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "product-scraped",
+          "event_title": "Coupang search product scraped",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.4,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "zen-studio/coupang-detail-scraper",
+          "title": "Coupang Product Detail Scraper (쿠팡) - Prices & Specs",
+          "url": "https://apify.com/zen-studio/coupang-detail-scraper",
+          "description": "Scrape complete Coupang product data by URL or ID: options, coupon & member prices, seller, delivery, specs, certifications, other sellers, stock, related products, and Q&A. Export to JSON, CSV, or Excel. No login required.",
+          "users30d": 78,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "product-essentials",
+            "event_title": "Product essentials",
+            "free_per_1k": 3.99,
+            "gold_per_1k": 3.99,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.009,
+            "monthly": null,
+            "note": "plus $0.009 per run (start fee)"
+          }
+        },
+        {
+          "id": "zen-studio/coupang-search-scraper",
+          "title": "Coupang Search Scraper (쿠팡) - Products, Prices & Specs",
+          "url": "https://apify.com/zen-studio/coupang-search-scraper",
+          "description": "Scrape Coupang (쿠팡) products by keyword: prices, ratings, options, seller, delivery, specs, and certifications. Export thousands to JSON, CSV, or Excel. Korean or English keywords, no login needed. Each product includes the IDs to pull its reviews.",
+          "users30d": 79,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "product-scraped",
+            "event_title": "Product",
+            "free_per_1k": 4.99,
+            "gold_per_1k": 3.99,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "piotrv1001/coupang-listings-scraper",
+          "title": "Coupang Scraper (쿠팡) | Prices, Rocket Delivery & Ratings",
+          "url": "https://apify.com/piotrv1001/coupang-listings-scraper",
+          "description": "Scrape Coupang (쿠팡) search and category listings: price, discount, rating, review count, Rocket badges and rank. Sort and filter by price range, Rocket delivery, rating and category.",
+          "users30d": 60,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "product",
+            "free_per_1k": 2.5,
+            "gold_per_1k": 1.9,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "google-ads-transparency-direct-rpc",
+      "group": "competitive",
+      "job": "List an advertiser's search, image and video ads from the Google Ads Transparency Center.",
+      "query": "google ads transparency",
+      "must": [
+        "google",
+        "ads"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:38Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/google-ads-transparency-direct-rpc",
+        "title": "Google Ads Transparency RPC Scraper — No Login ($0.70/1K)",
+        "url": "https://apify.com/studio001/google-ads-transparency-direct-rpc",
+        "description": "No-login Google Ads Transparency Center API built on direct internal RPCs ($0.70/1K Gold, 256MB RAM vs 4GB browsers). Extract advertiser IDs, TEXT/IMAGE/VIDEO creatives, copy, images, YouTube URLs & landing pages—MCP & Standby ready.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "ad-scraped",
+          "event_title": "Ad creative scraped",
+          "free_per_1k": 1.0,
+          "gold_per_1k": 0.7,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "scrapesage/google-ads-transparency-scraper",
+          "title": "Google Ads Transparency Center Scraper & API",
+          "url": "https://apify.com/scrapesage/google-ads-transparency-scraper",
+          "description": "Scrape ads from the Google Ads Transparency Center by brand, domain or advertiser. Get creatives, dates, days active and per-country reach. No login. Independent tool, not affiliated with Google.",
+          "users30d": 1556,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "ad",
+            "event_title": "Ad Result",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 2.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "solidcode/ads-transparency-scraper",
+          "title": "Google Ads Transparency Scraper",
+          "url": "https://apify.com/solidcode/ads-transparency-scraper",
+          "description": "[💰 $0.80 / 1K] Affordable and effective | Extract ad creatives from Google Ads Transparency Center. Search by keyword, domain, or advertiser ID with filters for platform, region, and date range.",
+          "users30d": 508,
+          "rating": 1.926958247663136,
+          "reviews": 4,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 1.5,
+            "gold_per_1k": 0.8,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.001,
+            "monthly": null,
+            "note": "plus $0.001 per run (start fee)"
+          }
+        },
+        {
+          "id": "alkausari_mujahid/google-ads-transparency-scraper",
+          "title": "Google Ads Transparency Scraper",
+          "url": "https://apify.com/alkausari_mujahid/google-ads-transparency-scraper",
+          "description": "Designed for marketers, researchers, and business intelligence teams, this efficient tool scans a provided list of websites/domains to determine which ones have ever run Google Ads—whether in the past or currently—by leveraging data from the Google Ads Transparency Center.",
+          "users30d": 47,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 12.0,
+            "gold_per_1k": 12.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "similarweb-traffic-channel-intel-api",
+      "group": "competitive",
+      "job": "Get a domain's traffic estimate, channel mix, top keywords and competitors from public Similarweb pages.",
+      "query": "similarweb",
+      "must": [
+        "similarweb"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:40Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/similarweb-traffic-channel-intel-api",
+        "title": "Similarweb Traffic & Channel Intel API — No Login ($9/1K)",
+        "url": "https://apify.com/studio001/similarweb-traffic-channel-intel-api",
+        "description": "No-login Similarweb traffic, visits, ranks, search split, keywords, countries, competitors & firmographics ($9.00/1K Gold, 256MB RAM). Callable via native MCP (/mcp) or real-time Standby REST API with zero account pools. $0 on failures.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "domain-analyzed",
+          "event_title": "Similarweb domain analyzed",
+          "free_per_1k": 12.0,
+          "gold_per_1k": 9.0,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "tri_angle/similarweb-scraper",
+          "title": "Similarweb Scraper",
+          "url": "https://apify.com/tri_angle/similarweb-scraper",
+          "description": "A simple but powerful scraper for similarweb.com. Retrieve website popularity information and get it in a JSON/XML/CSV/Excel/HTML table format. Get data such as total visits, traffic sources, competitors, top countries, company info, etc..",
+          "users30d": 602,
+          "rating": 4.585795904088261,
+          "reviews": 9,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "result",
+            "event_title": "Result",
+            "free_per_1k": 13.0,
+            "gold_per_1k": 13.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "curious_coder/similarweb-scraper",
+          "title": "Similarweb scraper",
+          "url": "https://apify.com/curious_coder/similarweb-scraper",
+          "description": "Scrape similarweb to get insights for websites in bulk including website traffic, pages per visit, time spent on website, bounce rate, rank, etc",
+          "users30d": 289,
+          "rating": 4.490139246449805,
+          "reviews": 6,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 1.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "pro100chok/similarweb-website-analytics",
+          "title": "Similarweb Website Analytics",
+          "url": "https://apify.com/pro100chok/similarweb-website-analytics",
+          "description": "Extract SimilarWeb traffic data, rankings, keywords, and competitor insights for up to 1000 domains in parallel.",
+          "users30d": 15,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Domain processed",
+            "free_per_1k": 5.0,
+            "gold_per_1k": 1.5,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ai-search-aeo-brand-monitor",
+      "group": "competitive",
+      "job": "Check whether a brand shows up in Google AI Overviews, Perplexity and ChatGPT answers for your queries.",
+      "query": "ai search visibility",
+      "must": [
+        "ai"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:42Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/ai-search-aeo-brand-monitor",
+        "title": "AI Search AEO Monitor — AIO, Perplexity & ChatGPT ($15-$18/1K)",
+        "url": "https://apify.com/studio001/ai-search-aeo-brand-monitor",
+        "description": "Track brand mentions, citations, SOV & organic AIO displacement across Google AI Overviews ($18/1K Gold), Perplexity, ChatGPT & Gemini ($15/1K BYOK, 256MB). Native MCP (/mcp), real-time Standby REST API, or weekly trendMode batch. $0 on failures.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "aio-check",
+          "event_title": "Google AI Overview query checked",
+          "free_per_1k": 25.0,
+          "gold_per_1k": 18.0,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "apify/google-ai-overviews-scraper",
+          "title": "Google AI Overviews Scraper",
+          "url": "https://apify.com/apify/google-ai-overviews-scraper",
+          "description": "Scrape Google AI Overviews for any search query. Extract the AI Overview answer and cited sources as JSON, CSV, or Excel. Track AI search visibility, monitor brand citations, and run AEO and GEO reports in any country or language. Connect your AI agents via MCP. No code needed.",
+          "users30d": 314,
+          "rating": 4.609433619600873,
+          "reviews": 9,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "ai-overview-scraped",
+            "event_title": "Google AI Overview",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 1.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "cheapapi/ai-search-visibility-tracker",
+          "title": "AI Search Visibility Tracker — ChatGPT, Gemini & More",
+          "url": "https://apify.com/cheapapi/ai-search-visibility-tracker",
+          "description": "Check if ChatGPT, Gemini, Claude & Perplexity mention your brand: position, sentiment, cited sources, competitors & share of voice. No API keys.",
+          "users30d": 8,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "answer-standard",
+            "event_title": "AI answer — standard model",
+            "free_per_1k": 8.0,
+            "gold_per_1k": 4.5,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "doesaiknow/ai-brand-visibility-tracker-chatgpt-perplexity-gemini",
+          "title": "AI Search Visibility Tracker - AI Brand Visibility ChatGPT LLMs",
+          "url": "https://apify.com/doesaiknow/ai-brand-visibility-tracker-chatgpt-perplexity-gemini",
+          "description": "Scan how Google AI Overviews, ChatGPT, Perplexity, Gemini and Copilot mention your brand vs competitors. Input: brand + 3-15 buyer queries. One $0.30 query = ~20 real AI checks, ground-truth validated. Output: visibility score, share of voice, citations and gaps per engine. MCP tool for AI agents.",
+          "users30d": 11,
+          "rating": 4.483557065654386,
+          "reviews": 4,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "query",
+            "event_title": "Query",
+            "free_per_1k": 300.0,
+            "gold_per_1k": 180.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "google-trends-keyword-intel-api",
+      "group": "competitive",
+      "job": "Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords.",
+      "query": "google trends",
+      "must": [
+        "trends"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T01:22:43Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/google-trends-keyword-intel-api",
+        "title": "Google Trends Keyword & Breakout Search API",
+        "url": "https://apify.com/studio001/google-trends-keyword-intel-api",
+        "description": "Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$2.50 / 1K at Gold (announced, not live yet)"
+      },
+      "competitors": [
+        {
+          "id": "apify/google-trends-scraper",
+          "title": "Google Trends Scraper",
+          "url": "https://apify.com/apify/google-trends-scraper",
+          "description": "Scrape data from Google Trends by search terms or URLs. Specify locations, define time ranges, select categories to get interest by subregion and over time, related queries and topics, and more. Export scraped data, run the scraper via API, schedule and monitor runs, or integrate with other tools.",
+          "users30d": 3831,
+          "rating": 4.207654779226693,
+          "reviews": 33,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Result",
+            "free_per_1k": 6.0,
+            "gold_per_1k": 3.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "agenscrape/google-trends-scraper",
+          "title": "Google Trends Scraper",
+          "url": "https://apify.com/agenscrape/google-trends-scraper",
+          "description": "Extract Google Trends data: related searches (top & rising), geographic interest by region, and interest over time. Supports multiple keywords, custom time ranges, geo filtering, and categories. Fast, no browser needed.",
+          "users30d": 170,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 25.0,
+            "gold_per_1k": 25.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.025,
+            "monthly": null,
+            "note": "plus $0.025 per run (start fee)"
+          }
+        },
+        {
+          "id": "khadinakbar/google-trends-scraper",
+          "title": "Google Trends Scraper — Interest, Regions & Queries",
+          "url": "https://apify.com/khadinakbar/google-trends-scraper",
+          "description": "Extract all 5 Google Trends data types: keyword interest over time, by region, related queries, related topics & daily trending searches. No API key. MCP/API-ready.",
+          "users30d": 120,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "result-item",
+            "event_title": "Result item",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 2.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "b2b-email-finder-smtp-mx-verifier",
+      "group": "leads",
+      "job": "Verify B2B email deliverability with MX, SMTP and DNS (SPF/DMARC) checks.",
+      "query": "email verifier",
+      "must": [
+        "email"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:45Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/b2b-email-finder-smtp-mx-verifier",
+        "title": "B2B Email Finder & SMTP/MX Verifier API ($0.49/1K Valid)",
+        "url": "https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier",
+        "description": "No-login B2B email finder, DoH DNS auditor (MX/SPF/DMARC) & catch-all SMTP verifier at $0.49/1K Gold (128MB RAM, $0 proxy). Callable via native MCP (/mcp) or real-time Standby REST API. Charges $0 for invalid, syntax, or unfound emails.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "email-verified",
+          "event_title": "Verified deliverable email",
+          "free_per_1k": 0.75,
+          "gold_per_1k": 0.49,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "michael.g/email-verifier-validator",
+          "title": "Email Verifier & Validator | Bulk Email Verification",
+          "url": "https://apify.com/michael.g/email-verifier-validator",
+          "description": "Bulk email verifier and email validator for email list verification. Verify email addresses, detect invalid emails, check deliverability, and clean email lists to reduce bounce rates.",
+          "users30d": 440,
+          "rating": 4.742435439441535,
+          "reviews": 37,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 100.0,
+            "gold_per_1k": 0.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "bounceverify/bounceverify-email-verifier",
+          "title": "Bulk Email Verifier & Validator — BounceVerify $0.89/1k",
+          "url": "https://apify.com/bounceverify/bounceverify-email-verifier",
+          "description": "Bulk email verifier & validator with SMTP validation, catch-all detection, and disposable filtering.\nThe best ZeroBounce & NeverBounce alternative on Apify. Clean leads from Apollo, LinkedIn, or any scraper. Reduce bounce rate to under 2%. GDPR compliant. $0.89/1,000 emails.",
+          "users30d": 3137,
+          "rating": 4.844150463698242,
+          "reviews": 5,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "email-verified",
+            "event_title": "Email verified",
+            "free_per_1k": 0.89,
+            "gold_per_1k": 0.65,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "blessiticus/email-verifier-pro",
+          "title": "Email Verifier & Validator | 0.85$/1k - Bulk Email No API",
+          "url": "https://apify.com/blessiticus/email-verifier-pro",
+          "description": "Bulk email verifier & validator with live SMTP checks. Clean scraped lists from Google Maps, Apollo, or LinkedIn. Catch-all, disposable & syntax detection ($0.85/1k). No API key required.",
+          "users30d": 258,
+          "rating": 5.000000000000001,
+          "reviews": 25,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 0.85,
+            "gold_per_1k": 0.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ats-jobs-direct-api",
+      "group": "leads",
+      "job": "Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals.",
+      "query": "greenhouse jobs",
+      "must": [
+        "greenhouse"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:46Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/ats-jobs-direct-api",
+        "title": "ATS Jobs Direct API (Greenhouse, Lever & Ashby — $1.20/1K)",
+        "url": "https://apify.com/studio001/ats-jobs-direct-api",
+        "description": "No-login, $0-proxy ATS job board API ($1.20/1K Gold, 256MB RAM) querying official JSON endpoints for Greenhouse, Lever, and Ashby. Supports updatedSinceHours incremental crons, remote/keyword filters, salary parsing & native Standby MCP.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "job-scraped",
+          "event_title": "ATS job posting extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.2,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "fantastic-jobs/greenhouse-jobs-api",
+          "title": "Greenhouse Jobs API",
+          "url": "https://apify.com/fantastic-jobs/greenhouse-jobs-api",
+          "description": "The perfect Greenhouse Job Scraper API! Direct postings from thousands of company career sites. Enriched with AI and LinkedIn company data, with up to 60 fields per job! Powered by Fantastic.jobs",
+          "users30d": 106,
+          "rating": 3,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "job",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.2,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "jobo.world/greenhouse-jobs-scraper-api",
+          "title": "Greenhouse Jobs Scraper & API",
+          "url": "https://apify.com/jobo.world/greenhouse-jobs-scraper-api",
+          "description": "Search 220,000+ live Greenhouse jobs from tech companies like Airbnb, Stripe and Anthropic. Filter by title, location, salary, skills and company. Career sites checked daily for new and expired listings. Built for job boards, AI agents and tech hiring research.",
+          "users30d": 34,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "job",
+            "free_per_1k": 4.0,
+            "gold_per_1k": 1.3,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "memo23/career-site-ats-jobs-api",
+          "title": "Career Site ATS Jobs API — Greenhouse, Lever, Workday, 116 ATS",
+          "url": "https://apify.com/memo23/career-site-ats-jobs-api",
+          "description": "Live jobs from any company across 116 ATS platforms — Greenhouse, Lever, Ashby, Workday, iCIMS, Taleo, SuccessFactors, Dayforce, Paycom & more — fetched from the company's own ATS at run time, not a stale database. Incremental mode bills only new and changed roles. Emails optional.",
+          "users30d": 49,
+          "rating": 5,
+          "reviews": 6,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "job",
+            "free_per_1k": 4.0,
+            "gold_per_1k": 2.5,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "youtube-transcript-chapters-pro-api",
+      "group": "content",
+      "job": "Turn YouTube videos into transcripts with chapters (plain text, SRT, VTT, chapter markdown) for RAG.",
+      "query": "youtube transcript",
+      "must": [
+        "transcript"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:48Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/youtube-transcript-chapters-pro-api",
+        "title": "YouTube Transcript & Chapters RAG API — No Login ($1.20/1K)",
+        "url": "https://apify.com/studio001/youtube-transcript-chapters-pro-api",
+        "description": "No-login YouTube transcript & chapter API via 4-tier Innertube + Whisper fallback ($1.20/1K Gold, 256MB RAM). Callable via native MCP (/mcp) or real-time Standby REST API. Outputs RAG Markdown, SRT, VTT & token stats. $0 on unavailable videos.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "transcript-extracted",
+          "event_title": "Transcript extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.2,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "pintostudio/youtube-transcript-scraper",
+          "title": "Youtube Transcript Scraper",
+          "url": "https://apify.com/pintostudio/youtube-transcript-scraper",
+          "description": "Looking for a reliable way to extract transcripts from YouTube videos? 🎥✨ Look no further! The YouTube-Transcript-Scraper has you covered. 🚀 It effortlessly retrieves transcripts while offering additional valuable insights. Ready to start? Let’s scrape away! 🕵️‍♂️💻",
+          "users30d": 2594,
+          "rating": 3.723217044639383,
+          "reviews": 49,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 10.0,
+            "gold_per_1k": 10.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "johnvc/YoutubeTranscripts",
+          "title": "YouTube Transcript & Subtitles Scraper API",
+          "url": "https://apify.com/johnvc/youtubetranscripts",
+          "description": "Scrape YouTube transcripts, subtitles, and captions in bulk, the cheapest pay-per-video YouTube transcript API on Apify. Callable from any MCP client (Claude, Cursor, ChatGPT). Supports YouTube videos, Shorts, and every URL format.",
+          "users30d": 7923,
+          "rating": 4.812037981277059,
+          "reviews": 12,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "videoprocessed",
+            "event_title": "Video Processed",
+            "free_per_1k": 2.75,
+            "gold_per_1k": 2.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 1e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "tictechid/anoxvanzi-Transcriber",
+          "title": "TikTok, Instagram, Facebook & YouTube Transcript API",
+          "url": "https://apify.com/tictechid/anoxvanzi-transcriber",
+          "description": "Extract accurate transcripts from Instagram Reels, Facebook Reels, YouTube Shorts, and TikTok videos. Use video URLs to transcribe public content with timestamps. Export transcripts in JSON format, run via API, MCP, schedule runs, or integrate with other tools for automated transcription workflows.",
+          "users30d": 83,
+          "rating": 4.061585174597886,
+          "reviews": 10,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "transcription-second",
+            "event_title": "Seconds of Video Transcribed",
+            "free_per_1k": 1.8,
+            "gold_per_1k": 1.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "instagram-reels-ai-transcript-hook-extractor",
+      "group": "content",
+      "job": "Transcribe public Instagram Reels and extract the opening 3-second hook.",
+      "query": "instagram reels transcript",
+      "must": [
+        "instagram",
+        "transcri"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:49Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
+        "title": "Instagram Reels Transcript & Hook API — No Login ($3.80/1K)",
+        "url": "https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor",
+        "description": "No-login Instagram Reels audio-first extractor & Whisper transcriber ($3.80/1K Gold). Downloads lightweight DASH audio (~100-300 KB) via Groq or pre-baked local faster-whisper, outputting 3.5s opening hooks, hookType, WPS & timestamps with $0 on silent Reels.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "reel-transcribed",
+          "event_title": "Reel transcribed",
+          "free_per_1k": 5.0,
+          "gold_per_1k": 3.8,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "steadyfetch/instagram-reel-transcript-scraper",
+          "title": "Instagram Transcript Scraper — Instagram Reels Transcript API",
+          "url": "https://apify.com/steadyfetch/instagram-reel-transcript-scraper",
+          "description": "Instagram reel transcripts: reels as text — speech-to-text, first-3s hook, language, timestamps; a row per reel with date, plays, likes. Handle in, paste reel links or chain a dataset ID. No login. Private and failed reels are never charged; on-screen text read off a silent reel costs a transcript.",
+          "users30d": 4659,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "reel-transcript",
+            "event_title": "Reel transcript",
+            "free_per_1k": 15.0,
+            "gold_per_1k": 10.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "afanasenko/instagram-reel-script-extractor",
+          "title": "Instagram Reels Transcript Scraper — Instagram Video Transcript",
+          "url": "https://apify.com/afanasenko/instagram-reel-script-extractor",
+          "description": "Instagram reels scraper with transcripts — spoken words plus on-screen text (OCR), each reel's hook, beats and call to action. Transcribes silent music-only reels too. Paste reel links, a scraper's dataset, Instagram reels by hashtag or keyword, or a handle: Instagram profile reels transcript.",
+          "users30d": 663,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "REEL_ANALYZED",
+            "event_title": "Reel",
+            "free_per_1k": 75.0,
+            "gold_per_1k": 66.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "tubetext/instagram-reels-transcript",
+          "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
+          "url": "https://apify.com/tubetext/instagram-reels-transcript",
+          "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
+          "users30d": 1009,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "reel-transcript",
+            "event_title": "Reel transcript",
+            "free_per_1k": 10.0,
+            "gold_per_1k": 7.5,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "youtube-channel-search-pro-api",
+      "group": "content",
+      "job": "Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds.",
+      "query": "youtube channel scraper",
+      "must": [
+        "youtube",
+        "channel"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:51Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/youtube-channel-search-pro-api",
+        "title": "YouTube Channel Search & Creator Discovery API ($1.50/1K)",
+        "url": "https://apify.com/studio001/youtube-channel-search-pro-api",
+        "description": "No-login YouTube Channel Search & Creator Discovery API ($1.50/1K Gold, 256MB RAM) via direct Innertube JSON and @handle / UC... resolution. Extracts channelId, handle, subscriberCount, videoCount, RSS URLs & verified status—MCP & Standby ready.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "channel-scraped",
+          "event_title": "YouTube channel discovered or resolved",
+          "free_per_1k": 2.5,
+          "gold_per_1k": 1.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "apidojo/youtube-channel-information-scraper",
+          "title": "YouTube Channel Scraper",
+          "url": "https://apify.com/apidojo/youtube-channel-information-scraper",
+          "description": "YouTube channel scraper API for channel profiles from keywords, URLs and @handles at $0.50 per 1,000 channels. Extract subscriber counts, video totals, descriptions, verification status and tags, with country and language targeting. No login.",
+          "users30d": 540,
+          "rating": 5.000000000000001,
+          "reviews": 8,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "dataset-item",
+            "event_title": "Dataset Item",
+            "free_per_1k": 0.5,
+            "gold_per_1k": 0.485,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "newbs/Youtube-Channel",
+          "title": "YouTube Channel Scraper",
+          "url": "https://apify.com/newbs/youtube-channel",
+          "description": "Extract videos from YouTube channels, video URLs, or keyword searches. Choose basic data or full metadata with available transcripts, channel profiles, and links. Export JSON, CSV, or Excel with result-based pricing.",
+          "users30d": 28,
+          "rating": 4.333248886871591,
+          "reviews": 8,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "video-result",
+            "event_title": "Direct video result",
+            "free_per_1k": 0.5,
+            "gold_per_1k": 0.45,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "grow_media/youtube-channel-scraper",
+          "title": "Youtube Channel Scraper",
+          "url": "https://apify.com/grow_media/youtube-channel-scraper",
+          "description": "Extract comprehensive data from YouTube channels including video stats, channel details, and engagement metrics. Support for multiple channels (up to 100), date filtering, and sorting options. Get video views, likes, comments, duration, tags plus channel subscribers, total views, and more.",
+          "users30d": 104,
+          "rating": 4.980326951468831,
+          "reviews": 11,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 1.0,
+            "gold_per_1k": 0.2,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "naver-blog-cafe-pro-scraper",
+      "group": "content",
+      "job": "Collect Korean Naver Blog and Naver Cafe posts by keyword, with comments.",
+      "query": "naver blog",
+      "must": [
+        "naver"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:52Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/naver-blog-cafe-pro-scraper",
+        "title": "Naver Blog & Cafe Pro Scraper — No Login ($1.40/1K)",
+        "url": "https://apify.com/studio001/naver-blog-cafe-pro-scraper",
+        "description": "No-login Naver Blog & Cafe search and full-content extractor ($1.40/1K Gold, 256MB RAM). Extracts SmartEditor blog posts, tags, Cafe read/comment counts & comments with Hangul normalization and $0 on member-only posts—MCP & Standby ready.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "post-extracted",
+          "event_title": "Naver Blog/Cafe post extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.4,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "huggable_quote/naver-blog-cafe-scraper",
+          "title": "Naver Blog & Cafe Scraper | 네이버 블로그·카페",
+          "url": "https://apify.com/huggable_quote/naver-blog-cafe-scraper",
+          "description": "Scrape Naver Blog and Naver Cafe posts by keyword, post URL, or a blog/cafe's latest posts: full text, images, places with GPS, comments and likes. Returns the number of posts you ask for, flags sponsored posts (협찬) and handles members-only cafes. No API key.",
+          "users30d": 127,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "post-metadata",
+            "event_title": "Post without body",
+            "free_per_1k": 0.8,
+            "gold_per_1k": 0.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "zen-studio/naver-blog-cafe-scraper",
+          "title": "Naver Cafe, Naver Blog & Naver News Scraper | 네이버 카페·블로그·뉴스",
+          "url": "https://apify.com/zen-studio/naver-blog-cafe-scraper",
+          "description": "Extract Naver Cafe posts, Naver Blog posts and Naver News articles by keyword: full text, author, date, images and comment threads. Point it at a cafe address to go past Naver's 1,000-result limit, about 1,000 posts a minute. News adds publisher, section and reader comments.",
+          "users30d": 65,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "content-item",
+            "event_title": "Post",
+            "free_per_1k": 1.49,
+            "gold_per_1k": 1.29,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "hgservices/naver-blog-profile-scraper",
+          "title": "Naver Blog Profile Scraper (네이버 블로그)",
+          "url": "https://apify.com/hgservices/naver-blog-profile-scraper",
+          "description": "Scrape a Naver blogger's profile and the full list of their posts — nickname, subscribers, visitor counts, category tree, and every post with titles, dates and engagement. Built for influencer analysis.",
+          "users30d": 21,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "post-scraped",
+            "event_title": "Post scraped",
+            "free_per_1k": 2.9,
+            "gold_per_1k": 2.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "google-hotels-multi-ota-monitor",
+      "group": "travel",
+      "job": "Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels.",
+      "query": "google hotels",
+      "must": [
+        "hotel"
+      ],
+      "status": "live",
+      "fetched_at": "2026-12-01T01:22:54Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/google-hotels-multi-ota-monitor",
+        "title": "Google Hotels Multi-OTA Price Scraper — No Login ($2.00/1K)",
+        "url": "https://apify.com/studio001/google-hotels-multi-ota-monitor",
+        "description": "No-login Google Hotels & multi-OTA price API via direct AtySUc RPC ($2.00/1K Gold, 256MB RAM). Extracts nightly rates across Booking, Expedia, Agoda & Official Site. Callable via native MCP (/mcp) or real-time Standby REST API.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "hotel-scraped",
+          "event_title": "Hotel item scraped",
+          "free_per_1k": 3.0,
+          "gold_per_1k": 2.0,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
+      },
+      "competitors": [
+        {
+          "id": "zerobreak/google-hotels-scraper",
+          "title": "Google Hotels Scraper",
+          "url": "https://apify.com/zerobreak/google-hotels-scraper",
+          "description": "Google Hotels scraper that collects hotel listings, prices, ratings, amenities, and per-vendor booking sources for any destination and date range, so you can monitor accommodation prices and build travel comparison tools.",
+          "users30d": 530,
+          "rating": 5,
+          "reviews": 7,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.99,
+            "gold_per_1k": 2.99,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "eiv/google-hotels-scraper",
+          "title": "Google Hotels Scraper - Prices & Booking Sites",
+          "url": "https://apify.com/eiv/google-hotels-scraper",
+          "description": "Scrape Google Hotels by destination or hotel: price per night and total for your dates and guests, deals, stars, rating, reviews, amenities and location. Add-on: every booking site's price and link (Booking.com, Expedia, the hotel's own site). Price calendars, vacation rentals. No login.",
+          "users30d": 12,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "hotel-scraped",
+            "event_title": "Hotel scraped",
+            "free_per_1k": 1.25,
+            "gold_per_1k": 0.7,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "webdata_labs/google-hotels-scraper",
+          "title": "Google Hotels Scraper | $4.99 per 1,000 hotels",
+          "url": "https://apify.com/webdata_labs/google-hotels-scraper",
+          "description": "[$4.99 / 1K] Google Hotels with the full per-vendor price ladder: every booking site quoting each hotel for your dates, with nightly rate, stay total and a bookable deep link. Plus rating, review breakdown by OTA, address, phone and check-in times. No start fee.",
+          "users30d": 1,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "hotel-scraped",
+            "event_title": "Hotel scraped",
+            "free_per_1k": 4.99,
+            "gold_per_1k": 3.49,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

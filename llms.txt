@@ -1,0 +1,48 @@
+# Studio 001 agent tools
+
+> One MCP server URL that pins all Studio 001 pay-per-event Apify Actors (TikTok Shop, Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, YouTube and Instagram transcripts, Korean e-commerce, Google Hotels). Needs an Apify API token sent as `Authorization: Bearer <token>`.
+
+MCP URL (streamable HTTP): https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor
+
+Lean MCP URL (no Store search, docs or tasks): https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor
+
+## Docs
+
+- [README](https://github.com/yeongjunyoo/studio001-agent-tools#readme): install for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Gemini CLI
+- [Honest comparison vs top Apify Store alternatives](https://yeongjunyoo.github.io/studio001-agent-tools/): live prices, 30-day users, ratings
+- [Studio 001 on Apify Store](https://apify.com/studio001)
+
+## Actors by job
+
+### Find winning e-commerce products and audit sellers
+
+- [studio001/tiktok-shop-products-sellers-api](https://apify.com/studio001/tiktok-shop-products-sellers-api): Pull TikTok Shop US products by category, keyword, store or product URL, with SKUs, sold counts, ratings, reviews and seller metrics. Price: $3.00 Free / $2.40 Gold per 1K.
+- [studio001/tiktok-shop-best-sellers-scraper](https://apify.com/studio001/tiktok-shop-best-sellers-scraper): Rank TikTok Shop US best sellers per category or keyword, with estimated GMV, discount and a sales-velocity tier. Price: $2.50 Free / $1.80 Gold per 1K.
+- [studio001/tiktok-shop-seller-store-scraper](https://apify.com/studio001/tiktok-shop-seller-store-scraper): Audit a TikTok Shop seller storefront: shop sold count, followers, rating and the full product catalog. Price: $2.50 Free / $1.80 Gold per 1K.
+- [studio001/oliveyoung-global-kr-beauty-api](https://apify.com/studio001/oliveyoung-global-kr-beauty-api): Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings. Price: $2.50 Free / $1.80 Gold per 1K.
+- [studio001/coupang-search-detail-pro-api](https://apify.com/studio001/coupang-search-detail-pro-api): Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag. Price: $2.00 Free / $1.40 Gold per 1K.
+
+### Watch competitors: ads, traffic, AI-search presence, demand
+
+- [studio001/google-ads-transparency-direct-rpc](https://apify.com/studio001/google-ads-transparency-direct-rpc): List an advertiser's search, image and video ads from the Google Ads Transparency Center. Price: $1.00 Free / $0.70 Gold per 1K.
+- [studio001/similarweb-traffic-channel-intel-api](https://apify.com/studio001/similarweb-traffic-channel-intel-api): Get a domain's traffic estimate, channel mix, top keywords and competitors from public Similarweb pages. Price: $12.00 Free / $9.00 Gold per 1K.
+- [studio001/ai-search-aeo-brand-monitor](https://apify.com/studio001/ai-search-aeo-brand-monitor): Check whether a brand shows up in Google AI Overviews, Perplexity and ChatGPT answers for your queries. Price: $25.00 Free / $18.00 Gold per 1K.
+- [studio001/google-trends-keyword-intel-api](https://apify.com/studio001/google-trends-keyword-intel-api) (launching): Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords. Price: $2.50 / 1K at Gold (announced, not live yet).
+
+### Build and verify B2B lead lists
+
+- [studio001/b2b-email-finder-smtp-mx-verifier](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier): Verify B2B email deliverability with MX, SMTP and DNS (SPF/DMARC) checks. Price: $0.75 Free / $0.49 Gold per 1K.
+- [studio001/ats-jobs-direct-api](https://apify.com/studio001/ats-jobs-direct-api): Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals. Price: $2.00 Free / $1.20 Gold per 1K.
+
+### Turn video and social posts into text for AI and RAG
+
+- [studio001/youtube-transcript-chapters-pro-api](https://apify.com/studio001/youtube-transcript-chapters-pro-api): Turn YouTube videos into transcripts with chapters (plain text, SRT, VTT, chapter markdown) for RAG. Price: $2.00 Free / $1.20 Gold per 1K.
+- [studio001/instagram-reels-ai-transcript-hook-extractor](https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor): Transcribe public Instagram Reels and extract the opening 3-second hook. Price: $5.00 Free / $3.80 Gold per 1K.
+- [studio001/youtube-channel-search-pro-api](https://apify.com/studio001/youtube-channel-search-pro-api): Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds. Price: $2.50 Free / $1.50 Gold per 1K.
+- [studio001/naver-blog-cafe-pro-scraper](https://apify.com/studio001/naver-blog-cafe-pro-scraper): Collect Korean Naver Blog and Naver Cafe posts by keyword, with comments. Price: $2.00 Free / $1.40 Gold per 1K.
+
+### Monitor hotel prices across booking sites
+
+- [studio001/google-hotels-multi-ota-monitor](https://apify.com/studio001/google-hotels-multi-ota-monitor): Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. Price: $3.00 Free / $2.00 Gold per 1K.
+
+Contact: studio001.kr@gmail.com

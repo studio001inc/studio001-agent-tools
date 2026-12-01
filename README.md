@@ -1,0 +1,123 @@
+# Studio 001 agent tools
+
+One MCP server URL that pins all 16 Studio 001 Actors on Apify into a single tool list, so an AI agent
+can call them directly without browsing a store. TikTok Shop products, best sellers and seller stores;
+Google Ads Transparency; Similarweb traffic; AI-search (AI Overviews, Perplexity, ChatGPT) visibility;
+B2B email verification; ATS job boards; YouTube and Instagram transcripts; Korean e-commerce; Google Hotels.
+
+Every Actor is pay-per-event on Apify: you pay per delivered item at the price shown on its Store page,
+and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and current prices live at
+[apify.com/studio001](https://apify.com/studio001).
+
+- **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://yeongjunyoo.github.io/studio001-agent-tools/)
+  (live prices, 30-day users, ratings, including where competitors are cheaper or more established).
+- **Machine-readable summary:** [`llms.txt`](./llms.txt)
+- **Code samples, n8n workflows, Clay recipes:** [studio001-apify-clients](https://github.com/yeongjunyoo/studio001-apify-clients)
+
+## The pinned URL
+
+```
+https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor
+```
+
+Streamable HTTP. Authenticate with `Authorization: Bearer <your Apify API token>`, or let your client
+run Apify's OAuth sign-in. Each pinned Actor becomes its own tool, named `studio001--<actor-name>`.
+`actors,docs,tasks` adds Apify's helper tools: `fetch-actor-details` (read an Actor's input schema
+before calling it), `call-actor`, docs search, and saved/published tasks. This follows the
+[Apify MCP server docs](https://docs.apify.com/platform/integrations/mcp): Actors and tool
+categories go in the same comma-separated `tools` parameter.
+
+**Smaller tool list:** keep only `fetch-actor-details` plus the Actors you want, e.g.
+`https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper`.
+The full lean URL is in [`configs/lean_url.json`](./configs/lean_url.json).
+
+## Install
+
+Get a token first: Apify Console, **Settings > API & Integrations**, then `export APIFY_TOKEN="apify_api_..."`.
+The configs in this repo only reference `APIFY_TOKEN`; they never contain a token value.
+
+| Client | One-line install / config |
+|---|---|
+| **Claude Code** | `claude mcp add --transport http studio001-apify "<pinned URL>" --header "Authorization: Bearer $APIFY_TOKEN"` or as a plugin: `claude plugin marketplace add yeongjunyoo/studio001-agent-tools && claude plugin install studio001-agent-tools@studio001` |
+| **Claude Desktop** | Settings > Connectors > Add custom connector > paste the pinned URL (Apify OAuth sign-in), or copy [`configs/claude_desktop_config.json`](./configs/claude_desktop_config.json) into `claude_desktop_config.json` (uses `mcp-remote`) |
+| **Cursor** | Copy [`configs/cursor_mcp.json`](./configs/cursor_mcp.json) to `~/.cursor/mcp.json` or `.cursor/mcp.json` (reads `${env:APIFY_TOKEN}`) |
+| **VS Code** | Copy [`configs/vscode_mcp.json`](./configs/vscode_mcp.json) to `.vscode/mcp.json` (prompts for the token once, stores it securely) |
+| **Windsurf** | Merge [`configs/windsurf_mcp_config.json`](./configs/windsurf_mcp_config.json) into `~/.codeium/windsurf/mcp_config.json` (uses `serverUrl`) |
+| **Gemini CLI** | `gemini extensions install https://github.com/yeongjunyoo/studio001-agent-tools` (asks for the token), or merge [`configs/gemini_settings.json`](./configs/gemini_settings.json) |
+| **Any MCP client** | Add a streamable-HTTP server with the pinned URL and the `Authorization: Bearer <token>` header |
+
+Check it works: ask your agent to call `fetch-actor-details` for `studio001/tiktok-shop-best-sellers-scraper`.
+It returns the input schema and the charged events. Reading Actor details costs nothing.
+
+## The Actors, grouped by job
+
+<!-- ACTOR-TABLE:START -->
+### Find winning e-commerce products and audit sellers
+
+| Actor | What it does | Main price (Free / Gold tier) | Status |
+|---|---|---|---|
+| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api) | Pull TikTok Shop US products by category, keyword, store or product URL, with SKUs, sold counts, ratings, reviews and seller metrics. | $3.00 Free / $2.40 Gold per 1K · per TikTok Shop listing product scraped | Live |
+| [`studio001/tiktok-shop-best-sellers-scraper`](https://apify.com/studio001/tiktok-shop-best-sellers-scraper) | Rank TikTok Shop US best sellers per category or keyword, with estimated GMV, discount and a sales-velocity tier. | $2.50 Free / $1.80 Gold per 1K · per TikTok Shop best seller product ranked | Live |
+| [`studio001/tiktok-shop-seller-store-scraper`](https://apify.com/studio001/tiktok-shop-seller-store-scraper) | Audit a TikTok Shop seller storefront: shop sold count, followers, rating and the full product catalog. | $2.50 Free / $1.80 Gold per 1K · per TikTok Shop store product scraped | Live |
+| [`studio001/oliveyoung-global-kr-beauty-api`](https://apify.com/studio001/oliveyoung-global-kr-beauty-api) | Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings. | $2.50 Free / $1.80 Gold per 1K · per OliveYoung product or keyword extracted | Live |
+| [`studio001/coupang-search-detail-pro-api`](https://apify.com/studio001/coupang-search-detail-pro-api) | Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag. | $2.00 Free / $1.40 Gold per 1K · per Coupang search product scraped | Live |
+
+### Watch competitors: ads, traffic, AI-search presence, demand
+
+| Actor | What it does | Main price (Free / Gold tier) | Status |
+|---|---|---|---|
+| [`studio001/google-ads-transparency-direct-rpc`](https://apify.com/studio001/google-ads-transparency-direct-rpc) | List an advertiser's search, image and video ads from the Google Ads Transparency Center. | $1.00 Free / $0.70 Gold per 1K · per Ad creative scraped | Live |
+| [`studio001/similarweb-traffic-channel-intel-api`](https://apify.com/studio001/similarweb-traffic-channel-intel-api) | Get a domain's traffic estimate, channel mix, top keywords and competitors from public Similarweb pages. | $12.00 Free / $9.00 Gold per 1K · per Similarweb domain analyzed | Live |
+| [`studio001/ai-search-aeo-brand-monitor`](https://apify.com/studio001/ai-search-aeo-brand-monitor) | Check whether a brand shows up in Google AI Overviews, Perplexity and ChatGPT answers for your queries. | $25.00 Free / $18.00 Gold per 1K · per Google AI Overview query checked | Live |
+| [`studio001/google-trends-keyword-intel-api`](https://apify.com/studio001/google-trends-keyword-intel-api) | Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords. | $2.50 / 1K at Gold (announced, not live yet) | Launching |
+
+### Build and verify B2B lead lists
+
+| Actor | What it does | Main price (Free / Gold tier) | Status |
+|---|---|---|---|
+| [`studio001/b2b-email-finder-smtp-mx-verifier`](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier) | Verify B2B email deliverability with MX, SMTP and DNS (SPF/DMARC) checks. | $0.75 Free / $0.49 Gold per 1K · per Verified deliverable email | Live |
+| [`studio001/ats-jobs-direct-api`](https://apify.com/studio001/ats-jobs-direct-api) | Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals. | $2.00 Free / $1.20 Gold per 1K · per ATS job posting extracted | Live |
+
+### Turn video and social posts into text for AI and RAG
+
+| Actor | What it does | Main price (Free / Gold tier) | Status |
+|---|---|---|---|
+| [`studio001/youtube-transcript-chapters-pro-api`](https://apify.com/studio001/youtube-transcript-chapters-pro-api) | Turn YouTube videos into transcripts with chapters (plain text, SRT, VTT, chapter markdown) for RAG. | $2.00 Free / $1.20 Gold per 1K · per Transcript extracted | Live |
+| [`studio001/instagram-reels-ai-transcript-hook-extractor`](https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor) | Transcribe public Instagram Reels and extract the opening 3-second hook. | $5.00 Free / $3.80 Gold per 1K · per Reel transcribed | Live |
+| [`studio001/youtube-channel-search-pro-api`](https://apify.com/studio001/youtube-channel-search-pro-api) | Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds. | $2.50 Free / $1.50 Gold per 1K · per YouTube channel discovered or resolved | Live |
+| [`studio001/naver-blog-cafe-pro-scraper`](https://apify.com/studio001/naver-blog-cafe-pro-scraper) | Collect Korean Naver Blog and Naver Cafe posts by keyword, with comments. | $2.00 Free / $1.40 Gold per 1K · per Naver Blog/Cafe post extracted | Live |
+
+### Monitor hotel prices across booking sites
+
+| Actor | What it does | Main price (Free / Gold tier) | Status |
+|---|---|---|---|
+| [`studio001/google-hotels-multi-ota-monitor`](https://apify.com/studio001/google-hotels-multi-ota-monitor) | Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. | $3.00 Free / $2.00 Gold per 1K · per Hotel item scraped | Live |
+
+_Prices read live from the Apify Store API at 2026-12-01T01:22:28Z (UTC). The Store page is the source of truth._
+<!-- ACTOR-TABLE:END -->
+
+## Agent skill
+
+[`skills/apify-tiktok-shop-winning-products/`](./skills/apify-tiktok-shop-winning-products/SKILL.md) tells an agent
+how to find winning TikTok Shop US products and audit the sellers behind them with the three TikTok Shop Actors:
+which Actor to call for which question, real input and output field names, costs and failure modes.
+Install it with `npx skills add yeongjunyoo/studio001-agent-tools` or copy the folder into your agent's skills directory.
+
+## Rebuild
+
+Everything generated here comes from two scripts and the catalog in [`scripts/catalog.py`](./scripts/catalog.py):
+
+```bash
+python scripts/build_configs.py   # MCP client configs, plugin manifests (offline)
+python scripts/build_compare.py   # live Store data -> docs/index.html, docs/compare.json, README table, llms.txt
+python scripts/check.py           # every JSON file parses, every README/llms.txt link answers HTTP 200
+```
+
+## Contact
+
+Need a custom data pipeline or a field the Actors don't return yet? [studio001.kr@gmail.com](mailto:studio001.kr@gmail.com)
+or open an issue. Studio 001 builds and maintains every Actor listed here; this repo routes to our own paid Actors.
+
+## License
+
+MIT. See [LICENSE](./LICENSE).
