@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-01T14:25:50Z",
-  "finished_at": "2026-12-01T14:27:01Z",
+  "fetched_at": "2026-12-01T14:58:43Z",
+  "finished_at": "2026-12-01T14:59:43Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:10Z",
+      "fetched_at": "2026-12-01T14:58:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -111,7 +111,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:17Z",
+      "fetched_at": "2026-12-01T14:58:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -210,7 +210,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:21Z",
+      "fetched_at": "2026-12-01T14:58:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -308,7 +308,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:23Z",
+      "fetched_at": "2026-12-01T14:58:54Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -406,7 +406,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:25Z",
+      "fetched_at": "2026-12-01T14:58:56Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -505,7 +505,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:27Z",
+      "fetched_at": "2026-12-01T14:58:58Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:29Z",
+      "fetched_at": "2026-12-01T14:59:00Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -701,7 +701,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:31Z",
+      "fetched_at": "2026-12-01T14:59:02Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -799,7 +799,7 @@
         "trends"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-01T14:26:33Z",
+      "fetched_at": "2026-12-01T14:59:04Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -887,7 +887,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:36Z",
+      "fetched_at": "2026-12-01T14:59:06Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -985,7 +985,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:38Z",
+      "fetched_at": "2026-12-01T14:59:09Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1083,7 +1083,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:40Z",
+      "fetched_at": "2026-12-01T14:59:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1182,7 +1182,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:41Z",
+      "fetched_at": "2026-12-01T14:59:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1253,7 +1253,7 @@
           "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
           "url": "https://apify.com/tubetext/instagram-reels-transcript",
           "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
-          "users30d": 1065,
+          "users30d": 1063,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1281,7 +1281,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:44Z",
+      "fetched_at": "2026-12-01T14:59:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1379,7 +1379,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:46Z",
+      "fetched_at": "2026-12-01T14:59:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1477,7 +1477,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:48Z",
+      "fetched_at": "2026-12-01T14:59:20Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1576,7 +1576,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:50Z",
+      "fetched_at": "2026-12-01T14:59:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -1674,7 +1674,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:53Z",
+      "fetched_at": "2026-12-01T14:59:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -1772,7 +1772,7 @@
         "combinator"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:55Z",
+      "fetched_at": "2026-12-01T14:59:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ycombinator-companies-founders-api",
@@ -1870,7 +1870,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:57Z",
+      "fetched_at": "2026-12-01T14:59:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -1968,7 +1968,7 @@
         "sec"
       ],
       "status": "live",
-      "fetched_at": "2026-12-01T14:26:59Z",
+      "fetched_at": "2026-12-01T14:59:31Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/sec-edgar-filings-insider-api",
@@ -2053,6 +2053,446 @@
             "start_fee": 0.01,
             "monthly": null,
             "note": "plus $0.01 per run (start fee)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hacker-news-show-hiring-intel-api",
+      "group": "leads",
+      "job": "Search Hacker News stories, Show HN launches and parsed monthly Who's Hiring jobs (company, remote, salary, apply URLs).",
+      "query": "hacker news",
+      "must": [
+        "hacker"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T14:59:33Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/hacker-news-show-hiring-intel-api",
+        "title": "Hacker News Show HN & Who's Hiring Jobs API",
+        "url": "https://apify.com/studio001/hacker-news-show-hiring-intel-api",
+        "description": "Search Hacker News stories, Show HN launches and parsed monthly Who's Hiring jobs (company, remote, salary, apply URLs).",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.00 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "epctex/hackernews-scraper",
+          "title": "Hacker News Data Scraper",
+          "url": "https://apify.com/epctex/hackernews-scraper",
+          "description": "Extract Y Combinator's Hacker News based on any search criteria. Crawl the front page, Show HN, Ask HN, news, job listings, and historical data. Get links, titles, comments, ratings, and more!",
+          "users30d": 11,
+          "rating": 5,
+          "reviews": 7,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 0.3,
+            "gold_per_1k": 0.3,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "gentle_cloud/hacker-news-scraper",
+          "title": "Hacker News Scraper",
+          "url": "https://apify.com/gentle_cloud/hacker-news-scraper",
+          "description": "Scrape Hacker News stories, comments, and user data. Supports top/new/best/ask/show/job story feeds and full-text keyword search via the Algolia API. Extract titles, URLs, scores, authors, comment counts, and timestamps.",
+          "users30d": 73,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 0.2,
+            "gold_per_1k": 0.1,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "ryanclinton/hackernews-search",
+          "title": "Hacker News Search — Stories, Comments & Developer Sentiment",
+          "url": "https://apify.com/ryanclinton/hackernews-search",
+          "description": "Search and extract stories, comments, polls, Show HN, and Ask HN posts from Hacker News. This actor uses the Algolia HN Search API to find content by keyword, filter by author, date range, minimum points, and comment count -- then returns clean, structured JSON ready for analysis, monitoring, or ...",
+          "users30d": 33,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "story-fetched",
+            "event_title": "Story fetched",
+            "free_per_1k": 5.0,
+            "gold_per_1k": 1.2,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "npm-pypi-package-health-intel-api",
+      "group": "competitive",
+      "job": "Inspect npm and PyPI packages for monthly downloads, SPDX licenses, release cadence, dependencies and PyPI vulnerabilities.",
+      "query": "npm package",
+      "must": [
+        "npm"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T14:59:35Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/npm-pypi-package-health-intel-api",
+        "title": "npm & PyPI Package Health, Downloads & Vulnerability API",
+        "url": "https://apify.com/studio001/npm-pypi-package-health-intel-api",
+        "description": "Inspect npm and PyPI packages for monthly downloads, SPDX licenses, release cadence, dependencies and PyPI vulnerabilities.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "benthepythondev/npm-package-scraper",
+          "title": "📦 npm Package Scraper - Downloads & Dependencies",
+          "url": "https://apify.com/benthepythondev/npm-package-scraper",
+          "description": "Extract npm package data with download stats, dependencies, maintainers, and quality scores. Search by keyword, author, or get popular packages. Perfect for JavaScript ecosystem research, competitor tracking, and dependency analysis. Fast API-based extraction, pay-per-result.",
+          "users30d": 0,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "automa-flow/javascript-code-runner",
+          "title": "JavaScript & TypeScript Code Runner - npm, Rows In/Out",
+          "url": "https://apify.com/automa-flow/javascript-code-runner",
+          "description": "Run your JavaScript or TypeScript main() on rows from a Dataset, JSON or n8n in one API call, or a Node.js script on a schedule. npm packages from a field, lodash, cheerio and csv tools preinstalled, encrypted secrets as environment variables, rows back with per-item status.",
+          "users30d": 10,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "code-run",
+            "event_title": "Code run",
+            "free_per_1k": 4.0,
+            "gold_per_1k": 4.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.0003,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "glowing_glove/npm-package-security-maintenance-auditor",
+          "title": "NPM Package Security & Maintenance Auditor",
+          "url": "https://apify.com/glowing_glove/npm-package-security-maintenance-auditor",
+          "description": "Audit npm packages for latest version, release freshness, license, repository links, deprecation status, and maintenance risk.",
+          "users30d": 2,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "auditedNpmPackage",
+            "event_title": "audited npm package",
+            "free_per_1k": 22.0,
+            "gold_per_1k": 22.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pubmed-arxiv-research-rag-api",
+      "group": "content",
+      "job": "Search NCBI PubMed and arXiv papers with structured abstracts, DOIs, MeSH terms, PDF links and clean RAG Markdown.",
+      "query": "pubmed",
+      "must": [
+        "pubmed"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T14:59:37Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/pubmed-arxiv-research-rag-api",
+        "title": "PubMed & arXiv Research Papers to RAG Markdown API",
+        "url": "https://apify.com/studio001/pubmed-arxiv-research-rag-api",
+        "description": "Search NCBI PubMed and arXiv papers with structured abstracts, DOIs, MeSH terms, PDF links and clean RAG Markdown.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "easyapi/pubmed-search-scraper",
+          "title": "PubMed Search Scraper",
+          "url": "https://apify.com/easyapi/pubmed-search-scraper",
+          "description": "Scrape research papers and academic articles from PubMed based on search terms. Extract comprehensive article metadata including titles, authors, citations, abstracts, and more. Perfect for medical research and literature reviews.",
+          "users30d": 6,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.99,
+            "gold_per_1k": 2.99,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.09,
+            "monthly": null,
+            "note": "plus $0.09 per run (start fee)"
+          }
+        },
+        {
+          "id": "scrapestorm/pubmed-articles-scraper",
+          "title": "PubMed Articles Scraper 📚🎓",
+          "url": "https://apify.com/scrapestorm/pubmed-articles-scraper",
+          "description": "Easily retrieve relevant academic articles from PubMed with this powerful scraper 🔍. Customize results with filters like max items to extract 🔢 and sorting options like \"e.g Best match\" 🏆. Ideal for medical research, scientific papers, and gathering references fast! 🌍",
+          "users30d": 1,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.89,
+            "gold_per_1k": 2.89,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "scrapestorm/pubmed-articles-scraper---pay-per-results",
+          "title": "PubMed Articles Scraper 📚🎓 - Pay per results",
+          "url": "https://apify.com/scrapestorm/pubmed-articles-scraper---pay-per-results",
+          "description": "Easily retrieve relevant academic articles from PubMed with this powerful scraper 🔍. Customize results with filters like max items to extract 🔢 and sorting options like \"e.g Best match\" 🏆. Ideal for medical research, scientific papers, and gathering references fast! 🌍",
+          "users30d": 3,
+          "rating": 5,
+          "reviews": 3,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 9.99,
+            "gold_per_1k": 9.99,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "polymarket-markets-orderbook-intel-api",
+      "group": "finance",
+      "job": "Track active Polymarket prediction markets with live implied probabilities, 24h volume, liquidity and bid-ask spreads.",
+      "query": "polymarket",
+      "must": [
+        "polymarket"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T14:59:39Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/polymarket-markets-orderbook-intel-api",
+        "title": "Polymarket Prediction Markets, Odds & Liquidity API",
+        "url": "https://apify.com/studio001/polymarket-markets-orderbook-intel-api",
+        "description": "Track active Polymarket prediction markets with live implied probabilities, 24h volume, liquidity and bid-ask spreads.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "scrapemint/polymarket-market-monitor",
+          "title": "Polymarket Prediction Market Tracker by Category",
+          "url": "https://apify.com/scrapemint/polymarket-market-monitor",
+          "description": "Pull Polymarket prediction markets by category, keyword, min volume, liquidity, and price move. Returns deduped JSON with question, outcomes, prices, 24h volume, and end date. Uses the official Polymarket Gamma API.",
+          "users30d": 12,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "market_signal",
+            "event_title": "Polymarket market signal",
+            "free_per_1k": 12.0,
+            "gold_per_1k": 12.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "logiover/polymarket-events-odds-ai-scraper",
+          "title": "Polymarket Scraper - Prediction Market Odds API",
+          "url": "https://apify.com/logiover/polymarket-events-odds-ai-scraper",
+          "description": "Polymarket unofficial API alternative: scrape events, odds, sports scores, AI analysis and tweet signals. Export prediction market data to CSV/JSON.",
+          "users30d": 2,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.5,
+            "gold_per_1k": 1.75,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "scrapebench/kalshi-polymarket-prediction-market-scraper",
+          "title": "Kalshi & Polymarket Prediction Market Odds Scraper",
+          "url": "https://apify.com/scrapebench/kalshi-polymarket-prediction-market-scraper",
+          "description": "Get live prediction market odds from Kalshi and Polymarket by keyword, category or series: one row per market with question, yes/no prices, implied probability, volume, liquidity, close time and result, in one schema. Weather markets add city, station and temperature bracket. $0.0015 per market.",
+          "users30d": 15,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "market",
+            "event_title": "Market",
+            "free_per_1k": 1.5,
+            "gold_per_1k": 1.5,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "chrome-web-store-extensions-intel-api",
+      "group": "ecommerce",
+      "job": "Extract Chrome Web Store extensions with exact user counts, ratings, versions, Manifest V3 info and public developer emails.",
+      "query": "chrome web store",
+      "must": [
+        "chrome"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-01T14:59:41Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/chrome-web-store-extensions-intel-api",
+        "title": "Chrome Web Store Extensions & Publisher Intel API",
+        "url": "https://apify.com/studio001/chrome-web-store-extensions-intel-api",
+        "description": "Extract Chrome Web Store extensions with exact user counts, ratings, versions, Manifest V3 info and public developer emails.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "calm_builder/chrome-web-store-scraper",
+          "title": "Chrome Web Store Extension",
+          "url": "https://apify.com/calm_builder/chrome-web-store-scraper",
+          "description": "Scrape Chrome Web Store extensions by keyword, category or URL. Get ratings, users, developer emails and phones, permissions and reviews (newest or lowest rated first), and download extension source code as .zip. Filter by rating, users and publisher.",
+          "users30d": 45,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Extension result",
+            "free_per_1k": 1.2,
+            "gold_per_1k": 0.5,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.001,
+            "monthly": null,
+            "note": "plus $0.001 per run (start fee)"
+          }
+        },
+        {
+          "id": "automation-lab/chrome-web-store-reviews-scraper",
+          "title": "Chrome Web Store Reviews Scraper",
+          "url": "https://apify.com/automation-lab/chrome-web-store-reviews-scraper",
+          "description": "Scrape public Chrome Web Store extension reviews with ratings, reviewer names, dates, versions, locales, helpful votes, and source URLs.",
+          "users30d": 33,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "review",
+            "event_title": "Review extracted",
+            "free_per_1k": 0.115,
+            "gold_per_1k": 0.06,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "scrapers_lat/chrome-web-store-scraper",
+          "title": "Chrome Web Store Extensions Scraper",
+          "url": "https://apify.com/scrapers_lat/chrome-web-store-scraper",
+          "description": "Scrape Chrome Web Store extensions by keyword or category. Get each extension's name, developer, install count, rating, version, last updated date, category, description, website and developer contact. Export to JSON, CSV or Excel.",
+          "users30d": 0,
+          "rating": 4.999999999999999,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "result",
+            "event_title": "Result",
+            "free_per_1k": 8.0,
+            "gold_per_1k": 6.8,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
           }
         }
       ]
