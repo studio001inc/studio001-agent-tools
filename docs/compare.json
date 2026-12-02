@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T14:26:13Z",
-  "finished_at": "2026-12-02T14:27:10Z",
+  "fetched_at": "2026-12-02T14:54:21Z",
+  "finished_at": "2026-12-02T14:55:30Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:15Z",
+      "fetched_at": "2026-12-02T14:54:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -111,7 +111,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:17Z",
+      "fetched_at": "2026-12-02T14:54:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -210,7 +210,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:19Z",
+      "fetched_at": "2026-12-02T14:54:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -308,7 +308,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:21Z",
+      "fetched_at": "2026-12-02T14:54:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -406,7 +406,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:23Z",
+      "fetched_at": "2026-12-02T14:54:33Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -505,7 +505,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:25Z",
+      "fetched_at": "2026-12-02T14:54:35Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:27Z",
+      "fetched_at": "2026-12-02T14:54:37Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -701,7 +701,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:29Z",
+      "fetched_at": "2026-12-02T14:54:39Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -799,7 +799,7 @@
         "trends"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:26:32Z",
+      "fetched_at": "2026-12-02T14:54:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -887,7 +887,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:34Z",
+      "fetched_at": "2026-12-02T14:54:44Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -985,7 +985,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:36Z",
+      "fetched_at": "2026-12-02T14:54:46Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1083,7 +1083,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:38Z",
+      "fetched_at": "2026-12-02T14:54:48Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1182,7 +1182,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:40Z",
+      "fetched_at": "2026-12-02T14:54:50Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1281,7 +1281,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:43Z",
+      "fetched_at": "2026-12-02T14:54:52Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1379,7 +1379,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:45Z",
+      "fetched_at": "2026-12-02T14:54:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1477,7 +1477,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:47Z",
+      "fetched_at": "2026-12-02T14:54:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1576,7 +1576,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:49Z",
+      "fetched_at": "2026-12-02T14:54:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -1674,7 +1674,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:51Z",
+      "fetched_at": "2026-12-02T14:55:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -1772,7 +1772,7 @@
         "combinator"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:53Z",
+      "fetched_at": "2026-12-02T14:55:03Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ycombinator-companies-founders-api",
@@ -1870,7 +1870,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:55Z",
+      "fetched_at": "2026-12-02T14:55:05Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -1968,7 +1968,7 @@
         "sec"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:26:58Z",
+      "fetched_at": "2026-12-02T14:55:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/sec-edgar-filings-insider-api",
@@ -2066,7 +2066,7 @@
         "hacker"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:27:00Z",
+      "fetched_at": "2026-12-02T14:55:09Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/hacker-news-show-hiring-intel-api",
@@ -2154,7 +2154,7 @@
         "npm"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:27:02Z",
+      "fetched_at": "2026-12-02T14:55:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/npm-pypi-package-health-intel-api",
@@ -2242,7 +2242,7 @@
         "pubmed"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:27:04Z",
+      "fetched_at": "2026-12-02T14:55:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/pubmed-arxiv-research-rag-api",
@@ -2330,7 +2330,7 @@
         "polymarket"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:27:06Z",
+      "fetched_at": "2026-12-02T14:55:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/polymarket-markets-orderbook-intel-api",
@@ -2418,7 +2418,7 @@
         "chrome"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:27:08Z",
+      "fetched_at": "2026-12-02T14:55:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -2489,6 +2489,446 @@
             "free_per_1k": 8.0,
             "gold_per_1k": 6.8,
             "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "enterprise-ats-workday-smartrecruiters-api",
+      "group": "leads",
+      "job": "Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals.",
+      "query": "workday jobs",
+      "must": [
+        "workday"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-02T14:55:20Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
+        "title": "Enterprise ATS Jobs API (Workday, SmartRecruiters & Workable)",
+        "url": "https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api",
+        "description": "Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "fantastic-jobs/workday-jobs-api",
+          "title": "Workday Jobs API",
+          "url": "https://apify.com/fantastic-jobs/workday-jobs-api",
+          "description": "The perfect Workday Job Scraper API! Direct postings from thousands of company career sites. Enriched with AI and LinkedIn company data, with up to 60 fields per job! Powered by Fantastic.jobs",
+          "users30d": 200,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "job",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.2,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "gooyer.co/myworkdayjobs",
+          "title": "Workday Jobs Scraper — Every Job on Any Workday Careers Site",
+          "url": "https://apify.com/gooyer.co/myworkdayjobs",
+          "description": "Scrape jobs from any Workday careers site (myworkdayjobs.com, myworkdaysite.com). Paste a careers or job URL and get every open job: title, full description, locations, posting date, time type and hiring entity. Filter by date and location. Big sites fully covered.",
+          "users30d": 22,
+          "rating": 4.8064034667880495,
+          "reviews": 3,
+          "price": {
+            "model": "FREE",
+            "event": null,
+            "event_title": null,
+            "free_per_1k": 0.0,
+            "gold_per_1k": 0.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": "free Actor; you pay only Apify platform usage"
+          }
+        },
+        {
+          "id": "miladamirzadeh/workday-job-scraper-fast-edition",
+          "title": "Workday Jobs Scraper & API (Fast Edition)",
+          "url": "https://apify.com/miladamirzadeh/workday-job-scraper-fast-edition",
+          "description": "Extract structured jobs from one or multiple public Workday career sites in a single run. Get titles, multiple locations, country, job IDs, posting dates, employment type, descriptions, qualifications, and direct URLs. Filter results, export datasets, use the API, or schedule recurring collection.",
+          "users30d": 90,
+          "rating": 4.8814530619653915,
+          "reviews": 4,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 1.0,
+            "gold_per_1k": 0.85,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "remote-jobs-multi-board-api",
+      "group": "leads",
+      "job": "Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries.",
+      "query": "remote jobs",
+      "must": [
+        "remote"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-02T14:55:22Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/remote-jobs-multi-board-api",
+        "title": "Remote Jobs Multi-Board API (RemoteOK, WWR, Himalayas, Jobicy)",
+        "url": "https://apify.com/studio001/remote-jobs-multi-board-api",
+        "description": "Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "openclawai/job-board-scraper",
+          "title": "Jobs API, Job Scraper: LinkedIn Jobs, Indeed, Glassdoor Scraper",
+          "url": "https://apify.com/openclawai/job-board-scraper",
+          "description": "Jobs API & jobs scraper: LinkedIn jobs, Indeed API, Glassdoor jobs, remote jobs, ZipRecruiter & more job boards in one run. A LinkedIn jobs scraper, Indeed scraper and Glassdoor scraper in one: title, company, salary, location, full description as JSON/CSV. No login. MCP-ready.",
+          "users30d": 1493,
+          "rating": 5,
+          "reviews": 8,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "job-scraped",
+            "event_title": "Job",
+            "free_per_1k": 5.0,
+            "gold_per_1k": 3.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "hirebase/remote-jobs",
+          "title": "Remote Jobs Scraper - Work From Home Job Listings",
+          "url": "https://apify.com/hirebase/remote-jobs",
+          "description": "Scrape 230,000+ live remote job listings directly from company career pages across 20+ ATS platforms. No job-board reposts, no expired or ghost jobs. Filter by keyword, title, category, salary, experience, visa sponsorship and more.",
+          "users30d": 196,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 5.0,
+            "gold_per_1k": 5.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.001,
+            "monthly": null,
+            "note": "plus $0.001 per run (start fee)"
+          }
+        },
+        {
+          "id": "inlifeprojects/himalayas-jobs-scraper",
+          "title": "Himalayas Remote Jobs Scraper",
+          "url": "https://apify.com/inlifeprojects/himalayas-jobs-scraper",
+          "description": "Scrape remote job listings from Himalayas.app public API. Filter by keyword, seniority, employment type, country, and worldwide availability. Returns structured job data with salary, company info, and apply links. No API key required.",
+          "users30d": 199,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 1.0,
+            "gold_per_1k": 1.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "github-trending-repos-intel-api",
+      "group": "competitive",
+      "job": "Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats.",
+      "query": "github trending",
+      "must": [
+        "github"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-02T14:55:24Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/github-trending-repos-intel-api",
+        "title": "GitHub Trending Repos & Developers Intel API ($1.20/1K)",
+        "url": "https://apify.com/studio001/github-trending-repos-intel-api",
+        "description": "Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "viralanalyzer/github-trending-scraper",
+          "title": "GitHub Trending Scraper - Repos, Stars & Developers",
+          "url": "https://apify.com/viralanalyzer/github-trending-scraper",
+          "description": "Scrape GitHub trending repositories, stars, forks, languages, and developer profiles. Track open source trends daily/weekly/monthly.",
+          "users30d": 4,
+          "rating": 5,
+          "reviews": 4,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "repo-scraped",
+            "event_title": "Repository scraped",
+            "free_per_1k": 30.0,
+            "gold_per_1k": 15.75,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "automation-lab/github-trending-scraper",
+          "title": "GitHub Trending Scraper",
+          "url": "https://apify.com/automation-lab/github-trending-scraper",
+          "description": "Scrape GitHub Trending repositories by language and time range: today, this week, or this month. Extracts repo names, star counts, forks, star gains, and top contributors. Great for dev trend tracking, tech newsletters, and investment research. Export to JSON, CSV, or Excel.",
+          "users30d": 53,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "repo",
+            "event_title": "Repo extracted",
+            "free_per_1k": 1.15,
+            "gold_per_1k": 0.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "skootle/github-trending",
+          "title": "GitHub Trending Scraper for Developer Signals",
+          "url": "https://apify.com/skootle/github-trending",
+          "description": "Scrape GitHub Trending repositories by language and time window. Export repo names, descriptions, stars, forks, languages, owners, URLs, and agent-ready summaries for developer tooling, research, and AI monitoring.",
+          "users30d": 0,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "GitHub trending repo record",
+            "free_per_1k": 8.0,
+            "gold_per_1k": 5.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.01,
+            "monthly": null,
+            "note": "plus $0.01 per run (start fee)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "huggingface-models-datasets-intel-api",
+      "group": "competitive",
+      "job": "Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK.",
+      "query": "huggingface",
+      "must": [
+        "hugging"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-02T14:55:26Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/huggingface-models-datasets-intel-api",
+        "title": "Hugging Face Models, Datasets & Spaces Intel API ($1.50/1K)",
+        "url": "https://apify.com/studio001/huggingface-models-datasets-intel-api",
+        "description": "Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "recordsdata/huggingface-hub-scraper",
+          "title": "Hugging Face Scraper: Models, Datasets & Spaces",
+          "url": "https://apify.com/recordsdata/huggingface-hub-scraper",
+          "description": "Scrape Hugging Face Hub models, datasets and Spaces by keyword, author or task: downloads, likes, trending score, gated status, plus license, parameter count and file lists. Export CSV, Excel, JSON, XML. No login or API key. Pay per record from $0.015.",
+          "users30d": 1,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "model-record",
+            "event_title": "Model record",
+            "free_per_1k": 15.0,
+            "gold_per_1k": 12.27,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "david_flagg/huggingface-models",
+          "title": "Huggingface Models",
+          "url": "https://apify.com/david_flagg/huggingface-models",
+          "description": "Scrape model metadata from HuggingFace Hub — the largest open-source ML model \nregistry. Get downloads, likes, trending scores, licenses, tags, and          \narchitecture info for 1M+ models. Filter by task type, ML library, or author. \nUses the official HF API — no auth required.",
+          "users30d": 3,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 1.0,
+            "gold_per_1k": 1.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "zenolvepro/huggingface-daily-papers",
+          "title": "HuggingFace Daily Papers Scraper",
+          "url": "https://apify.com/zenolvepro/huggingface-daily-papers",
+          "description": "Scrape HuggingFace's Daily Papers feed: title, paper URL, and community upvote count for every trending AI/ML paper, ranked by votes. Powers research-intel dashboards, newsletter digests, and AI-lab/VC competitive tracking. No official bulk/list API exists. Pay per result.",
+          "users30d": 2,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 10.0,
+            "gold_per_1k": 10.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "apple-app-store-apps-reviews-api",
+      "group": "ecommerce",
+      "job": "Extract Apple App Store iOS/macOS app search rankings, bundle ID metadata, ratings, versions and live customer reviews.",
+      "query": "apple app store",
+      "must": [
+        "app store"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-02T14:55:28Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/apple-app-store-apps-reviews-api",
+        "title": "Apple App Store Apps & Reviews Intel API ($1.50/1K)",
+        "url": "https://apify.com/studio001/apple-app-store-apps-reviews-api",
+        "description": "Extract Apple App Store iOS/macOS app search rankings, bundle ID metadata, ratings, versions and live customer reviews.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "automation-lab/apple-app-store-scraper",
+          "title": "Apple App Store Scraper - iOS Apps, App Store Reviews & Charts",
+          "url": "https://apify.com/automation-lab/apple-app-store-scraper",
+          "description": "Scrape iOS App Store apps, reviews, search results and top charts from many countries and keywords in one run. Reviews with no 500 cap, developer replies, star/date filters and critical-first sort. 30+ app fields, 1–5 star histogram. No API key needed.",
+          "users30d": 242,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "app-detail",
+            "event_title": "App detail scraped",
+            "free_per_1k": 3.45,
+            "gold_per_1k": 1.8,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "thewolves/appstore-reviews-scraper",
+          "title": "App Store Reviews Scraper API | $0.10/1K Reviews",
+          "url": "https://apify.com/thewolves/appstore-reviews-scraper",
+          "description": "App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves.",
+          "users30d": 654,
+          "rating": 4.979383365719433,
+          "reviews": 10,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "review",
+            "free_per_1k": 0.1,
+            "gold_per_1k": 0.1,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "sourabhbgp/apple-app-store-scraper",
+          "title": "Apple App Store: Reviews, Apps, Charts & IAPs Scraper",
+          "url": "https://apify.com/sourabhbgp/apple-app-store-scraper",
+          "description": "Apple App Store data in 10 modes: app reviews (thousands per app per country), app details with ratings histogram, top charts, In-App Purchases, App Store events, similar apps, country availability matrix, developer portfolio, in-Store editorial, and search. 50+ countries. $2 per 1,000 rows, flat.",
+          "users30d": 58,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "result",
+            "event_title": "Result",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 2.0,
+            "tiered": false,
             "per_run": false,
             "start_fee": null,
             "monthly": null,
