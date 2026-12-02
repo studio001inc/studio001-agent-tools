@@ -73,8 +73,8 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/google-ads-transparency-direct-rpc`](https://apify.com/studio001/google-ads-transparency-direct-rpc) | List an advertiser's search, image and video ads from the Google Ads Transparency Center. | $1.00 Free / $0.70 Gold per 1K (event: Ad creative scraped) | Live |
 | [`studio001/similarweb-traffic-channel-intel-api`](https://apify.com/studio001/similarweb-traffic-channel-intel-api) | Get a domain's traffic estimate, channel mix, top keywords and competitors from public Similarweb pages. | $12.00 Free / $9.00 Gold per 1K (event: Similarweb domain analyzed) | Live |
 | [`studio001/ai-search-aeo-brand-monitor`](https://apify.com/studio001/ai-search-aeo-brand-monitor) | Check whether a brand shows up in Google AI Overviews, Perplexity and ChatGPT answers for your queries. | $25.00 Free / $18.00 Gold per 1K (event: Google AI Overview query checked) | Live |
-| [`studio001/google-trends-keyword-intel-api`](https://apify.com/studio001/google-trends-keyword-intel-api) | Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords. | $2.50 / 1K at Gold (announced, not live yet) | Launching |
-| [`studio001/npm-pypi-package-health-intel-api`](https://apify.com/studio001/npm-pypi-package-health-intel-api) | Inspect npm and PyPI packages for monthly downloads, SPDX licenses, release cadence, dependencies and PyPI vulnerabilities. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/google-trends-keyword-intel-api`](https://apify.com/studio001/google-trends-keyword-intel-api) | Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords. | announced at launch | Launching |
+| [`studio001/npm-pypi-package-health-intel-api`](https://apify.com/studio001/npm-pypi-package-health-intel-api) | Inspect npm and PyPI packages for monthly downloads, SPDX licenses, release cadence, dependencies and PyPI vulnerabilities. | announced at launch | Launching |
 
 ### Build and verify B2B lead lists
 
@@ -84,14 +84,14 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/ats-jobs-direct-api`](https://apify.com/studio001/ats-jobs-direct-api) | Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals. | $2.00 Free / $1.20 Gold per 1K (event: ATS job posting extracted) | Live |
 | [`studio001/website-tech-stack-whois-profiler`](https://apify.com/studio001/website-tech-stack-whois-profiler) | Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness. | $3.00 Free / $2.00 Gold per 1K (event: Website domain profiled) | Live |
 | [`studio001/ycombinator-companies-founders-api`](https://apify.com/studio001/ycombinator-companies-founders-api) | Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles. | $2.00 Free / $1.50 Gold per 1K (event: YC company extracted (catalog)) | Live |
-| [`studio001/hacker-news-show-hiring-intel-api`](https://apify.com/studio001/hacker-news-show-hiring-intel-api) | Search Hacker News stories, Show HN launches and parsed monthly Who's Hiring jobs (company, remote, salary, apply URLs). | $1.00 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/hacker-news-show-hiring-intel-api`](https://apify.com/studio001/hacker-news-show-hiring-intel-api) | Search Hacker News stories, Show HN launches and parsed monthly Who's Hiring jobs (company, remote, salary, apply URLs). | announced at launch | Launching |
 
 ### Track SEC filings, insider trades and financial disclosures
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
 | [`studio001/sec-edgar-filings-insider-api`](https://apify.com/studio001/sec-edgar-filings-insider-api) | Pull official SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider trading XML and US-GAAP XBRL key financials by ticker or CIK. | $2.50 Free / $1.80 Gold per 1K (event: SEC EDGAR filing extracted) | Live |
-| [`studio001/polymarket-markets-orderbook-intel-api`](https://apify.com/studio001/polymarket-markets-orderbook-intel-api) | Track active Polymarket prediction markets with live implied probabilities, 24h volume, liquidity and bid-ask spreads. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/polymarket-markets-orderbook-intel-api`](https://apify.com/studio001/polymarket-markets-orderbook-intel-api) | Track active Polymarket prediction markets with live implied probabilities, 24h volume, liquidity and bid-ask spreads. | announced at launch | Launching |
 
 ### Turn video, newsletters and social posts into text for AI and RAG
 
@@ -102,7 +102,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/youtube-channel-search-pro-api`](https://apify.com/studio001/youtube-channel-search-pro-api) | Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds. | $2.50 Free / $1.50 Gold per 1K (event: YouTube channel discovered or resolved) | Live |
 | [`studio001/naver-blog-cafe-pro-scraper`](https://apify.com/studio001/naver-blog-cafe-pro-scraper) | Collect Korean Naver Blog and Naver Cafe posts by keyword, with comments. | $2.00 Free / $1.40 Gold per 1K (event: Naver Blog/Cafe post extracted) | Live |
 | [`studio001/substack-newsletters-rag-api`](https://apify.com/studio001/substack-newsletters-rag-api) | Extract Substack newsletter posts (custom domains or *.substack.com) into clean denoised RAG Markdown with engagement stats. | $2.20 Free / $1.50 Gold per 1K (event: Substack post extracted) | Live |
-| [`studio001/pubmed-arxiv-research-rag-api`](https://apify.com/studio001/pubmed-arxiv-research-rag-api) | Search NCBI PubMed and arXiv papers with structured abstracts, DOIs, MeSH terms, PDF links and clean RAG Markdown. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/pubmed-arxiv-research-rag-api`](https://apify.com/studio001/pubmed-arxiv-research-rag-api) | Search NCBI PubMed and arXiv papers with structured abstracts, DOIs, MeSH terms, PDF links and clean RAG Markdown. | announced at launch | Launching |
 
 ### Monitor hotel prices across booking sites
 
@@ -110,7 +110,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 |---|---|---|---|
 | [`studio001/google-hotels-multi-ota-monitor`](https://apify.com/studio001/google-hotels-multi-ota-monitor) | Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. | $3.00 Free / $2.00 Gold per 1K (event: Hotel item scraped) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-01T14:58:43Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-02T14:26:13Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Agent skill
