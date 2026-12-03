@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-03T14:28:44Z",
-  "finished_at": "2026-12-03T14:29:47Z",
+  "fetched_at": "2026-12-03T14:53:56Z",
+  "finished_at": "2026-12-03T14:55:10Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:28:47Z",
+      "fetched_at": "2026-12-03T14:53:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -111,7 +111,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:28:49Z",
+      "fetched_at": "2026-12-03T14:54:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -210,7 +210,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:28:51Z",
+      "fetched_at": "2026-12-03T14:54:03Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -308,7 +308,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:28:53Z",
+      "fetched_at": "2026-12-03T14:54:05Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -406,7 +406,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:28:55Z",
+      "fetched_at": "2026-12-03T14:54:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -505,7 +505,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:28:57Z",
+      "fetched_at": "2026-12-03T14:54:09Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:28:59Z",
+      "fetched_at": "2026-12-03T14:54:11Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -701,7 +701,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:00Z",
+      "fetched_at": "2026-12-03T14:54:13Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -799,7 +799,7 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:03Z",
+      "fetched_at": "2026-12-03T14:54:15Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -897,7 +897,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:05Z",
+      "fetched_at": "2026-12-03T14:54:17Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -995,7 +995,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:07Z",
+      "fetched_at": "2026-12-03T14:54:19Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1093,7 +1093,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:09Z",
+      "fetched_at": "2026-12-03T14:54:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1192,7 +1192,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:10Z",
+      "fetched_at": "2026-12-03T14:54:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1291,7 +1291,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:12Z",
+      "fetched_at": "2026-12-03T14:54:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1389,7 +1389,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:14Z",
+      "fetched_at": "2026-12-03T14:54:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1487,7 +1487,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:16Z",
+      "fetched_at": "2026-12-03T14:54:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1586,7 +1586,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:18Z",
+      "fetched_at": "2026-12-03T14:54:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -1653,24 +1653,24 @@
           }
         },
         {
-          "id": "powerai/shopify-app-reviews-scraper",
-          "title": "Shopify App Reviews Scraper",
-          "url": "https://apify.com/powerai/shopify-app-reviews-scraper",
-          "description": "Scrape customer reviews from Shopify App Store by providing a review page URL, with automatic pagination and comprehensive review information extraction.",
-          "users30d": 4,
+          "id": "alwaysprimedev/shopify-app-store-scraper",
+          "title": "Shopify App Store Scraper",
+          "url": "https://apify.com/alwaysprimedev/shopify-app-store-scraper",
+          "description": "Scrape the Shopify App Store for app metadata, pricing tiers, ratings, reviews, and Built-for-Shopify badges. Designed for delta-tracking — daily price drops, rating shifts, and badge wins.",
+          "users30d": 58,
           "rating": 0,
           "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
             "event": "apify-default-dataset-item",
-            "event_title": "result",
-            "free_per_1k": 4.99,
-            "gold_per_1k": 4.99,
-            "tiered": false,
+            "event_title": "App",
+            "free_per_1k": 50.0,
+            "gold_per_1k": 2.5,
+            "tiered": true,
             "per_run": false,
-            "start_fee": 0.09,
+            "start_fee": 5e-05,
             "monthly": null,
-            "note": "plus $0.09 per run (start fee)"
+            "note": ""
           }
         }
       ]
@@ -1684,7 +1684,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:20Z",
+      "fetched_at": "2026-12-03T14:54:33Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -1782,7 +1782,7 @@
         "combinator"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:22Z",
+      "fetched_at": "2026-12-03T14:54:36Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ycombinator-companies-founders-api",
@@ -1880,7 +1880,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:24Z",
+      "fetched_at": "2026-12-03T14:54:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -1978,7 +1978,7 @@
         "sec"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:26Z",
+      "fetched_at": "2026-12-03T14:54:40Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/sec-edgar-filings-insider-api",
@@ -2076,7 +2076,7 @@
         "hacker"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:28Z",
+      "fetched_at": "2026-12-03T14:54:41Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/hacker-news-show-hiring-intel-api",
@@ -2174,7 +2174,7 @@
         "npm"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:30Z",
+      "fetched_at": "2026-12-03T14:54:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/npm-pypi-package-health-intel-api",
@@ -2272,7 +2272,7 @@
         "pubmed"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:31Z",
+      "fetched_at": "2026-12-03T14:54:45Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/pubmed-arxiv-research-rag-api",
@@ -2370,7 +2370,7 @@
         "polymarket"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:29:33Z",
+      "fetched_at": "2026-12-03T14:54:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/polymarket-markets-orderbook-intel-api",
@@ -2468,7 +2468,7 @@
         "chrome"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:29:36Z",
+      "fetched_at": "2026-12-03T14:54:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -2525,24 +2525,24 @@
           }
         },
         {
-          "id": "easyapi/chrome-extension-scraper",
-          "title": "Chrome Extension Scraper",
-          "url": "https://apify.com/easyapi/chrome-extension-scraper",
-          "description": "Scrape Chrome Web Store extensions data including ratings, reviews, user counts, descriptions, and manifest details. Perfect for market research, competitor analysis, and tracking extension trends.",
-          "users30d": 3,
-          "rating": 5,
-          "reviews": 1,
+          "id": "vujeen/chrome-web-store-scraper",
+          "title": "Chrome Web Store Scraper",
+          "url": "https://apify.com/vujeen/chrome-web-store-scraper",
+          "description": "Scrape Chrome Web Store: search extensions, get users, ratings, review counts and monetization signals. Fast, no browser, no login.",
+          "users30d": 25,
+          "rating": 0,
+          "reviews": 0,
           "price": {
-            "model": "PAY_PER_EVENT",
-            "event": "apify-default-dataset-item",
-            "event_title": "result",
-            "free_per_1k": 4.99,
-            "gold_per_1k": 4.99,
+            "model": "FREE",
+            "event": null,
+            "event_title": null,
+            "free_per_1k": 0.0,
+            "gold_per_1k": 0.0,
             "tiered": false,
             "per_run": false,
-            "start_fee": 0.09,
+            "start_fee": null,
             "monthly": null,
-            "note": "plus $0.09 per run (start fee)"
+            "note": "free Actor; you pay only Apify platform usage"
           }
         }
       ]
@@ -2556,7 +2556,7 @@
         "workday"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:29:38Z",
+      "fetched_at": "2026-12-03T14:54:52Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
@@ -2644,7 +2644,7 @@
         "remote"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:29:40Z",
+      "fetched_at": "2026-12-03T14:54:54Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
@@ -2732,7 +2732,7 @@
         "github"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:29:42Z",
+      "fetched_at": "2026-12-03T14:54:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/github-trending-repos-intel-api",
@@ -2820,7 +2820,7 @@
         "hugging"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:29:43Z",
+      "fetched_at": "2026-12-03T14:54:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/huggingface-models-datasets-intel-api",
@@ -2908,7 +2908,7 @@
         "app store"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:29:45Z",
+      "fetched_at": "2026-12-03T14:54:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
@@ -2986,6 +2986,382 @@
           }
         }
       ]
+    },
+    {
+      "slug": "google-patents-claims-intel-api",
+      "group": "content",
+      "job": "Search Google Patents and extract full abstracts, claim excerpts, assignees, inventors, CPC codes, citations and PDF URLs.",
+      "query": "google patents",
+      "must": [
+        "patent"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-03T14:55:01Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/google-patents-claims-intel-api",
+        "title": "Google Patents & IP Claims Intel API ($1.50/1K)",
+        "url": "https://apify.com/studio001/google-patents-claims-intel-api",
+        "description": "Search Google Patents and extract full abstracts, claim excerpts, assignees, inventors, CPC codes, citations and PDF URLs.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "khadinakbar/google-patents-scraper",
+          "title": "Google Patents Scraper — Search, Citations, Family Graph",
+          "url": "https://apify.com/khadinakbar/google-patents-scraper",
+          "description": "Scrape Google Patents across USPTO, EPO, WIPO, JPO, CN, KR and 100+ other patent offices. Six modes cover search, full details with claims and citations, assignee and inventor portfolios, family graphs and citation networks. Built for prior-art search and IP landscaping, with no API key.",
+          "users30d": 43,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "patent-found",
+            "event_title": "Patent record (basic)",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.5,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "memo23/google-patents-scraper",
+          "title": "Google Patents Search, Portfolio & Citation Scraper",
+          "url": "https://apify.com/memo23/google-patents-scraper",
+          "description": "Pull patents from Google Patents as clean rows: keyword searches, a company’s or inventor’s full portfolio, the family of a patent across offices, or its citation network a few steps out. Add claims, citations, CPC classes and PDF links when you need the full record.",
+          "users30d": 8,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "patent-found",
+            "event_title": "Patent record (basic)",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "s-r/google-patents",
+          "title": "Google Patents Scraper & API - US Patent Search by Company",
+          "url": "https://apify.com/s-r/google-patents",
+          "description": "Search USPTO, EPO, WIPO and worldwide patents on Google Patents by keyword, company, inventor, country or date window, or read patents in full: every inventor, four dates, CPC codes, claims, citations and how many later patents cite it. For IP teams, competitor watch and prior art research.",
+          "users30d": 6,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "run_start",
+            "event_title": "Run start",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 2.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "podcast-rss-episodes-intel-api",
+      "group": "content",
+      "job": "Search Apple Podcasts and parse live RSS XML feeds for show metadata, MP3 audio URLs, show notes and transcript links.",
+      "query": "podcast",
+      "must": [
+        "podcast"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-03T14:55:03Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/podcast-rss-episodes-intel-api",
+        "title": "Podcast Shows & RSS Episodes Intel API ($1.20/1K)",
+        "url": "https://apify.com/studio001/podcast-rss-episodes-intel-api",
+        "description": "Search Apple Podcasts and parse live RSS XML feeds for show metadata, MP3 audio URLs, show notes and transcript links.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "memo23/video-audio-transcriber",
+          "title": "Media Transcriber · Any URL, RSS & Podcast to Text",
+          "url": "https://apify.com/memo23/video-audio-transcriber",
+          "description": "Transcribe any video or audio URL: YouTube, TikTok, Instagram, podcasts, Spotify, files. Whisper speech-to-text with speaker labels, AI summary and chapters, SRT/VTT, TXT and Word. Follow a channel or podcast and pay only for new episodes. Silent or failed files are never charged.",
+          "users30d": 389,
+          "rating": 4.9549102157880665,
+          "reviews": 2,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "media-second-transcribed",
+            "event_title": "Second of media transcribed",
+            "free_per_1k": 0.8,
+            "gold_per_1k": 0.64,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.03,
+            "monthly": null,
+            "note": "plus $0.03 per run (start fee)"
+          }
+        },
+        {
+          "id": "steadyfetch/media-transcriber",
+          "title": "Video to Text — Podcast Transcription Scraper, Audio to Text",
+          "url": "https://apify.com/steadyfetch/media-transcriber",
+          "description": "Audio & video transcription, speech to text API: transcribe any audio or video URL to text, SRT and VTT with timestamps, from direct file links on any host plus 14 tested sites. Never charged for a link we can't reach, can't decode, or that has no speech. About 90 languages, no API key of your own.",
+          "users30d": 329,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "audio-minute-transcribed",
+            "event_title": "Audio minute",
+            "free_per_1k": 6.0,
+            "gold_per_1k": 6.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "ryanclinton/podcast-directory-scraper",
+          "title": "Podcast Directory Scraper — Host Contacts & Emails",
+          "url": "https://apify.com/ryanclinton/podcast-directory-scraper",
+          "description": "Search Apple Podcasts and Spotify by keyword. Extract host emails, owner contacts, website URLs, publishing frequency, and episode data. Active status filtering and multi-keyword deduplication included.",
+          "users30d": 21,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "podcast-scraped",
+            "event_title": "Podcast scraped",
+            "free_per_1k": 50.0,
+            "gold_per_1k": 50.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "keyword-autocomplete-multiengine-api",
+      "group": "competitive",
+      "job": "Expand seed keywords across Google, YouTube, Amazon and DuckDuckGo autocomplete with A-Z/questions expansion and search intent.",
+      "query": "keyword autocomplete",
+      "must": [
+        "keyword"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-03T14:55:05Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/keyword-autocomplete-multiengine-api",
+        "title": "Keyword Autocomplete API (Google, YouTube, Amazon & DDG)",
+        "url": "https://apify.com/studio001/keyword-autocomplete-multiengine-api",
+        "description": "Expand seed keywords across Google, YouTube, Amazon and DuckDuckGo autocomplete with A-Z/questions expansion and search intent.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.00 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "selleraim.com/xiaohongshu-pro-scraper",
+          "title": "小红书 API | Xiaohongshu (XHS / RedNote) Pro Scraper",
+          "url": "https://apify.com/selleraim.com/xiaohongshu-pro-scraper",
+          "description": "小红书 / Xiaohongshu / XHS / RedNote data API. Seven modes: keyword search, note details, comments, creator profile, topic feed, hot list, keyword suggestions. Returns likes, collects, comments, hashtags, images, location, time. No cookies or login. For SEO, market research, KOL discovery, AI datasets.",
+          "users30d": 126,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "bulk-result",
+            "event_title": "Search / list result",
+            "free_per_1k": 3.99,
+            "gold_per_1k": 3.99,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "xtracto/shopee-search-hint",
+          "title": "Shopee Search Keyword Suggestions",
+          "url": "https://apify.com/xtracto/shopee-search-hint",
+          "description": "Fetch Shopee keyword autocomplete suggestions for any search prefix. Returns up to 12 ranked keyword suggestions — useful for SEO keyword research and trending product term discovery. Works for all 11 Shopee regions. No account required.",
+          "users30d": 10,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 30.0,
+            "gold_per_1k": 20.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "easyapi/pinterest-keyword-autocomplete-scraper",
+          "title": "Pinterest Keyword Autocomplete Scraper",
+          "url": "https://apify.com/easyapi/pinterest-keyword-autocomplete-scraper",
+          "description": "The Pinterest Keyword Autocomplete Scraper is an essential tool for discovering keyword suggestions on Pinterest. By providing dynamic autocomplete options based on user input, it enhances the search experience and helps users find the content they’re looking for more effectively! 🌟",
+          "users30d": 5,
+          "rating": 4.730023020267392,
+          "reviews": 4,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.99,
+            "gold_per_1k": 4.99,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.09,
+            "monthly": null,
+            "note": "plus $0.09 per run (start fee)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "us-federal-contracts-grants-api",
+      "group": "leads",
+      "job": "Search USAspending.gov federal contracts/awards and Grants.gov open funding opportunities via official US Gov JSON APIs.",
+      "query": "government contracts",
+      "must": [
+        "government"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-03T14:55:07Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/us-federal-contracts-grants-api",
+        "title": "US Federal Contracts & Grants API (USAspending & Grants.gov)",
+        "url": "https://apify.com/studio001/us-federal-contracts-grants-api",
+        "description": "Search USAspending.gov federal contracts/awards and Grants.gov open funding opportunities via official US Gov JSON APIs.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.80 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "automation-lab/samgov-government-contracts-scraper",
+          "title": "SAM.gov Government Contracts Scraper",
+          "url": "https://apify.com/automation-lab/samgov-government-contracts-scraper",
+          "description": "Find active SAM.gov contract opportunities with agencies, NAICS/PSC codes, contacts, deadlines, descriptions, and official notice links.",
+          "users30d": 4,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "item",
+            "event_title": "Opportunity saved",
+            "free_per_1k": 0.115,
+            "gold_per_1k": 0.06,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "lofomachines/public-tenders-scraper",
+          "title": "Global Public Tenders & Government Contracts Scraper",
+          "url": "https://apify.com/lofomachines/public-tenders-scraper",
+          "description": "Find open public tenders, government contracts, public procurement notices, bids, and RFP opportunities across Italy, France, Germany, Spain, the UK, the US, and India in one normalized JSON feed.",
+          "users30d": 3,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.0,
+            "gold_per_1k": 2.8,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "fortuitous_pirate/colombia-secop-scraper",
+          "title": "Colombia SECOP Government Contracts Scraper — No Login, $2/1k",
+          "url": "https://apify.com/fortuitous_pirate/colombia-secop-scraper",
+          "description": "Search Colombian government contracts on SECOP. Get tenders, awards, and procurement opportunities. Essential for companies doing business in Colombia. No login or cookies. MCP-ready for AI agents. $2 per 1,000 records.",
+          "users30d": 2,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Result",
+            "free_per_1k": 2.5,
+            "gold_per_1k": 2.5,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "vscode-marketplace-extensions-api",
+      "group": "competitive",
+      "job": "Query Visual Studio Code Marketplace for extension install counts, ratings, versions, verified publisher domains and GitHub repos.",
+      "query": "vscode extensions",
+      "must": [
+        "vscode"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-03T14:55:09Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/vscode-marketplace-extensions-api",
+        "title": "VS Code Marketplace Extensions Intel API ($1.50/1K)",
+        "url": "https://apify.com/studio001/vscode-marketplace-extensions-api",
+        "description": "Query Visual Studio Code Marketplace for extension install counts, ratings, versions, verified publisher domains and GitHub repos.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": []
     }
   ]
 }
