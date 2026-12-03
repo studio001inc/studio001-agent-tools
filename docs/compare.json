@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T14:54:21Z",
-  "finished_at": "2026-12-02T14:55:30Z",
+  "fetched_at": "2026-12-03T01:03:06Z",
+  "finished_at": "2026-12-03T01:04:09Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:25Z",
+      "fetched_at": "2026-12-03T01:03:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -111,7 +111,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:27Z",
+      "fetched_at": "2026-12-03T01:03:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -210,7 +210,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:29Z",
+      "fetched_at": "2026-12-03T01:03:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -308,7 +308,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:32Z",
+      "fetched_at": "2026-12-03T01:03:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -406,7 +406,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:33Z",
+      "fetched_at": "2026-12-03T01:03:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -505,7 +505,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:35Z",
+      "fetched_at": "2026-12-03T01:03:20Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -573,10 +573,10 @@
         },
         {
           "id": "alkausari_mujahid/google-ads-transparency-scraper",
-          "title": "Google Ads Transparency Scraper",
+          "title": "Google Ads Transparency Scraper & Domain Checker",
           "url": "https://apify.com/alkausari_mujahid/google-ads-transparency-scraper",
-          "description": "Designed for marketers, researchers, and business intelligence teams, this efficient tool scans a provided list of websites/domains to determine which ones have ever run Google Ads—whether in the past or currently—by leveraging data from the Google Ads Transparency Center.",
-          "users30d": 47,
+          "description": "Bulk-check which websites have ever run Google Ads. Paste a list of domains and get Yes/No for each, plus ad count, last-shown date, ad format and a direct link, from Google's public Ads Transparency Center. Built for marketers, agencies and researchers.",
+          "users30d": 49,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:37Z",
+      "fetched_at": "2026-12-03T01:03:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -701,7 +701,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:39Z",
+      "fetched_at": "2026-12-03T01:03:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -798,19 +798,29 @@
       "must": [
         "trends"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-02T14:54:42Z",
+      "status": "live",
+      "fetched_at": "2026-12-03T01:03:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
-        "title": "google-trends-keyword-intel-api",
+        "title": "Google Trends Keyword & Breakout Search API ($2.50/1K)",
         "url": "https://apify.com/studio001/google-trends-keyword-intel-api",
-        "description": "Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Zero-browser Google Trends & Keyword Intel API ($2.50/1K Gold, 256MB): extracts interest-over-time timeseries, peak/avg/delta %, regional geo breakdown, rising breakout queries, daily trending RSS & Autocomplete via curl_cffi + Standby (/api/run & /mcp). $0 on blocks.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "trend-analyzed",
+          "event_title": "Google Trends keyword intelligence analyzed",
+          "free_per_1k": 3.5,
+          "gold_per_1k": 2.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -887,7 +897,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:44Z",
+      "fetched_at": "2026-12-03T01:03:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -985,7 +995,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:46Z",
+      "fetched_at": "2026-12-03T01:03:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1083,7 +1093,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:48Z",
+      "fetched_at": "2026-12-03T01:03:31Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1182,7 +1192,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:50Z",
+      "fetched_at": "2026-12-03T01:03:33Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1253,7 +1263,7 @@
           "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
           "url": "https://apify.com/tubetext/instagram-reels-transcript",
           "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
-          "users30d": 1149,
+          "users30d": 1148,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1281,7 +1291,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:52Z",
+      "fetched_at": "2026-12-03T01:03:35Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1379,7 +1389,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:55Z",
+      "fetched_at": "2026-12-03T01:03:37Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1477,7 +1487,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:57Z",
+      "fetched_at": "2026-12-03T01:03:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1576,7 +1586,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:54:59Z",
+      "fetched_at": "2026-12-03T01:03:40Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -1674,7 +1684,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:55:01Z",
+      "fetched_at": "2026-12-03T01:03:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -1772,7 +1782,7 @@
         "combinator"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:55:03Z",
+      "fetched_at": "2026-12-03T01:03:44Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ycombinator-companies-founders-api",
@@ -1870,7 +1880,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:55:05Z",
+      "fetched_at": "2026-12-03T01:03:46Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -1968,7 +1978,7 @@
         "sec"
       ],
       "status": "live",
-      "fetched_at": "2026-12-02T14:55:07Z",
+      "fetched_at": "2026-12-03T01:03:48Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/sec-edgar-filings-insider-api",
@@ -2065,19 +2075,29 @@
       "must": [
         "hacker"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-02T14:55:09Z",
+      "status": "live",
+      "fetched_at": "2026-12-03T01:03:50Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/hacker-news-show-hiring-intel-api",
-        "title": "hacker-news-show-hiring-intel-api",
+        "title": "Hacker News Show HN, Front Page & Who's Hiring API ($1.00/1K)",
         "url": "https://apify.com/studio001/hacker-news-show-hiring-intel-api",
-        "description": "Search Hacker News stories, Show HN launches and parsed monthly Who's Hiring jobs (company, remote, salary, apply URLs).",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Zero-browser, $0-proxy Hacker News API (256MB RAM) searching Show HN, Ask HN, Front Page & monthly Who's Hiring threads via Algolia JSON. Extracts parsed hiring metadata (company, remote, location, salary, apply URLs, emails) with Standby REST & /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "hn-item-extracted",
+          "event_title": "Hacker News item extracted",
+          "free_per_1k": 1.5,
+          "gold_per_1k": 1.0,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2153,19 +2173,29 @@
       "must": [
         "npm"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-02T14:55:12Z",
+      "status": "live",
+      "fetched_at": "2026-12-03T01:03:52Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/npm-pypi-package-health-intel-api",
-        "title": "npm-pypi-package-health-intel-api",
+        "title": "npm & PyPI Package Health, Downloads & Vulns API ($1.50/1K)",
         "url": "https://apify.com/studio001/npm-pypi-package-health-intel-api",
-        "description": "Inspect npm and PyPI packages for monthly downloads, SPDX licenses, release cadence, dependencies and PyPI vulnerabilities.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Zero-browser, $0-proxy npm & PyPI package intelligence API (256MB RAM) pulling latest versions, licenses, release cadence, dependencies, maintainers, monthly/weekly downloads, and PyPI security advisories via direct registry JSON with Standby REST & /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "package-extracted",
+          "event_title": "npm or PyPI package extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2241,19 +2271,29 @@
       "must": [
         "pubmed"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-02T14:55:14Z",
+      "status": "live",
+      "fetched_at": "2026-12-03T01:03:53Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/pubmed-arxiv-research-rag-api",
-        "title": "pubmed-arxiv-research-rag-api",
+        "title": "PubMed & arXiv Scientific Papers RAG API ($1.50/1K)",
         "url": "https://apify.com/studio001/pubmed-arxiv-research-rag-api",
-        "description": "Search NCBI PubMed and arXiv papers with structured abstracts, DOIs, MeSH terms, PDF links and clean RAG Markdown.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Direct PubMed E-utilities & arXiv Atom API ($1.50/1K Gold, $0 proxy, 256MB RAM) extracting full structured abstracts, authors, DOIs, MeSH/categories, PDF links, and LLM-ready ragMarkdown by keyword, PMID, arXiv ID, or URL. Dual-mode Batch + Standby REST & /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "paper-extracted",
+          "event_title": "Scientific paper extracted",
+          "free_per_1k": 2.2,
+          "gold_per_1k": 1.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2329,19 +2369,29 @@
       "must": [
         "polymarket"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-02T14:55:16Z",
+      "status": "live",
+      "fetched_at": "2026-12-03T01:03:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/polymarket-markets-orderbook-intel-api",
-        "title": "polymarket-markets-orderbook-intel-api",
+        "title": "Polymarket Markets, Odds & Liquidity Intel API ($1.50/1K)",
         "url": "https://apify.com/studio001/polymarket-markets-orderbook-intel-api",
-        "description": "Track active Polymarket prediction markets with live implied probabilities, 24h volume, liquidity and bid-ask spreads.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Direct Polymarket Gamma API ($1.50/1K Gold, $0 proxy, 256MB RAM, zero CLOB geo-blocks) extracting live prediction markets, parsed outcomeProbabilities & impliedPct, 24h/total volume, liquidity, bestBid/bestAsk spread, and price deltas. Dual-mode Batch + Standby REST & /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "market-extracted",
+          "event_title": "Polymarket market extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2418,7 +2468,7 @@
         "chrome"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:55:18Z",
+      "fetched_at": "2026-12-03T01:03:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -2506,7 +2556,7 @@
         "workday"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:55:20Z",
+      "fetched_at": "2026-12-03T01:03:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
@@ -2594,7 +2644,7 @@
         "remote"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:55:22Z",
+      "fetched_at": "2026-12-03T01:04:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
@@ -2682,7 +2732,7 @@
         "github"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:55:24Z",
+      "fetched_at": "2026-12-03T01:04:03Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/github-trending-repos-intel-api",
@@ -2770,7 +2820,7 @@
         "hugging"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:55:26Z",
+      "fetched_at": "2026-12-03T01:04:05Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/huggingface-models-datasets-intel-api",
@@ -2858,7 +2908,7 @@
         "app store"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-02T14:55:28Z",
+      "fetched_at": "2026-12-03T01:04:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
