@@ -3,7 +3,7 @@
   "name": "io.github.yeongjunyoo/studio001-agent-tools",
   "title": "Studio 001 Apify Agent Tools",
   "description": "31 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://yeongjunyoo.github.io/studio001-agent-tools/",
   "repository": {
     "url": "https://github.com/yeongjunyoo/studio001-agent-tools",

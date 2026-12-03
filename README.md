@@ -66,7 +66,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/oliveyoung-global-kr-beauty-api`](https://apify.com/studio001/oliveyoung-global-kr-beauty-api) | Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings. | $2.50 Free / $1.80 Gold per 1K (event: OliveYoung product or keyword extracted) | Live |
 | [`studio001/coupang-search-detail-pro-api`](https://apify.com/studio001/coupang-search-detail-pro-api) | Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag. | $2.00 Free / $1.40 Gold per 1K (event: Coupang search product scraped) | Live |
 | [`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api) | Search Shopify App Store apps, pricing plans, Built for Shopify badges, developer metadata and merchant reviews. | $2.20 Free / $1.50 Gold per 1K (event: Shopify app record extracted) | Live |
-| [`studio001/chrome-web-store-extensions-intel-api`](https://apify.com/studio001/chrome-web-store-extensions-intel-api) | Extract Chrome Web Store extensions with exact user counts, ratings, versions, Manifest V3 info and public developer emails. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/chrome-web-store-extensions-intel-api`](https://apify.com/studio001/chrome-web-store-extensions-intel-api) | Extract Chrome Web Store extensions with exact user counts, ratings, versions, Manifest V3 info and public developer emails. | announced at launch | Launching |
 | [`studio001/apple-app-store-apps-reviews-api`](https://apify.com/studio001/apple-app-store-apps-reviews-api) | Extract Apple App Store iOS/macOS app search rankings, bundle ID metadata, ratings, versions and live customer reviews. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
 
 ### Watch competitors: ads, traffic, AI-search presence, demand
@@ -78,8 +78,8 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/ai-search-aeo-brand-monitor`](https://apify.com/studio001/ai-search-aeo-brand-monitor) | Check whether a brand shows up in Google AI Overviews, Perplexity and ChatGPT answers for your queries. | $25.00 Free / $18.00 Gold per 1K (event: Google AI Overview query checked) | Live |
 | [`studio001/google-trends-keyword-intel-api`](https://apify.com/studio001/google-trends-keyword-intel-api) | Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords. | $3.50 Free / $2.50 Gold per 1K (event: Google Trends keyword intelligence analyzed) | Live |
 | [`studio001/npm-pypi-package-health-intel-api`](https://apify.com/studio001/npm-pypi-package-health-intel-api) | Inspect npm and PyPI packages for monthly downloads, SPDX licenses, release cadence, dependencies and PyPI vulnerabilities. | $2.00 Free / $1.50 Gold per 1K (event: npm or PyPI package extracted) | Live |
-| [`studio001/github-trending-repos-intel-api`](https://apify.com/studio001/github-trending-repos-intel-api) | Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats. | $1.20 / 1K at Gold (verified on Cloud, launching next) | Launching |
-| [`studio001/huggingface-models-datasets-intel-api`](https://apify.com/studio001/huggingface-models-datasets-intel-api) | Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/github-trending-repos-intel-api`](https://apify.com/studio001/github-trending-repos-intel-api) | Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats. | announced at launch | Launching |
+| [`studio001/huggingface-models-datasets-intel-api`](https://apify.com/studio001/huggingface-models-datasets-intel-api) | Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK. | announced at launch | Launching |
 
 ### Build and verify B2B lead lists
 
@@ -90,8 +90,8 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/website-tech-stack-whois-profiler`](https://apify.com/studio001/website-tech-stack-whois-profiler) | Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness. | $3.00 Free / $2.00 Gold per 1K (event: Website domain profiled) | Live |
 | [`studio001/ycombinator-companies-founders-api`](https://apify.com/studio001/ycombinator-companies-founders-api) | Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles. | $2.00 Free / $1.50 Gold per 1K (event: YC company extracted (catalog)) | Live |
 | [`studio001/hacker-news-show-hiring-intel-api`](https://apify.com/studio001/hacker-news-show-hiring-intel-api) | Search Hacker News stories, Show HN launches and parsed monthly Who's Hiring jobs (company, remote, salary, apply URLs). | $1.50 Free / $1.00 Gold per 1K (event: Hacker News item extracted) | Live |
-| [`studio001/enterprise-ats-workday-smartrecruiters-api`](https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api) | Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals. | $1.20 / 1K at Gold (verified on Cloud, launching next) | Launching |
-| [`studio001/remote-jobs-multi-board-api`](https://apify.com/studio001/remote-jobs-multi-board-api) | Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries. | $1.20 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/enterprise-ats-workday-smartrecruiters-api`](https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api) | Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals. | announced at launch | Launching |
+| [`studio001/remote-jobs-multi-board-api`](https://apify.com/studio001/remote-jobs-multi-board-api) | Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries. | announced at launch | Launching |
 
 ### Track SEC filings, insider trades and financial disclosures
 
@@ -117,7 +117,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 |---|---|---|---|
 | [`studio001/google-hotels-multi-ota-monitor`](https://apify.com/studio001/google-hotels-multi-ota-monitor) | Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. | $3.00 Free / $2.00 Gold per 1K (event: Hotel item scraped) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-03T01:03:06Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-03T14:28:44Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Agent skill
