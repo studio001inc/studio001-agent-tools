@@ -31,6 +31,8 @@ class Hrefs(html.parser.HTMLParser):
         for k, v in attrs:
             if k == "href" and v:
                 self.links.append(v)
+            elif tag == "img" and k == "src" and v:
+                self.links.append(v)
 
 
 def md_links(text):
@@ -68,9 +70,17 @@ def main():
             failures.append(f"JSON {p.relative_to(ROOT)}: {e}")
     print("json files checked")
 
+    srv = json.loads((ROOT / "server.json").read_text(encoding="utf-8"))
+    srv_desc = srv.get("description") or ""
+    if len(srv_desc) > 100:
+        failures.append(f"server.json description exceeds 100 chars ({len(srv_desc)}): {srv_desc}")
+
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     if mcp_url() not in readme:
         failures.append("README.md does not contain the exact pinned URL from catalog.mcp_url()")
+    glama_url = "https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools"
+    if glama_url not in readme:
+        failures.append("README.md missing Glama connector backlink")
 
     sources = [ROOT / "README.md", ROOT / "llms.txt"] + list((ROOT / "skills").rglob("*.md"))
     links = {}
@@ -80,12 +90,31 @@ def main():
         base = src.parent
         for link in md_links(src.read_text(encoding="utf-8")):
             links.setdefault(link, set()).add((src, base))
-    idx = ROOT / "docs" / "index.html"
-    if idx.exists():
+    html_pages = sorted((ROOT / "docs").glob("*.html"))
+    for req_name in ("index.html", "diagnostic.html"):
+        if not (ROOT / "docs" / req_name).exists():
+            failures.append(f"docs/{req_name} missing")
+    live_expected = sum(1 for a in ACTORS if a["status"] == "live")
+    for page in html_pages:
+        raw_html = page.read_text(encoding="utf-8")
+        for needle in ('id="diagnostic"', 'id="mcp-builder"', glama_url):
+            if needle not in raw_html:
+                failures.append(f"{page.relative_to(ROOT)} missing {needle}")
+        m = re.search(r'<script id="s001-catalog" type="application/json">(.*?)</script>', raw_html, re.S)
+        if not m:
+            failures.append(f"{page.relative_to(ROOT)} missing embedded s001-catalog JSON")
+        else:
+            try:
+                cat_data = json.loads(m.group(1))
+                n_live = len(cat_data.get("actors") or [])
+                if n_live < live_expected:
+                    failures.append(f"{page.relative_to(ROOT)} catalog has {n_live} live actors, expected >= {live_expected}")
+            except Exception as e:
+                failures.append(f"{page.relative_to(ROOT)} invalid s001-catalog JSON: {e}")
         hp = Hrefs()
-        hp.feed(idx.read_text(encoding="utf-8"))
+        hp.feed(raw_html)
         for link in hp.links:
-            links.setdefault(link, set()).add((idx, idx.parent))
+            links.setdefault(link, set()).add((page, page.parent))
 
     remote = []
     for link, refs in links.items():

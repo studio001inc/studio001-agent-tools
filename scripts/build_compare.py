@@ -1,8 +1,10 @@
-"""Build the honest comparison page (docs/index.html), its data snapshot (docs/compare.json),
-the actor table in README.md and llms.txt, all from LIVE anonymous Apify Store API data.
+"""Build the Studio 001 GitHub Pages site (docs/index.html + docs/diagnostic.html), its data
+snapshot (docs/compare.json), the actor table in README.md and llms.txt, all from LIVE
+anonymous Apify Store API data.
 
-Run: python scripts/build_compare.py
-Needs network access to api.apify.com only. No token, no tracking, no external JS in output.
+Run: python scripts/build_compare.py            (live Store API refresh)
+     python scripts/build_compare.py --from-cache  (rebuild HTML/docs from existing docs/compare.json)
+Needs network access to api.apify.com only (unless --from-cache). Zero cookies, zero analytics.
 
 Method (also printed on the page):
   * Our prices, users and ratings: GET https://api.apify.com/v2/store?username=studio001
@@ -12,6 +14,7 @@ Method (also printed on the page):
   * Main price = the actor's primary pay-per-event event, shown per 1,000 events for the
     FREE-plan tier and the GOLD tier. Per-run-only pricing is shown as per run.
 """
+import argparse
 import datetime as dt
 import html
 import json
@@ -25,6 +28,10 @@ import urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from catalog import (ACTORS, CONTACT, GROUPS, NAMESPACE, PAGES_URL, REPO_URL,  # noqa: E402
                      STORE_BASE, mcp_url, store_url)
+from tools_ui import (GLAMA_CONNECTOR_URL, GLAMA_SERVER_URL, TOOLS_CSS,  # noqa: E402
+                      render_footer, render_site_header,
+                      render_standalone_diagnostic_html, render_tools_script,
+                      render_tools_section)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.apify.com/v2"
@@ -214,18 +221,6 @@ def verdict(mine, c):
 
 # ---------- rendering -----------------------------------------------------------------------
 
-CSS = """
-:root{--fg:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#fff;--soft:#f9fafb;--good:#065f46;--bad:#9a3412}
-*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
-main{max-width:1180px;margin:0 auto;padding:32px 20px 64px}h1{font-size:28px;margin:0 0 8px}h2{font-size:21px;margin:44px 0 6px;padding-top:12px;border-top:2px solid var(--fg)}
-h3{font-size:17px;margin:28px 0 4px}p{margin:6px 0}.muted{color:var(--muted)}a{color:#1d4ed8}
-table{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
-th{background:var(--soft);font-weight:600}tr.ours td{background:#f0f9ff}.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:10px;border:1px solid var(--line);margin:1px 0}
-.worse{color:var(--bad)}.better{color:var(--good)}.same{color:var(--muted)}.box{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:16px 0}
-code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:13px}ul{margin:6px 0 6px 20px;padding:0}
-"""
-
-
 def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
 
@@ -259,12 +254,16 @@ def render_html(data):
     out = []
     out.append("<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
                "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
-               "<title>Studio 001 vs the top Apify Store alternatives: honest price and adoption comparison</title>"
-               "<meta name=\"description\" content=\"Live comparison of Studio 001 Apify Actors against the top 3 "
-               "Apify Store alternatives for each job: price per 1K at Free and Gold tier, 30-day users, ratings. "
-               "Including where competitors are cheaper or more established.\">"
-               f"<link rel=\"canonical\" href=\"{esc(PAGES_URL)}\"><style>{CSS}</style></head><body><main>")
-    out.append("<h1>Studio 001 vs the top Apify Store alternatives</h1>")
+               "<title>Studio 001: Free Instant DNS/Email Diagnostic, MCP Config Builder &amp; Honest Apify Price Comparison</title>"
+               "<meta name=\"description\" content=\"Free zero-login browser DNS/MX/SPF/DMARC, tech-stack &amp; RDAP "
+               "diagnostic, interactive Apify MCP/API config builder, and live honest comparison of Studio 001 "
+               "Apify Actors against the top 3 Apify Store alternatives.\">"
+               f"<link rel=\"canonical\" href=\"{esc(PAGES_URL)}\"><style>{TOOLS_CSS}</style></head><body>")
+    out.append(render_site_header(active_page="index"))
+    out.append("<main>")
+    out.append(render_tools_section(data, standalone=False))
+    out.append("<section id=\"compare\">")
+    out.append("<h2 class=\"section-h\">Studio 001 vs the top Apify Store alternatives</h2>")
     out.append("<p>An honest, regenerated-from-live-data comparison of every Studio 001 Actor against the first three "
                "competing Actors the Apify Store shows for the same job. Where a competitor is cheaper or more "
                "established, this page says so.</p>")
@@ -275,7 +274,7 @@ def render_html(data):
                "numbers (currently 0 for most), and we have no reviews yet.</p>"
                f"<p><b>Summary:</b> {cheaper_count} of the {total_comp} competitor listings below are cheaper than us "
                "on at least one tier, and almost all of them have more users and reviews than we do.</p></div>")
-    out.append("<h2 id=\"method\">How this page is built</h2><ul>"
+    out.append("<h2 class=\"section-h\" id=\"method\">How this comparison is built</h2><ul>"
                "<li>For each of our Actors we run one Store search with the query a buyer would type for that job "
                "(shown above each table) and keep the first 3 results that are not ours and whose title or "
                "description mention the job's key words.</li>"
@@ -289,17 +288,17 @@ def render_html(data):
     for g, title in GROUPS:
         if g not in rows_by_group:
             continue
-        out.append(f"<h2 id=\"{g}\">{esc(title)}</h2>")
+        out.append(f"<h2 class=\"section-h\" id=\"{g}\">{esc(title)}</h2>")
         for r in rows_by_group[g]:
             mine = r["ours"]
             pos = r["our_search_position"]
             pos_txt = f"#{pos}" if pos else "not in the top 10"
             status = "" if r["status"] == "live" else " <span class=\"tag\">launching</span>"
-            out.append(f"<h3 id=\"{esc(r['slug'])}\"><a href=\"{esc(mine['url'])}\">{esc(mine['title'])}</a>{status}</h3>")
+            out.append(f"<h3 class=\"actor-h\" id=\"{esc(r['slug'])}\"><a href=\"{esc(mine['url'])}\">{esc(mine['title'])}</a>{status}</h3>")
             out.append(f"<p>{esc(r['job'])}</p>")
             out.append(f"<p class=\"muted\">Store search <code>{esc(r['query'])}</code> fetched {esc(r['fetched_at'])}. "
                        f"Our position in that search: {esc(pos_txt)}.</p>")
-            out.append("<table><thead><tr><th>Actor</th><th>Main price</th><th>Users (30 days)</th><th>Rating</th>"
+            out.append("<div class=\"table-wrap\"><table><thead><tr><th>Actor</th><th>Main price</th><th>Users (30 days)</th><th>Rating</th>"
                        "<th>What it returns (Store description)</th><th>Honest take</th></tr></thead><tbody>")
             mine_price = price_label(mine["price"]) if mine.get("price") else mine.get("price_label", "n/a")
             ev = f"<br><span class=\"muted\">per {esc(mine['price']['event_title'])}</span>" if mine.get("price") and mine["price"].get("event_title") else ""
@@ -317,14 +316,19 @@ def render_html(data):
                 out.append(f"<tr><td><a href=\"{esc(c['url'])}\">{esc(c['id'])}</a><br><span class=\"muted\">{esc(short(c['title'], 70))}</span></td>"
                            f"<td>{esc(price_label(p))}{ev}{note}</td><td>{esc(users_cell(c['users30d']))}</td>"
                            f"<td>{esc(rating_cell(c))}</td><td>{esc(short(c['description']))}</td><td>{takes}</td></tr>")
-            out.append("</tbody></table>")
-    out.append("<h2 id=\"use\">Use our Actors from an AI agent</h2>"
+            out.append("</tbody></table></div>")
+    out.append("</section>")
+    out.append("<h2 class=\"section-h\" id=\"use\">Use our Actors from an AI agent</h2>"
                f"<p>All Studio 001 Actors are pinned in one MCP server URL; setup for Claude, Cursor, VS Code and Windsurf is in "
-               f"<a href=\"{esc(REPO_URL)}\">studio001-agent-tools</a>.</p><p><code>{esc(mcp_url())}</code></p>")
-    out.append(f"<p class=\"muted\">Studio 001 · <a href=\"{esc(STORE_BASE)}\">apify.com/studio001</a> · "
-               f"<a href=\"mailto:{esc(CONTACT)}\">{esc(CONTACT)}</a> · Spotted a wrong number? Open an issue in the repo. "
-               "This page uses no cookies, analytics or JavaScript.</p>")
-    out.append("</main></body></html>\n")
+               f"<a href=\"{esc(REPO_URL)}\">studio001-agent-tools</a>, or build a custom subset in the "
+               "<a href=\"#mcp-builder\">interactive MCP &amp; API builder above</a>. Also listed on "
+               f"<a href=\"{esc(GLAMA_CONNECTOR_URL)}\">Glama MCP Connectors</a> and "
+               f"<a href=\"{esc(GLAMA_SERVER_URL)}\">Glama MCP Servers</a>.</p>"
+               f"<p style=\"word-break:break-all\"><code>{esc(mcp_url())}</code></p>")
+    out.append(render_footer(standalone=False))
+    out.append("</main>")
+    out.append(render_tools_script(data))
+    out.append("</body></html>\n")
     return "\n".join(out)
 
 
@@ -366,9 +370,13 @@ def render_llms(data):
            "transcripts, Korean e-commerce, Google Hotels). Needs an Apify API token sent as `Authorization: Bearer <token>`.",
            "", f"MCP URL (streamable HTTP): {mcp_url()}", "",
            f"Lean MCP URL (no Store search, docs or tasks): {mcp_url(lean=True)}", "",
-           "## Docs", "",
+           "## Docs & Free Browser Tools", "",
+           f"- [Free Instant DNS/MX/SPF/DMARC & Tech-Stack Diagnostic (zero login)]({PAGES_URL}#diagnostic): live client-side browser diagnostic via DoH + RDAP",
+           f"- [Interactive MCP & API Quick-Config Builder]({PAGES_URL}#mcp-builder): generate Claude/Cursor MCP, Standby cURL, Python and n8n configs",
            f"- [README]({REPO_URL}#readme): install for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Gemini CLI",
-           f"- [Honest comparison vs top Apify Store alternatives]({PAGES_URL}): live prices, 30-day users, ratings",
+           f"- [Honest comparison vs top Apify Store alternatives]({PAGES_URL}#compare): live prices, 30-day users, ratings",
+           f"- [Glama MCP Connector Listing]({GLAMA_CONNECTOR_URL})",
+           f"- [Glama MCP Server Listing]({GLAMA_SERVER_URL})",
            f"- [Studio 001 on Apify Store]({STORE_BASE})", "", "## Actors by job", ""]
     for g, title in GROUPS:
         out.append(f"### {title}")
@@ -385,10 +393,23 @@ def render_llms(data):
 
 
 def main():
-    data = collect()
+    ap = argparse.ArgumentParser(description="Build Studio 001 GitHub Pages site, compare.json, README table and llms.txt.")
+    ap.add_argument("--from-cache", action="store_true", help="Reuse existing docs/compare.json instead of fetching live Store API.")
+    args = ap.parse_args()
+
+    compare_path = ROOT / "docs" / "compare.json"
+    if args.from_cache:
+        if not compare_path.exists():
+            raise SystemExit("docs/compare.json not found; run without --from-cache first.")
+        data = json.loads(compare_path.read_text(encoding="utf-8"))
+    else:
+        data = collect()
+
     (ROOT / "docs").mkdir(exist_ok=True)
-    (ROOT / "docs" / "compare.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if not args.from_cache:
+        compare_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (ROOT / "docs" / "index.html").write_text(render_html(data), encoding="utf-8")
+    (ROOT / "docs" / "diagnostic.html").write_text(render_standalone_diagnostic_html(data), encoding="utf-8")
     (ROOT / "docs" / ".nojekyll").write_text("", encoding="utf-8")
     replace_block(ROOT / "README.md", "<!-- ACTOR-TABLE:START -->", "<!-- ACTOR-TABLE:END -->", readme_table(data))
     (ROOT / "llms.txt").write_text(render_llms(data), encoding="utf-8")

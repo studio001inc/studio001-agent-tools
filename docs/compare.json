@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-03T14:53:56Z",
-  "finished_at": "2026-12-03T14:55:10Z",
+  "fetched_at": "2026-12-04T04:43:15Z",
+  "finished_at": "2026-12-04T04:44:27Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,13 +13,13 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:53:59Z",
+      "fetched_at": "2026-12-04T04:43:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
-        "title": "TikTok Shop US Products, Reviews & Sellers API ($2.40/1K)",
+        "title": "TikTok Shop SKU, Price & Review Audit — US Market ($2.40/1K)",
         "url": "https://apify.com/studio001/tiktok-shop-products-sellers-api",
-        "description": "No-login TikTok Shop US scraper ($2.40/1K Gold, 256MB RAM): category listings, keyword search, SKU pricing, sold counts, seller metrics & reviews via SSR HTTP/2, REST Standby (/api/run) and native MCP (/mcp). $0 on blocks or errors.",
+        "description": "Audit TikTok Shop US product catalogs, variant SKU stock, sold_count, seller metrics & verified buyer reviews — built for DTC brands, agencies & AI sourcing agents. 256MB zero-browser SSR HTTP/2 ($2.40/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -111,13 +111,13 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:01Z",
+      "fetched_at": "2026-12-04T04:43:20Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
-        "title": "TikTok Shop Best Sellers & GMV Scraper (US — $1.80/1K)",
+        "title": "TikTok Shop Winning Products & GMV Watch — US ($1.80/1K)",
         "url": "https://apify.com/studio001/tiktok-shop-best-sellers-scraper",
-        "description": "Zero-browser TikTok Shop US best sellers scraper ($1.80/1K Gold, 256MB): ranks top products across 28 US categories or search queries via SSR HTTP/2, computing estimated_gmv_usd, discount_pct, sales_velocity_tier & deterministic rank_position. Standby (/api/run, /mcp). $0 on blocks.",
+        "description": "Spot winning TikTok Shop US best sellers across 28 categories ranked by sold_count, estimated GMV & viral velocity tier — built for product scouts & DTC category managers. 256MB zero-browser SSR HTTP/2 ($1.80/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -210,13 +210,13 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:03Z",
+      "fetched_at": "2026-12-04T04:43:22Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
-        "title": "TikTok Shop Seller Storefront & Catalog Scraper ($1.80/1K)",
+        "title": "TikTok Shop Seller Due Diligence & Store Audit ($1.80/1K)",
         "url": "https://apify.com/studio001/tiktok-shop-seller-store-scraper",
-        "description": "Zero-browser TikTok Shop US seller & storefront intelligence ($1.80/1K Gold, 256MB): extracts shop_name, shop_id, shop_sold_count, shop_followers, shop_rating, catalog pricing/sold breakdown + optional PDP SKU/stock enrichment via SSR HTTP/2, REST (/api/run) & MCP (/mcp). $0 on blocks.",
+        "description": "Run competitor seller due diligence on TikTok Shop US: lifetime shop sales, followers, rating, catalog pricing/GMV rollups & optional PDP SKU stock — built for aggregators & agencies. 256MB zero-browser SSR HTTP/2 ($1.80/1K Gold, $0 proxy markup), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -308,7 +308,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:05Z",
+      "fetched_at": "2026-12-04T04:43:24Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -406,7 +406,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:07Z",
+      "fetched_at": "2026-12-04T04:43:26Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -505,13 +505,13 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:09Z",
+      "fetched_at": "2026-12-04T04:43:28Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
-        "title": "Google Ads Transparency RPC Scraper — No Login ($0.70/1K)",
+        "title": "Competitor Ad Swipe File — Google Ads Transparency ($0.70/1K)",
         "url": "https://apify.com/studio001/google-ads-transparency-direct-rpc",
-        "description": "No-login Google Ads Transparency Center API built on direct internal RPCs ($0.70/1K Gold, 256MB RAM vs 4GB browsers). Extract advertiser IDs, TEXT/IMAGE/VIDEO creatives, copy, images, YouTube URLs & landing pages—MCP & Standby ready.",
+        "description": "Audit competitor Search, Display & YouTube ads by domain or brand via Google Ads Transparency direct RPC — built for PPC agencies & creative strategists. 256MB HTTP/2 (16x lighter than 4GB browsers, $0.70/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:11Z",
+      "fetched_at": "2026-12-04T04:43:30Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -701,13 +701,13 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:13Z",
+      "fetched_at": "2026-12-04T04:43:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
-        "title": "AI Search AEO Monitor — AIO, Perplexity & ChatGPT ($15-$18/1K)",
+        "title": "Brand AI Citation & AEO Audit — AIO & Perplexity ($15-$18/1K)",
         "url": "https://apify.com/studio001/ai-search-aeo-brand-monitor",
-        "description": "Track brand mentions, citations, SOV & organic AIO displacement across Google AI Overviews ($18/1K Gold), Perplexity, ChatGPT & Gemini ($15/1K BYOK, 256MB). Native MCP (/mcp), real-time Standby REST API, or weekly trendMode batch. $0 on failures.",
+        "description": "Audit brand mentions, citation URLs, Share-of-Voice & weekly diffs across Google AI Overviews ($18/1K Gold), Perplexity, ChatGPT & Gemini ($15/1K BYOK) — built for AEO/SEO teams & Clay GTM. 256MB zero-browser HTTP ($0 on blocks), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -799,13 +799,13 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:15Z",
+      "fetched_at": "2026-12-04T04:43:34Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
-        "title": "Google Trends Keyword & Breakout Search API ($2.50/1K)",
+        "title": "Breakout Demand & Keyword Radar — Google Trends ($2.50/1K)",
         "url": "https://apify.com/studio001/google-trends-keyword-intel-api",
-        "description": "Zero-browser Google Trends & Keyword Intel API ($2.50/1K Gold, 256MB): extracts interest-over-time timeseries, peak/avg/delta %, regional geo breakdown, rising breakout queries, daily trending RSS & Autocomplete via curl_cffi + Standby (/api/run & /mcp). $0 on blocks.",
+        "description": "Spot breakout search demand & rising keywords early via Google Trends — timeseries growth deltas, regional geo maps, breakout queries, daily RSS & autocomplete for SEO, DTC & quant teams. 256MB HTTP/TLS zero-browser ($2.50/1K Gold, $0 on blocks), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -897,7 +897,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:17Z",
+      "fetched_at": "2026-12-04T04:43:36Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -995,7 +995,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:19Z",
+      "fetched_at": "2026-12-04T04:43:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1093,13 +1093,13 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:21Z",
+      "fetched_at": "2026-12-04T04:43:40Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
-        "title": "YouTube Transcript & Chapters RAG API — No Login ($1.20/1K)",
+        "title": "YouTube-to-RAG Markdown & Chapters Transcript API ($1.20/1K)",
         "url": "https://apify.com/studio001/youtube-transcript-chapters-pro-api",
-        "description": "No-login YouTube transcript & chapter API via 4-tier Innertube + Whisper fallback ($1.20/1K Gold, 256MB RAM). Callable via native MCP (/mcp) or real-time Standby REST API. Outputs RAG Markdown, SRT, VTT & token stats. $0 on unavailable videos.",
+        "description": "Turn YouTube videos into chapter-aligned RAG Markdown, SRT/VTT & LLM token stats — built for AI knowledge bases, vector pipelines & research agents. 256MB 4-tier Innertube + Whisper fallback ($1.20/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1192,13 +1192,13 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:23Z",
+      "fetched_at": "2026-12-04T04:43:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
-        "title": "Instagram Reels Transcript & Hook API — No Login ($3.80/1K)",
+        "title": "Viral Hook & Transcript Miner — Instagram Reels ($3.80/1K)",
         "url": "https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor",
-        "description": "No-login Instagram Reels audio-first extractor & Whisper transcriber ($3.80/1K Gold). Downloads lightweight DASH audio (~100-300 KB) via Groq or pre-baked local faster-whisper, outputting 3.5s opening hooks, hookType, WPS & timestamps with $0 on silent Reels.",
+        "description": "Reverse-engineer 3.5s viral hooks, hookType, speaking-rate WPS & Whisper scripts from Instagram Reels — built for UGC ad teams & AI copywriters. Audio-only DASH (~189KB vs 10MB video, zero proxy markup, $3.80/1K Gold, $0 on silent Reels), MCP & n8n ready.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1221,7 +1221,7 @@
           "title": "Instagram Transcript Scraper — Instagram Reels Transcript API",
           "url": "https://apify.com/steadyfetch/instagram-reel-transcript-scraper",
           "description": "Instagram reel transcripts: reels to text, Instagram video to text. One Instagram video transcript per reel: hook, language, timestamps, plays, likes. Handle, reel links or dataset ID in. No login. Private and failed reels are never charged; on-screen text read off a silent reel costs a transcript.",
-          "users30d": 4702,
+          "users30d": 4704,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -1263,7 +1263,7 @@
           "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
           "url": "https://apify.com/tubetext/instagram-reels-transcript",
           "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
-          "users30d": 1221,
+          "users30d": 1220,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1291,13 +1291,13 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:25Z",
+      "fetched_at": "2026-12-04T04:43:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
-        "title": "YouTube Channel Search & Creator Discovery API ($1.50/1K)",
+        "title": "Creator Outreach & Shortlist — YouTube Channels ($1.50/1K)",
         "url": "https://apify.com/studio001/youtube-channel-search-pro-api",
-        "description": "No-login YouTube Channel Search & Creator Discovery API ($1.50/1K Gold, 256MB RAM) via direct Innertube JSON and @handle / UC... resolution. Extracts channelId, handle, subscriberCount, videoCount, RSS URLs & verified status—MCP & Standby ready.",
+        "description": "Build YouTube creator outreach & sponsorship shortlists (@handle, exact subscriber/video counts, RSS feeds) without YouTube Data API v3's 100-search/day cap. 256MB direct Innertube HTTP ($1.50/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1389,7 +1389,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:27Z",
+      "fetched_at": "2026-12-04T04:43:45Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1487,13 +1487,13 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:29Z",
+      "fetched_at": "2026-12-04T04:43:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
-        "title": "Google Hotels Multi-OTA Price Scraper — No Login ($2.00/1K)",
+        "title": "Hotel Rate Parity Audit — Google Hotels Multi-OTA ($2.00/1K)",
         "url": "https://apify.com/studio001/google-hotels-multi-ota-monitor",
-        "description": "No-login Google Hotels & multi-OTA price API via direct AtySUc RPC ($2.00/1K Gold, 256MB RAM). Extracts nightly rates across Booking, Expedia, Agoda & Official Site. Callable via native MCP (/mcp) or real-time Standby REST API.",
+        "description": "Audit hotel rate parity & nightly OTA spreads (Booking, Expedia, Agoda, Official Site) via Google Hotels direct AtySUc RPC — built for revenue managers & AI travel agents. 256MB zero-browser HTTP ($2.00/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1586,13 +1586,13 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:32Z",
+      "fetched_at": "2026-12-04T04:43:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
-        "title": "Shopify App Store Intel & Reviews API ($1.50/1K)",
+        "title": "Shopify App Store Niche, Pricing & Review Audit ($1.50/1K)",
         "url": "https://apify.com/studio001/shopify-app-store-intel-api",
-        "description": "Zero-browser, $0-proxy Shopify App Store API ($1.50/1K Gold, 256MB RAM) extracting search rankings, category listings, full app details, pricing plans, Built for Shopify badges & merchant reviews via SSR HTTP + Standby MCP.",
+        "description": "Audit Shopify App Store category rankings, competitor pricing tiers, Built for Shopify badges & merchant review pain points — built for SaaS founders, PMs & VC researchers. 256MB zero-browser SSR HTTP ($1.50/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1653,24 +1653,24 @@
           }
         },
         {
-          "id": "alwaysprimedev/shopify-app-store-scraper",
-          "title": "Shopify App Store Scraper",
-          "url": "https://apify.com/alwaysprimedev/shopify-app-store-scraper",
-          "description": "Scrape the Shopify App Store for app metadata, pricing tiers, ratings, reviews, and Built-for-Shopify badges. Designed for delta-tracking — daily price drops, rating shifts, and badge wins.",
-          "users30d": 58,
+          "id": "powerai/shopify-app-reviews-scraper",
+          "title": "Shopify App Reviews Scraper",
+          "url": "https://apify.com/powerai/shopify-app-reviews-scraper",
+          "description": "Scrape customer reviews from Shopify App Store by providing a review page URL, with automatic pagination and comprehensive review information extraction.",
+          "users30d": 4,
           "rating": 0,
           "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
             "event": "apify-default-dataset-item",
-            "event_title": "App",
-            "free_per_1k": 50.0,
-            "gold_per_1k": 2.5,
-            "tiered": true,
+            "event_title": "result",
+            "free_per_1k": 4.99,
+            "gold_per_1k": 4.99,
+            "tiered": false,
             "per_run": false,
-            "start_fee": 5e-05,
+            "start_fee": 0.09,
             "monthly": null,
-            "note": ""
+            "note": "plus $0.09 per run (start fee)"
           }
         }
       ]
@@ -1684,13 +1684,13 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:33Z",
+      "fetched_at": "2026-12-04T04:43:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
-        "title": "Website Tech Stack, DNS, WHOIS & AI-Readiness API ($2/1K)",
+        "title": "B2B Tech Stack, WHOIS & AI-Readiness Enricher ($2.00/1K)",
         "url": "https://apify.com/studio001/website-tech-stack-whois-profiler",
-        "description": "Zero-browser, $0-proxy domain profiler ($2.00/1K Gold, 256MB RAM) extracting 60+ web tech fingerprints, Cloudflare DoH MX/SPF/DMARC/NS, official IANA RDAP WHOIS, TLS certificates, and /llms.txt + robots.txt AI-readiness + Standby MCP.",
+        "description": "Enrich B2B lead lists with 65+ live website tech stack fingerprints, MX/SPF/DMARC email auth, IANA RDAP WHOIS age, TLS & /llms.txt AI-readiness — built for Clay, RevOps & security teams. 256MB zero-browser HTTP ($2.00/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1782,7 +1782,7 @@
         "combinator"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:36Z",
+      "fetched_at": "2026-12-04T04:43:53Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ycombinator-companies-founders-api",
@@ -1880,7 +1880,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:38Z",
+      "fetched_at": "2026-12-04T04:43:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -1978,7 +1978,7 @@
         "sec"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:40Z",
+      "fetched_at": "2026-12-04T04:43:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/sec-edgar-filings-insider-api",
@@ -2076,7 +2076,7 @@
         "hacker"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:41Z",
+      "fetched_at": "2026-12-04T04:43:58Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/hacker-news-show-hiring-intel-api",
@@ -2174,7 +2174,7 @@
         "npm"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:43Z",
+      "fetched_at": "2026-12-04T04:44:00Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/npm-pypi-package-health-intel-api",
@@ -2272,7 +2272,7 @@
         "pubmed"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:45Z",
+      "fetched_at": "2026-12-04T04:44:02Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/pubmed-arxiv-research-rag-api",
@@ -2370,7 +2370,7 @@
         "polymarket"
       ],
       "status": "live",
-      "fetched_at": "2026-12-03T14:54:47Z",
+      "fetched_at": "2026-12-04T04:44:04Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/polymarket-markets-orderbook-intel-api",
@@ -2467,19 +2467,29 @@
       "must": [
         "chrome"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-03T14:54:49Z",
+      "status": "live",
+      "fetched_at": "2026-12-04T04:44:06Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
-        "title": "chrome-web-store-extensions-intel-api",
+        "title": "Chrome Web Store Extensions Intel API ($1.50/1K)",
         "url": "https://apify.com/studio001/chrome-web-store-extensions-intel-api",
-        "description": "Extract Chrome Web Store extensions with exact user counts, ratings, versions, Manifest V3 info and public developer emails.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Zero-browser, $0-proxy Chrome Web Store API ($1.50/1K Gold, 256MB RAM) extracting search rankings, category catalogs, user counts, ratings, versions, manifest permissions, developer contacts & Featured badges via HTTP + Standby MCP.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "extension-extracted",
+          "event_title": "Chrome extension record extracted",
+          "free_per_1k": 2.2,
+          "gold_per_1k": 1.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2525,24 +2535,24 @@
           }
         },
         {
-          "id": "vujeen/chrome-web-store-scraper",
-          "title": "Chrome Web Store Scraper",
-          "url": "https://apify.com/vujeen/chrome-web-store-scraper",
-          "description": "Scrape Chrome Web Store: search extensions, get users, ratings, review counts and monetization signals. Fast, no browser, no login.",
-          "users30d": 25,
-          "rating": 0,
-          "reviews": 0,
+          "id": "easyapi/chrome-extension-scraper",
+          "title": "Chrome Extension Scraper",
+          "url": "https://apify.com/easyapi/chrome-extension-scraper",
+          "description": "Scrape Chrome Web Store extensions data including ratings, reviews, user counts, descriptions, and manifest details. Perfect for market research, competitor analysis, and tracking extension trends.",
+          "users30d": 3,
+          "rating": 5,
+          "reviews": 1,
           "price": {
-            "model": "FREE",
-            "event": null,
-            "event_title": null,
-            "free_per_1k": 0.0,
-            "gold_per_1k": 0.0,
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 4.99,
+            "gold_per_1k": 4.99,
             "tiered": false,
             "per_run": false,
-            "start_fee": null,
+            "start_fee": 0.09,
             "monthly": null,
-            "note": "free Actor; you pay only Apify platform usage"
+            "note": "plus $0.09 per run (start fee)"
           }
         }
       ]
@@ -2555,19 +2565,29 @@
       "must": [
         "workday"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-03T14:54:52Z",
+      "status": "live",
+      "fetched_at": "2026-12-04T04:44:08Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
-        "title": "enterprise-ats-workday-smartrecruiters-api",
+        "title": "Enterprise ATS Jobs API (Workday, SmartRecruiters & Workable)",
         "url": "https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api",
-        "description": "Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "No-login, $0-proxy enterprise ATS job board API ($1.20/1K Gold, 256MB RAM) querying official JSON endpoints for Workday CXS, SmartRecruiters & Workable v3. Supports shorthand & full career URLs (auto-strips locales), incremental crons, remote/keyword filters & Standby REST /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "job-scraped",
+          "event_title": "Enterprise ATS job posting extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.2,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2643,19 +2663,29 @@
       "must": [
         "remote"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-03T14:54:54Z",
+      "status": "live",
+      "fetched_at": "2026-12-04T04:44:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
-        "title": "remote-jobs-multi-board-api",
+        "title": "Remote Jobs Multi-Board API (RemoteOK, WWR, Himalayas, Jobicy)",
         "url": "https://apify.com/studio001/remote-jobs-multi-board-api",
-        "description": "Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Zero-browser, $0-proxy multi-board remote jobs API ($1.20/1K Gold, 256MB RAM) aggregating RemoteOK, We Work Remotely RSS, Himalayas & Jobicy with cross-board deduplication, USD salary normalization, incremental freshness filters, resilient per-board fault isolation & Standby REST /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "remote-job-extracted",
+          "event_title": "Remote job posting extracted",
+          "free_per_1k": 1.8,
+          "gold_per_1k": 1.2,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2731,19 +2761,29 @@
       "must": [
         "github"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-03T14:54:55Z",
+      "status": "live",
+      "fetched_at": "2026-12-04T04:44:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/github-trending-repos-intel-api",
-        "title": "github-trending-repos-intel-api",
+        "title": "GitHub Trending Repos & Developers Intel API ($1.20/1K)",
         "url": "https://apify.com/studio001/github-trending-repos-intel-api",
-        "description": "Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Zero-browser, $0-proxy GitHub Trending repositories, trending developers & direct repo metadata API (256MB RAM). Extracts ranks, star velocity (daily/weekly/monthly), forks, language, built-by contributors & direct repo stats via HTTP with Standby REST & /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "repo-extracted",
+          "event_title": "GitHub trending repo, developer, or direct repo extracted",
+          "free_per_1k": 1.8,
+          "gold_per_1k": 1.2,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2819,19 +2859,29 @@
       "must": [
         "hugging"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-03T14:54:57Z",
+      "status": "live",
+      "fetched_at": "2026-12-04T04:44:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/huggingface-models-datasets-intel-api",
-        "title": "huggingface-models-datasets-intel-api",
+        "title": "Hugging Face Models, Datasets & Spaces Intel API ($1.50/1K)",
         "url": "https://apify.com/studio001/huggingface-models-datasets-intel-api",
-        "description": "Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "announced at launch"
+        "description": "Zero-browser, $0-proxy Hugging Face Hub intelligence API (256MB RAM) querying official JSON APIs for models, datasets, Spaces & direct repos. Extracts downloads, likes, trendingScore, pipelineTag, library, license, gated status, SDK & tags with Standby REST & /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "hf-item-extracted",
+          "event_title": "Hugging Face model, dataset, or Space extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -2908,7 +2958,7 @@
         "app store"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:54:59Z",
+      "fetched_at": "2026-12-04T04:44:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
@@ -2996,7 +3046,7 @@
         "patent"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:55:01Z",
+      "fetched_at": "2026-12-04T04:44:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-patents-claims-intel-api",
@@ -3084,7 +3134,7 @@
         "podcast"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:55:03Z",
+      "fetched_at": "2026-12-04T04:44:20Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/podcast-rss-episodes-intel-api",
@@ -3172,7 +3222,7 @@
         "keyword"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:55:05Z",
+      "fetched_at": "2026-12-04T04:44:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/keyword-autocomplete-multiengine-api",
@@ -3260,7 +3310,7 @@
         "government"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:55:07Z",
+      "fetched_at": "2026-12-04T04:44:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/us-federal-contracts-grants-api",
@@ -3348,7 +3398,7 @@
         "vscode"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-03T14:55:09Z",
+      "fetched_at": "2026-12-04T04:44:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/vscode-marketplace-extensions-api",

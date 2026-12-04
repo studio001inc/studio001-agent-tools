@@ -1,5 +1,7 @@
 # Studio 001 agent tools
 
+[![Studio 001 Apify Agent Tools on Glama](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
+
 One MCP server URL that pins all 36 Studio 001 Actors on Apify into a single tool list, so an AI agent
 can call them directly without browsing a store. TikTok Shop products, best sellers and seller stores;
 Shopify App Store; Chrome Web Store; Apple App Store & reviews; VS Code Marketplace; Y Combinator startups & founders;
@@ -13,8 +15,12 @@ Every Actor is pay-per-event on Apify: you pay per delivered item at the price s
 and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and current prices live at
 [apify.com/studio001](https://apify.com/studio001).
 
-- **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://yeongjunyoo.github.io/studio001-agent-tools/)
+- **Free instant DNS / B2B email diagnostic (zero login):** [run live in your browser](https://yeongjunyoo.github.io/studio001-agent-tools/#diagnostic)
+  (100% client-side MX, SPF, DMARC, DNS-inferred SaaS tech stack and IANA RDAP age check — no signup, no cookies).
+- **Interactive MCP & API config builder:** [build Claude/Cursor MCP, Standby cURL, Python & n8n configs](https://yeongjunyoo.github.io/studio001-agent-tools/#mcp-builder)
+- **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://yeongjunyoo.github.io/studio001-agent-tools/#compare)
   (live prices, 30-day users, ratings, including where competitors are cheaper or more established).
+- **MCP Directory listings:** [Glama Connector](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools) · [Glama Server](https://glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools)
 - **Machine-readable summary:** [`llms.txt`](./llms.txt)
 - **Code samples, n8n workflows, Clay recipes:** [studio001-apify-clients](https://github.com/yeongjunyoo/studio001-apify-clients)
 
@@ -66,7 +72,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/oliveyoung-global-kr-beauty-api`](https://apify.com/studio001/oliveyoung-global-kr-beauty-api) | Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings. | $2.50 Free / $1.80 Gold per 1K (event: OliveYoung product or keyword extracted) | Live |
 | [`studio001/coupang-search-detail-pro-api`](https://apify.com/studio001/coupang-search-detail-pro-api) | Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag. | $2.00 Free / $1.40 Gold per 1K (event: Coupang search product scraped) | Live |
 | [`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api) | Search Shopify App Store apps, pricing plans, Built for Shopify badges, developer metadata and merchant reviews. | $2.20 Free / $1.50 Gold per 1K (event: Shopify app record extracted) | Live |
-| [`studio001/chrome-web-store-extensions-intel-api`](https://apify.com/studio001/chrome-web-store-extensions-intel-api) | Extract Chrome Web Store extensions with exact user counts, ratings, versions, Manifest V3 info and public developer emails. | announced at launch | Launching |
+| [`studio001/chrome-web-store-extensions-intel-api`](https://apify.com/studio001/chrome-web-store-extensions-intel-api) | Extract Chrome Web Store extensions with exact user counts, ratings, versions, Manifest V3 info and public developer emails. | $2.20 Free / $1.50 Gold per 1K (event: Chrome extension record extracted) | Live |
 | [`studio001/apple-app-store-apps-reviews-api`](https://apify.com/studio001/apple-app-store-apps-reviews-api) | Extract Apple App Store iOS/macOS app search rankings, bundle ID metadata, ratings, versions and live customer reviews. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
 
 ### Watch competitors: ads, traffic, AI-search presence, demand
@@ -78,8 +84,8 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/ai-search-aeo-brand-monitor`](https://apify.com/studio001/ai-search-aeo-brand-monitor) | Check whether a brand shows up in Google AI Overviews, Perplexity and ChatGPT answers for your queries. | $25.00 Free / $18.00 Gold per 1K (event: Google AI Overview query checked) | Live |
 | [`studio001/google-trends-keyword-intel-api`](https://apify.com/studio001/google-trends-keyword-intel-api) | Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords. | $3.50 Free / $2.50 Gold per 1K (event: Google Trends keyword intelligence analyzed) | Live |
 | [`studio001/npm-pypi-package-health-intel-api`](https://apify.com/studio001/npm-pypi-package-health-intel-api) | Inspect npm and PyPI packages for monthly downloads, SPDX licenses, release cadence, dependencies and PyPI vulnerabilities. | $2.00 Free / $1.50 Gold per 1K (event: npm or PyPI package extracted) | Live |
-| [`studio001/github-trending-repos-intel-api`](https://apify.com/studio001/github-trending-repos-intel-api) | Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats. | announced at launch | Launching |
-| [`studio001/huggingface-models-datasets-intel-api`](https://apify.com/studio001/huggingface-models-datasets-intel-api) | Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK. | announced at launch | Launching |
+| [`studio001/github-trending-repos-intel-api`](https://apify.com/studio001/github-trending-repos-intel-api) | Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats. | $1.80 Free / $1.20 Gold per 1K (event: GitHub trending repo, developer, or direct repo extracted) | Live |
+| [`studio001/huggingface-models-datasets-intel-api`](https://apify.com/studio001/huggingface-models-datasets-intel-api) | Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK. | $2.00 Free / $1.50 Gold per 1K (event: Hugging Face model, dataset, or Space extracted) | Live |
 | [`studio001/keyword-autocomplete-multiengine-api`](https://apify.com/studio001/keyword-autocomplete-multiengine-api) | Expand seed keywords across Google, YouTube, Amazon and DuckDuckGo autocomplete with A-Z/questions expansion and search intent. | $1.00 / 1K at Gold (verified on Cloud, launching next) | Launching |
 | [`studio001/vscode-marketplace-extensions-api`](https://apify.com/studio001/vscode-marketplace-extensions-api) | Query Visual Studio Code Marketplace for extension install counts, ratings, versions, verified publisher domains and GitHub repos. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
 
@@ -92,8 +98,8 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/website-tech-stack-whois-profiler`](https://apify.com/studio001/website-tech-stack-whois-profiler) | Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness. | $3.00 Free / $2.00 Gold per 1K (event: Website domain profiled) | Live |
 | [`studio001/ycombinator-companies-founders-api`](https://apify.com/studio001/ycombinator-companies-founders-api) | Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles. | $2.00 Free / $1.50 Gold per 1K (event: YC company extracted (catalog)) | Live |
 | [`studio001/hacker-news-show-hiring-intel-api`](https://apify.com/studio001/hacker-news-show-hiring-intel-api) | Search Hacker News stories, Show HN launches and parsed monthly Who's Hiring jobs (company, remote, salary, apply URLs). | $1.50 Free / $1.00 Gold per 1K (event: Hacker News item extracted) | Live |
-| [`studio001/enterprise-ats-workday-smartrecruiters-api`](https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api) | Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals. | announced at launch | Launching |
-| [`studio001/remote-jobs-multi-board-api`](https://apify.com/studio001/remote-jobs-multi-board-api) | Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries. | announced at launch | Launching |
+| [`studio001/enterprise-ats-workday-smartrecruiters-api`](https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api) | Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals. | $2.00 Free / $1.20 Gold per 1K (event: Enterprise ATS job posting extracted) | Live |
+| [`studio001/remote-jobs-multi-board-api`](https://apify.com/studio001/remote-jobs-multi-board-api) | Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries. | $1.80 Free / $1.20 Gold per 1K (event: Remote job posting extracted) | Live |
 | [`studio001/us-federal-contracts-grants-api`](https://apify.com/studio001/us-federal-contracts-grants-api) | Search USAspending.gov federal contracts/awards and Grants.gov open funding opportunities via official US Gov JSON APIs. | $1.80 / 1K at Gold (verified on Cloud, launching next) | Launching |
 
 ### Track SEC filings, insider trades and financial disclosures
@@ -122,8 +128,17 @@ It returns the input schema and the charged events. Reading Actor details costs 
 |---|---|---|---|
 | [`studio001/google-hotels-multi-ota-monitor`](https://apify.com/studio001/google-hotels-multi-ota-monitor) | Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. | $3.00 Free / $2.00 Gold per 1K (event: Hotel item scraped) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-03T14:53:56Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-04T04:43:15Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
+
+## Glama MCP Directory
+
+Studio 001 Agent Tools is published on the Official MCP Registry (`io.github.yeongjunyoo/studio001-agent-tools`) and indexed on Glama:
+
+- **Glama Connector:** [glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
+- **Glama Server:** [glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools](https://glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools)
+
+[![Studio 001 Apify Agent Tools on Glama](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
 
 ## Agent skill
 
@@ -138,8 +153,8 @@ Everything generated here comes from two scripts and the catalog in [`scripts/ca
 
 ```bash
 python scripts/build_configs.py   # MCP client configs, plugin manifests (offline)
-python scripts/build_compare.py   # live Store data -> docs/index.html, docs/compare.json, README table, llms.txt
-python scripts/check.py           # every JSON file parses, every README/llms.txt link answers HTTP 200
+python scripts/build_compare.py   # live Store data -> docs/index.html, docs/diagnostic.html, docs/compare.json, README table, llms.txt
+python scripts/check.py           # every JSON file parses, server.json <= 100 chars, every link answers HTTP 200
 ```
 
 ## Contact
