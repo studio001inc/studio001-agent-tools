@@ -174,6 +174,20 @@ def collect():
         comps = [summarize_item(it) for it in res
                  if it["username"] != NAMESPACE and all(m in item_text(it) for m in a["must"])][:3]
         me = ours.get(a["slug"])
+        if me is None and a.get("status") == "live":
+            # Anonymous /v2/store?username=... can lag behind newly published Actors while /v2/acts/<slug> is already live.
+            try:
+                act_data = (get_json(f"{API}/acts/{NAMESPACE}~{a['slug']}", tries=2) or {}).get("data") or {}
+                if act_data.get("isPublic") is True:
+                    pi = act_data.get("currentPricingInfo") or ((act_data.get("pricingInfos") or [None])[-1])
+                    me = dict(
+                        act_data,
+                        username=act_data.get("username") or NAMESPACE,
+                        url=act_data.get("url") or store_url(a["slug"]),
+                        currentPricingInfo=pi,
+                    )
+            except Exception:
+                me = None
         if me:
             mine = summarize_item(me)
             status = "live"

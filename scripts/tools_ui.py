@@ -168,6 +168,38 @@ SAMPLE_INPUTS = {
         "entityTypes": ["models", "datasets", "spaces"],
         "maxItemsPerQuery": 10,
     },
+    "apple-app-store-apps-reviews-api": {
+        "targets": ["1232780281", "ai notes"],
+        "country": "us",
+        "maxAppsPerTarget": 2,
+        "includeReviews": True,
+        "maxReviewsPerApp": 3,
+    },
+    "google-patents-claims-intel-api": {
+        "queries": ["large language model agent", "US11657025B2"],
+        "maxPatentsPerQuery": 3,
+        "includeFullDetails": False,
+    },
+    "podcast-rss-episodes-intel-api": {
+        "targets": ["ai agents", "1434243584"],
+        "country": "us",
+        "maxPodcastsPerTarget": 2,
+        "includeEpisodes": True,
+        "maxEpisodesPerPodcast": 2,
+    },
+    "keyword-autocomplete-multiengine-api": {
+        "seedKeywords": ["ai agent", "skincare serum"],
+        "engines": ["google", "youtube", "amazon", "duckduckgo"],
+        "expansionMode": "none",
+        "country": "us",
+        "language": "en",
+        "maxSuggestionsPerSeed": 10,
+    },
+    "us-federal-contracts-grants-api": {
+        "queries": ["artificial intelligence", "cybersecurity"],
+        "sources": ["usaspending", "grants_gov"],
+        "maxItemsPerQuery": 4,
+    },
 }
 
 
