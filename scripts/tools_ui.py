@@ -200,6 +200,35 @@ SAMPLE_INPUTS = {
         "sources": ["usaspending", "grants_gov"],
         "maxItemsPerQuery": 4,
     },
+    "vscode-marketplace-extensions-api": {
+        "targets": ["ms-python.python", "ai coding"],
+        "sortBy": "installs",
+        "maxExtensionsPerTarget": 4,
+    },
+    "google-play-apps-reviews-intel-api": {
+        "targets": ["com.Slack", "ai notes"],
+        "country": "us",
+        "lang": "en",
+        "maxAppsPerTarget": 2,
+        "includeReviews": True,
+        "maxReviewsPerApp": 3,
+    },
+    "wordpress-plugins-themes-intel-api": {
+        "targets": ["wordpress-seo", "ai"],
+        "assetType": "plugins",
+        "maxItemsPerTarget": 3,
+    },
+    "wikipedia-wikimedia-pageviews-intel-api": {
+        "targets": ["Artificial intelligence", "OpenAI"],
+        "project": "en.wikipedia",
+        "days": 14,
+        "maxArticlesPerTarget": 2,
+        "includeDailySeries": True,
+    },
+    "clinicaltrials-gov-studies-api": {
+        "targets": ["obesity", "GLP-1"],
+        "maxStudiesPerTarget": 3,
+    },
 }
 
 

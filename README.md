@@ -2,12 +2,13 @@
 
 [![Studio 001 Apify Agent Tools on Glama](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
 
-One MCP server URL that pins all 41 Studio 001 Actors on Apify into a single tool list, so an AI agent
+One MCP server URL that pins all 46 Studio 001 Actors on Apify into a single tool list, so an AI agent
 can call them directly without browsing a store. TikTok Shop products, best sellers and seller stores;
 Shopify App Store; Chrome Web Store; Apple App Store & Google Play reviews; WordPress Plugins & Themes; VS Code Marketplace; Y Combinator startups & founders;
-Enterprise ATS (Workday/SmartRecruiters/Workable) & Remote Jobs; Hacker News Who's Hiring; US Federal Contracts & Grants;
-GitHub Trending & Hugging Face Hub; Google Patents & Podcast RSS; ClinicalTrials.gov & openFDA recalls; Wikipedia/Wikimedia Pageviews; 4-Engine Keyword Autocomplete; SEC EDGAR filings & Form 4;
-Polymarket odds; npm/PyPI health; PubMed/arXiv & Substack RAG; website tech stack & WHOIS; Google Ads Transparency;
+Enterprise ATS (Workday/SmartRecruiters/Workable), Remote Jobs & Saramin/Wanted Korea Jobs; Hacker News Who's Hiring; US Federal Contracts & Grants;
+GitHub Trending & Hugging Face Hub; Google Patents & Podcast RSS; ClinicalTrials.gov & openFDA recalls; Wikipedia/Wikimedia Pageviews; 4-Engine Keyword Autocomplete;
+SEC EDGAR filings & KRX/DART Korea Disclosures; Polymarket odds & DexScreener DEX pairs; npm/PyPI health; PubMed/arXiv & Substack RAG;
+website tech stack, WHOIS & llms.txt/AI-bot crawler audits; Musinsa Korea Fashion Rankings; Google Ads Transparency;
 Similarweb; AI-search visibility; B2B email verification; Greenhouse/Lever/Ashby ATS; YouTube and Instagram transcripts;
 Korean e-commerce; Google Hotels.
 
@@ -27,7 +28,7 @@ and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and cur
 ## The pinned URL
 
 ```
-https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api
+https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/dexscreener-pairs-tokens-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api
 ```
 
 Streamable HTTP. Authenticate with `Authorization: Bearer <your Apify API token>`, or let your client
@@ -74,7 +75,8 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api) | Search Shopify App Store apps, pricing plans, Built for Shopify badges, developer metadata and merchant reviews. | $2.20 Free / $1.50 Gold per 1K (event: Shopify app record extracted) | Live |
 | [`studio001/chrome-web-store-extensions-intel-api`](https://apify.com/studio001/chrome-web-store-extensions-intel-api) | Extract Chrome Web Store extensions with exact user counts, ratings, versions, Manifest V3 info and public developer emails. | $2.20 Free / $1.50 Gold per 1K (event: Chrome extension record extracted) | Live |
 | [`studio001/apple-app-store-apps-reviews-api`](https://apify.com/studio001/apple-app-store-apps-reviews-api) | Extract Apple App Store iOS/macOS app search rankings, bundle ID metadata, ratings, versions and live customer reviews. | $2.20 Free / $1.50 Gold per 1K (event: Apple App Store app extracted) | Live |
-| [`studio001/google-play-apps-reviews-intel-api`](https://apify.com/studio001/google-play-apps-reviews-intel-api) | Extract Android app metadata, exact install counts, rating histograms, developer emails and paginated reviews via batchexecute. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/google-play-apps-reviews-intel-api`](https://apify.com/studio001/google-play-apps-reviews-intel-api) | Extract Android app metadata, exact install counts, rating histograms, developer emails and paginated reviews via batchexecute. | $2.00 Free / $1.50 Gold per 1K (event: Google Play app extracted) | Live |
+| [`studio001/musinsa-kr-fashion-ranking-api`](https://apify.com/studio001/musinsa-kr-fashion-ranking-api) | Pull live Musinsa Korea fashion apparel, sneakers and K-Beauty rankings with KRW prices, discounts and live shopper viewer counts. | $1.20 / 1K at Gold (verified on Cloud, launching next) | Launching |
 
 ### Watch competitors: ads, traffic, AI-search presence, demand
 
@@ -88,9 +90,10 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/github-trending-repos-intel-api`](https://apify.com/studio001/github-trending-repos-intel-api) | Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats. | $1.80 Free / $1.20 Gold per 1K (event: GitHub trending repo, developer, or direct repo extracted) | Live |
 | [`studio001/huggingface-models-datasets-intel-api`](https://apify.com/studio001/huggingface-models-datasets-intel-api) | Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK. | $2.00 Free / $1.50 Gold per 1K (event: Hugging Face model, dataset, or Space extracted) | Live |
 | [`studio001/keyword-autocomplete-multiengine-api`](https://apify.com/studio001/keyword-autocomplete-multiengine-api) | Expand seed keywords across Google, YouTube, Amazon and DuckDuckGo autocomplete with A-Z/questions expansion and search intent. | $1.50 Free / $1.00 Gold per 1K (event: Deduplicated keyword suggestion extracted) | Live |
-| [`studio001/vscode-marketplace-extensions-api`](https://apify.com/studio001/vscode-marketplace-extensions-api) | Query Visual Studio Code Marketplace for extension install counts, ratings, versions, verified publisher domains and GitHub repos. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
-| [`studio001/wordpress-plugins-themes-intel-api`](https://apify.com/studio001/wordpress-plugins-themes-intel-api) | Query official WordPress.org 1.2 REST APIs for plugin and theme active installs, normalized 5-star ratings, downloads and PHP compatibility. | $1.20 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/vscode-marketplace-extensions-api`](https://apify.com/studio001/vscode-marketplace-extensions-api) | Query Visual Studio Code Marketplace for extension install counts, ratings, versions, verified publisher domains and GitHub repos. | $2.00 Free / $1.50 Gold per 1K (event: VS Code extension record extracted) | Live |
+| [`studio001/wordpress-plugins-themes-intel-api`](https://apify.com/studio001/wordpress-plugins-themes-intel-api) | Query official WordPress.org 1.2 REST APIs for plugin and theme active installs, normalized 5-star ratings, downloads and PHP compatibility. | $1.80 Free / $1.20 Gold per 1K (event: WordPress plugin or theme record extracted) | Live |
 | [`studio001/openfda-recalls-drugs-safety-api`](https://apify.com/studio001/openfda-recalls-drugs-safety-api) | Unify official openFDA drug, food and device enforcement recalls, FAERS safety events and Drugs@FDA approvals in one schema. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/website-llms-txt-sitemap-ai-audit-api`](https://apify.com/studio001/website-llms-txt-sitemap-ai-audit-api) | Audit /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot) and XML sitemaps cleanly. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
 
 ### Build and verify B2B lead lists
 
@@ -104,7 +107,8 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/enterprise-ats-workday-smartrecruiters-api`](https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api) | Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals. | $2.00 Free / $1.20 Gold per 1K (event: Enterprise ATS job posting extracted) | Live |
 | [`studio001/remote-jobs-multi-board-api`](https://apify.com/studio001/remote-jobs-multi-board-api) | Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries. | $1.80 Free / $1.20 Gold per 1K (event: Remote job posting extracted) | Live |
 | [`studio001/us-federal-contracts-grants-api`](https://apify.com/studio001/us-federal-contracts-grants-api) | Search USAspending.gov federal contracts/awards and Grants.gov open funding opportunities via official US Gov JSON APIs. | $2.50 Free / $1.80 Gold per 1K (event: Federal contract or grant record extracted) | Live |
-| [`studio001/clinicaltrials-gov-studies-api`](https://apify.com/studio001/clinicaltrials-gov-studies-api) | Search ClinicalTrials.gov REST API v2 for Phase 1-4 clinical studies, sponsors, interventions, enrollments and recruiting site locations. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/clinicaltrials-gov-studies-api`](https://apify.com/studio001/clinicaltrials-gov-studies-api) | Search ClinicalTrials.gov REST API v2 for Phase 1-4 clinical studies, sponsors, interventions, enrollments and recruiting site locations. | $2.40 Free / $1.50 Gold per 1K (event: Clinical trial study extracted) | Live |
+| [`studio001/saramin-wanted-korea-jobs-api`](https://apify.com/studio001/saramin-wanted-korea-jobs-api) | Extract South Korea tech, startup, and enterprise job postings from Wanted Korea REST v4 JSON and Saramin SSR search. | $1.20 / 1K at Gold (verified on Cloud, launching next) | Launching |
 
 ### Track SEC filings, insider trades and financial disclosures
 
@@ -112,6 +116,8 @@ It returns the input schema and the charged events. Reading Actor details costs 
 |---|---|---|---|
 | [`studio001/sec-edgar-filings-insider-api`](https://apify.com/studio001/sec-edgar-filings-insider-api) | Pull official SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider trading XML and US-GAAP XBRL key financials by ticker or CIK. | $2.50 Free / $1.80 Gold per 1K (event: SEC EDGAR filing extracted) | Live |
 | [`studio001/polymarket-markets-orderbook-intel-api`](https://apify.com/studio001/polymarket-markets-orderbook-intel-api) | Track active Polymarket prediction markets with live implied probabilities, 24h volume, liquidity and bid-ask spreads. | $2.00 Free / $1.50 Gold per 1K (event: Polymarket market extracted) | Live |
+| [`studio001/dart-korea-filings-intel-api`](https://apify.com/studio001/dart-korea-filings-intel-api) | Search official Korean FSS DART corporate disclosures across KOSPI, KOSDAQ and KONEX with rcpNo, XBRL flags and zero API keys. | $1.50 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/dexscreener-pairs-tokens-intel-api`](https://apify.com/studio001/dexscreener-pairs-tokens-intel-api) | Track live DexScreener multi-chain DEX liquidity pools, USD prices, 24h txns, token boosts and profiles with zero API keys. | $1.20 / 1K at Gold (verified on Cloud, launching next) | Launching |
 
 ### Turn video, newsletters and social posts into text for AI and RAG
 
@@ -125,7 +131,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/pubmed-arxiv-research-rag-api`](https://apify.com/studio001/pubmed-arxiv-research-rag-api) | Search NCBI PubMed and arXiv papers with structured abstracts, DOIs, MeSH terms, PDF links and clean RAG Markdown. | $2.20 Free / $1.50 Gold per 1K (event: Scientific paper extracted) | Live |
 | [`studio001/google-patents-claims-intel-api`](https://apify.com/studio001/google-patents-claims-intel-api) | Search Google Patents and extract full abstracts, claim excerpts, assignees, inventors, CPC codes, citations and PDF URLs. | $2.20 Free / $1.50 Gold per 1K (event: Google Patent record extracted) | Live |
 | [`studio001/podcast-rss-episodes-intel-api`](https://apify.com/studio001/podcast-rss-episodes-intel-api) | Search Apple Podcasts and parse live RSS XML feeds for show metadata, MP3 audio URLs, show notes and transcript links. | $1.80 Free / $1.20 Gold per 1K (event: Podcast show extracted) | Live |
-| [`studio001/wikipedia-wikimedia-pageviews-intel-api`](https://apify.com/studio001/wikipedia-wikimedia-pageviews-intel-api) | Pull official Wikimedia human pageviews timeseries, 7-day attention momentum and clean Wikipedia REST extracts for RAG and trend intel. | $1.00 / 1K at Gold (verified on Cloud, launching next) | Launching |
+| [`studio001/wikipedia-wikimedia-pageviews-intel-api`](https://apify.com/studio001/wikipedia-wikimedia-pageviews-intel-api) | Pull official Wikimedia human pageviews timeseries, 7-day attention momentum and clean Wikipedia REST extracts for RAG and trend intel. | $1.60 Free / $1.00 Gold per 1K (event: Wikipedia article & pageviews record extracted) | Live |
 
 ### Monitor hotel prices across booking sites
 
@@ -133,7 +139,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 |---|---|---|---|
 | [`studio001/google-hotels-multi-ota-monitor`](https://apify.com/studio001/google-hotels-multi-ota-monitor) | Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels. | $3.00 Free / $2.00 Gold per 1K (event: Hotel item scraped) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-04T14:56:21Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-05T14:38:54Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Glama MCP Directory

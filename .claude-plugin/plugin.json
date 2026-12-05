@@ -1,7 +1,7 @@
 {
   "name": "studio001-agent-tools",
-  "version": "1.0.5",
-  "description": "41 pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, YouTube/Instagram transcripts, Korean e-commerce. Needs an Apify API token.",
+  "version": "1.0.6",
+  "description": "46 pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, YouTube/Instagram transcripts, Korean e-commerce. Needs an Apify API token.",
   "author": {
     "name": "Studio 001",
     "email": "studio001.kr@gmail.com"
