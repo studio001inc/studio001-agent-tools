@@ -14,7 +14,7 @@ from catalog import ACTORS, REPO_URL, STORE_BASE, mcp_url  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "studio001-apify"
 URL = mcp_url()
-VERSION = "1.0.6"
+VERSION = "1.0.7"
 DESC = (f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, "
         "Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, "
         "Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, "
