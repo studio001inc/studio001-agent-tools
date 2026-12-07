@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-06T14:48:24Z",
-  "finished_at": "2026-12-06T14:50:10Z",
+  "fetched_at": "2026-12-07T14:59:45Z",
+  "finished_at": "2026-12-07T15:01:39Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:29Z",
+      "fetched_at": "2026-12-07T14:59:48Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -42,7 +42,7 @@
           "title": "Tiktok Shop Search Scraper ✅",
           "url": "https://apify.com/pratikdani/tiktok-shop-search-scraper",
           "description": "This actor scrapes TikTok Shop search results for detailed product data, including titles, prices, sellers, ratings, descriptions, and media URLs. It's designed for market research, competitor analysis, trend spotting, and e-commerce strategy optimization.",
-          "users30d": 209,
+          "users30d": 207,
           "rating": 3.3673660829093226,
           "reviews": 4,
           "price": {
@@ -63,7 +63,7 @@
           "title": "TikTok Shop Scraper [NO COOKIES] ✅",
           "url": "https://apify.com/unseenuser/tiktok-shop-scraper",
           "description": "Extract TikTok Shop product data, reviews, shop catalogs and creator affiliate showcases at scale. Get price, discount, units sold, rating, review count and shop name. US TikTok Shop only. Built for dropshippers, e-commerce sellers and DTC brands hunting trending products before they go viral.",
-          "users30d": 231,
+          "users30d": 229,
           "rating": 4.614742622091809,
           "reviews": 6,
           "price": {
@@ -84,7 +84,7 @@
           "title": "TikTok Shop Product Scraper (Mobile API)",
           "url": "https://apify.com/cunning_soil/tiktok-shop-product-scraper-mobile-api",
           "description": "Extract high-fidelity product data from TikTok Shop using mobile app endpoints. Get prices, stock, and images with zero CAPTCHAs",
-          "users30d": 145,
+          "users30d": 146,
           "rating": 2.753660222720207,
           "reviews": 5,
           "price": {
@@ -111,7 +111,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:31Z",
+      "fetched_at": "2026-12-07T14:59:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -140,7 +140,7 @@
           "title": "TikTok Shop Top Products Scraper",
           "url": "https://apify.com/lergassy/tiktok-shop-top-products-scraper",
           "description": "Find TikTok Shop best-sellers, fastest-growing products and top affiliate commissions: revenue (GMV), units sold, growth, video/live/shop-window split for yesterday, last 7 or 30 days or a past month. 15 markets incl. UK, DE, FR, JP, BR. By keyword, category, shop or creator's products.",
-          "users30d": 666,
+          "users30d": 674,
           "rating": 5,
           "reviews": 2,
           "price": {
@@ -161,7 +161,7 @@
           "title": "Tiktok Shop Search Scraper ✅",
           "url": "https://apify.com/pratikdani/tiktok-shop-search-scraper",
           "description": "This actor scrapes TikTok Shop search results for detailed product data, including titles, prices, sellers, ratings, descriptions, and media URLs. It's designed for market research, competitor analysis, trend spotting, and e-commerce strategy optimization.",
-          "users30d": 209,
+          "users30d": 207,
           "rating": 3.3673660829093226,
           "reviews": 4,
           "price": {
@@ -182,7 +182,7 @@
           "title": "TikTok Shop Scraper [NO COOKIES] ✅",
           "url": "https://apify.com/unseenuser/tiktok-shop-scraper",
           "description": "Extract TikTok Shop product data, reviews, shop catalogs and creator affiliate showcases at scale. Get price, discount, units sold, rating, review count and shop name. US TikTok Shop only. Built for dropshippers, e-commerce sellers and DTC brands hunting trending products before they go viral.",
-          "users30d": 231,
+          "users30d": 229,
           "rating": 4.614742622091809,
           "reviews": 6,
           "price": {
@@ -210,7 +210,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:33Z",
+      "fetched_at": "2026-12-07T14:59:52Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -239,7 +239,7 @@
           "title": "TikTok Shop Seller Products Scraper",
           "url": "https://apify.com/toolzerhub/tiktok-shop-seller-products-scraper",
           "description": "Export a TikTok Shop seller's product catalog from a seller ID or shop link. Every row carries price, rating, sold count, brand, variant, and marketing data, with optional full product, shop, and review detail added. Export scraped data, run via API, and monitor a TikTok Shop supplier's catalog.",
-          "users30d": 11,
+          "users30d": 12,
           "rating": 4,
           "reviews": 1,
           "price": {
@@ -256,41 +256,41 @@
           }
         },
         {
-          "id": "unseenuser/TikTok-Shop-Scraper",
-          "title": "TikTok Shop Scraper [NO COOKIES] ✅",
-          "url": "https://apify.com/unseenuser/tiktok-shop-scraper",
-          "description": "Extract TikTok Shop product data, reviews, shop catalogs and creator affiliate showcases at scale. Get price, discount, units sold, rating, review count and shop name. US TikTok Shop only. Built for dropshippers, e-commerce sellers and DTC brands hunting trending products before they go viral.",
-          "users30d": 231,
-          "rating": 4.614742622091809,
-          "reviews": 6,
+          "id": "webdatalabs/tiktok-shop-scraper",
+          "title": "TikTok Shop Scraper - Products, Sales & Sellers",
+          "url": "https://apify.com/webdatalabs/tiktok-shop-scraper",
+          "description": "Scrape TikTok Shop by category, product URL or shop (US) and get prices, cumulative units sold, revenue estimates, ratings and images. Product and Shop modes add full seller data; Product mode also returns SKU variants and recent review texts. For dropshippers, sellers and agencies.",
+          "users30d": 6,
+          "rating": 1.1458705908515503,
+          "reviews": 2,
           "price": {
             "model": "PAY_PER_EVENT",
-            "event": "apify-default-dataset-item",
-            "event_title": "result",
-            "free_per_1k": 4.5,
-            "gold_per_1k": 4.5,
-            "tiered": false,
+            "event": "product-scraped",
+            "event_title": "Product Scraped",
+            "free_per_1k": 13.0,
+            "gold_per_1k": 10.0,
+            "tiered": true,
             "per_run": false,
-            "start_fee": null,
+            "start_fee": 0.004,
             "monthly": null,
-            "note": ""
+            "note": "plus $0.004 per run (start fee)"
           }
         },
         {
-          "id": "devcake/tiktok-shop-data-scraper",
-          "title": "TikTok Shop Data Scraper",
-          "url": "https://apify.com/devcake/tiktok-shop-data-scraper",
-          "description": "Extract TikTok Shop product data instantly across 18 countries, The essential TikTok shop scraper for e-commerce sellers and dropshippers.",
-          "users30d": 74,
-          "rating": 5,
-          "reviews": 1,
+          "id": "trakk/tiktok-shop-search-scraper",
+          "title": "TikTok Shop Scraper API — Products, Reviews & Sellers",
+          "url": "https://apify.com/trakk/tiktok-shop-search-scraper",
+          "description": "Collect the official TikTok Shop US product feed without keywords, or search products and collect details, SKUs, stock, shipping, videos and reviews. Regional catalogs and direct product inputs remain supported.",
+          "users30d": 120,
+          "rating": 0,
+          "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
             "event": "apify-default-dataset-item",
-            "event_title": "result",
+            "event_title": "Product result",
             "free_per_1k": 2.0,
-            "gold_per_1k": 2.0,
-            "tiered": false,
+            "gold_per_1k": 1.22,
+            "tiered": true,
             "per_run": false,
             "start_fee": 5e-05,
             "monthly": null,
@@ -308,7 +308,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:35Z",
+      "fetched_at": "2026-12-07T14:59:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -379,7 +379,7 @@
           "title": "Oliveyoung Scraper — Rankings, Search, Ingredients [💰 $4/1K]",
           "url": "https://apify.com/cocomoon/oliveyoung-scraper",
           "description": "Olive Young (oliveyoung.co.kr), Korea's #1 beauty retailer: official best-seller rankings (top 100 by category, period, gender, age), keyword search in its own popularity order, and full ingredient lists in Korean + English INCI. Prices, discounts, ratings, review counts and barcodes as clean JSON.",
-          "users30d": 49,
+          "users30d": 51,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -406,7 +406,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:37Z",
+      "fetched_at": "2026-12-07T14:59:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -435,7 +435,7 @@
           "title": "Coupang Product Detail Scraper (쿠팡) - Prices & Specs",
           "url": "https://apify.com/zen-studio/coupang-detail-scraper",
           "description": "Scrape complete Coupang product data by URL or ID: options, coupon & member prices, seller, delivery, specs, certifications, other sellers, stock, related products, and Q&A. Export to JSON, CSV, or Excel. No login required.",
-          "users30d": 87,
+          "users30d": 86,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -477,7 +477,7 @@
           "title": "Coupang Scraper (쿠팡) | Prices, Rocket Delivery & Ratings",
           "url": "https://apify.com/piotrv1001/coupang-listings-scraper",
           "description": "Scrape Coupang (쿠팡) search and category listings: price, discount, rating, review count, Rocket badges and rank. Sort and filter by price range, Rocket delivery, rating and category.",
-          "users30d": 57,
+          "users30d": 58,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -505,7 +505,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:39Z",
+      "fetched_at": "2026-12-07T14:59:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -534,7 +534,7 @@
           "title": "Google Ads Transparency Center Scraper & API",
           "url": "https://apify.com/scrapesage/google-ads-transparency-scraper",
           "description": "Scrape ads from the Google Ads Transparency Center by brand, domain or advertiser. Get creatives, dates, days active and per-country reach. No login. Independent tool, not affiliated with Google.",
-          "users30d": 1584,
+          "users30d": 1555,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -555,7 +555,7 @@
           "title": "Google Ads Transparency Scraper",
           "url": "https://apify.com/solidcode/ads-transparency-scraper",
           "description": "[💰 $0.80 / 1K] Affordable and effective | Extract ad creatives from Google Ads Transparency Center. Search by keyword, domain, or advertiser ID with filters for platform, region, and date range.",
-          "users30d": 559,
+          "users30d": 549,
           "rating": 1.926958247663136,
           "reviews": 4,
           "price": {
@@ -575,8 +575,8 @@
           "id": "alkausari_mujahid/google-ads-transparency-scraper",
           "title": "Google Ads Transparency Scraper & Domain Checker",
           "url": "https://apify.com/alkausari_mujahid/google-ads-transparency-scraper",
-          "description": "Find out which websites advertise on Google, now or in the past. Check domains or URLs in bulk to see whether they’ve run Google Ads, how many ads they’ve had, when they last appeared, their formats, regions, and direct links. Built for research, market insights & lead enrichment.",
-          "users30d": 46,
+          "description": "Check if any website runs Google Ads. Paste domains or URLs in bulk and get Google Ads Transparency Center data per domain: advertiser yes/no, ad count, last-shown date, ad format and direct ad link, by country. For lead gen, competitor research and CRM enrichment. Export CSV, Excel, JSON or API.",
+          "users30d": 47,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:41Z",
+      "fetched_at": "2026-12-07T15:00:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -632,7 +632,7 @@
           "title": "Similarweb Scraper",
           "url": "https://apify.com/tri_angle/similarweb-scraper",
           "description": "A simple but powerful scraper for similarweb.com. Retrieve website popularity information and get it in a JSON/XML/CSV/Excel/HTML table format. Get data such as total visits, traffic sources, competitors, top countries, company info, etc..",
-          "users30d": 591,
+          "users30d": 577,
           "rating": 4.585795904088261,
           "reviews": 9,
           "price": {
@@ -653,7 +653,7 @@
           "title": "Similarweb scraper",
           "url": "https://apify.com/curious_coder/similarweb-scraper",
           "description": "Scrape similarweb to get insights for websites in bulk including website traffic, pages per visit, time spent on website, bounce rate, rank, etc",
-          "users30d": 287,
+          "users30d": 282,
           "rating": 4.490139246449805,
           "reviews": 6,
           "price": {
@@ -674,7 +674,7 @@
           "title": "Similarweb Website Analytics",
           "url": "https://apify.com/pro100chok/similarweb-website-analytics",
           "description": "Extract SimilarWeb traffic data, rankings, keywords, and competitor insights for up to 1000 domains in parallel.",
-          "users30d": 14,
+          "users30d": 13,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -701,7 +701,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:43Z",
+      "fetched_at": "2026-12-07T15:00:04Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -730,7 +730,7 @@
           "title": "AI Search Visibility Tracker — ChatGPT, Gemini & More",
           "url": "https://apify.com/cheapapi/ai-search-visibility-tracker",
           "description": "Check if ChatGPT, Gemini, Claude & Perplexity mention your brand: position, sentiment, cited sources, competitors & share of voice. No API keys.",
-          "users30d": 8,
+          "users30d": 10,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -748,10 +748,10 @@
         },
         {
           "id": "doesaiknow/ai-brand-visibility-tracker-chatgpt-perplexity-gemini",
-          "title": "AI Search Visibility Tracker - AI Brand Visibility ChatGPT LLMs",
+          "title": "AI Search Visibility Tracker: ChatGPT, Perplexity, Gemini",
           "url": "https://apify.com/doesaiknow/ai-brand-visibility-tracker-chatgpt-perplexity-gemini",
-          "description": "Scan how Google AI Overviews, ChatGPT, Perplexity, Gemini and Copilot mention your brand vs competitors. Input: brand + 3-15 buyer queries. One $0.30 query = ~20 real AI checks, ground-truth validated. Output: visibility score, share of voice, citations and gaps per engine. MCP tool for AI agents.",
-          "users30d": 11,
+          "description": "AI visibility tracker: how ChatGPT, Perplexity, Gemini, Copilot and Google AI Overviews mention your brand vs competitors. Input: brand + 3-15 buyer queries. Each query runs ~20 AI checks (about $0.015 per check). Output: visibility score, share of voice, brand mentions and citations per engine.",
+          "users30d": 12,
           "rating": 4.483557065654386,
           "reviews": 4,
           "price": {
@@ -768,22 +768,22 @@
           }
         },
         {
-          "id": "khadinakbar/ai-search-visibility-tracker",
-          "title": "AI Search Visibility Tracker — AEO & Citation Audit",
-          "url": "https://apify.com/khadinakbar/ai-search-visibility-tracker",
-          "description": "Check whether Perplexity, ChatGPT, Claude and Gemini cite your domain, with citation rank, content gaps and competing domains per keyword. Works with Apify MCP and the API.",
-          "users30d": 10,
+          "id": "highbrow_fame/ai-search-visibility-tracker",
+          "title": "AI Search Visibility Tracker: ChatGPT, Claude & Perplexity",
+          "url": "https://apify.com/highbrow_fame/ai-search-visibility-tracker",
+          "description": "AI rank tracker for GEO & AEO, AI brand monitoring and ChatGPT visibility: AI Visibility Score 0-100 vs competitors in ChatGPT, Claude, Perplexity, Gemini & AI Overviews. Mentions, citations, share of voice, sources, daily changes. $0.05 per answer, no API key. LLM visibility, AI search visibility.",
+          "users30d": 3,
           "rating": 0,
           "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
-            "event": "keyword-visibility-checked",
-            "event_title": "Keyword visibility check",
-            "free_per_1k": 80.0,
-            "gold_per_1k": 65.0,
+            "event": "citation-record",
+            "event_title": "Citation record",
+            "free_per_1k": 50.0,
+            "gold_per_1k": 35.0,
             "tiered": true,
             "per_run": false,
-            "start_fee": 5e-05,
+            "start_fee": 0.0001,
             "monthly": null,
             "note": ""
           }
@@ -799,7 +799,7 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:45Z",
+      "fetched_at": "2026-12-07T15:00:06Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -828,7 +828,7 @@
           "title": "Google Trends Scraper",
           "url": "https://apify.com/apify/google-trends-scraper",
           "description": "Scrape data from Google Trends by search terms or URLs. Specify locations, define time ranges, select categories to get interest by subregion and over time, related queries and topics, and more. Export scraped data, run the scraper via API, schedule and monitor runs, or integrate with other tools.",
-          "users30d": 4148,
+          "users30d": 4142,
           "rating": 4.207654779226693,
           "reviews": 33,
           "price": {
@@ -849,7 +849,7 @@
           "title": "Google Trends Scraper — Interest, Regions & Queries",
           "url": "https://apify.com/khadinakbar/google-trends-scraper",
           "description": "Extract all 5 Google Trends data types: keyword interest over time, by region, related queries, related topics & daily trending searches. No API key. MCP/API-ready.",
-          "users30d": 86,
+          "users30d": 80,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -897,7 +897,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:47Z",
+      "fetched_at": "2026-12-07T15:00:08Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -926,7 +926,7 @@
           "title": "Email Verifier & Validator | Bulk Email Verification",
           "url": "https://apify.com/michael.g/email-verifier-validator",
           "description": "Bulk email verifier and email validator for email list verification. Verify email addresses, detect invalid emails, check deliverability, and clean email lists to reduce bounce rates.",
-          "users30d": 395,
+          "users30d": 388,
           "rating": 4.742435439441535,
           "reviews": 37,
           "price": {
@@ -947,7 +947,7 @@
           "title": "Bulk Email Verifier & Validator — BounceVerify $0.89/1k",
           "url": "https://apify.com/bounceverify/bounceverify-email-verifier",
           "description": "Bulk email verifier & validator with SMTP validation, catch-all detection, and disposable filtering.\nThe best ZeroBounce & NeverBounce alternative on Apify. Clean leads from Apollo, LinkedIn, or any scraper. Reduce bounce rate to under 2%. GDPR compliant. $0.89/1,000 emails.",
-          "users30d": 3316,
+          "users30d": 3321,
           "rating": 4.844150463698242,
           "reviews": 5,
           "price": {
@@ -968,7 +968,7 @@
           "title": "Email Verifier & Validator | 0.85$/1k - Bulk Email No API",
           "url": "https://apify.com/blessiticus/email-verifier-pro",
           "description": "Bulk email verifier & validator with live SMTP checks. Clean scraped lists from Google Maps, Apollo, or LinkedIn. Catch-all, disposable & syntax detection ($0.85/1k). No API key required.",
-          "users30d": 399,
+          "users30d": 391,
           "rating": 5,
           "reviews": 25,
           "price": {
@@ -995,7 +995,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:49Z",
+      "fetched_at": "2026-12-07T15:00:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1024,7 +1024,7 @@
           "title": "Greenhouse Jobs API",
           "url": "https://apify.com/fantastic-jobs/greenhouse-jobs-api",
           "description": "The perfect Greenhouse Job Scraper API! Direct postings from thousands of company career sites. Enriched with AI and LinkedIn company data, with up to 60 fields per job! Powered by Fantastic.jobs",
-          "users30d": 104,
+          "users30d": 102,
           "rating": 3,
           "reviews": 1,
           "price": {
@@ -1045,7 +1045,7 @@
           "title": "Greenhouse Jobs Scraper & API",
           "url": "https://apify.com/jobo.world/greenhouse-jobs-scraper-api",
           "description": "Search 220,000+ live Greenhouse jobs from tech companies like Airbnb, Stripe and Anthropic. Filter by title, location, salary, skills and company. Career sites checked daily for new and expired listings. Built for job boards, AI agents and tech hiring research.",
-          "users30d": 31,
+          "users30d": 29,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -1093,7 +1093,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:51Z",
+      "fetched_at": "2026-12-07T15:00:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1122,7 +1122,7 @@
           "title": "Youtube Transcript Scraper",
           "url": "https://apify.com/pintostudio/youtube-transcript-scraper",
           "description": "Looking for a reliable way to extract transcripts from YouTube videos? 🎥✨ Look no further! The YouTube-Transcript-Scraper has you covered. 🚀 It effortlessly retrieves transcripts while offering additional valuable insights. Ready to start? Let’s scrape away! 🕵️‍♂️💻",
-          "users30d": 2618,
+          "users30d": 2607,
           "rating": 3.723217044639383,
           "reviews": 49,
           "price": {
@@ -1143,7 +1143,7 @@
           "title": "YouTube Transcript & Subtitles Scraper API",
           "url": "https://apify.com/johnvc/youtubetranscripts",
           "description": "Scrape YouTube transcripts, subtitles, and captions in bulk, the cheapest pay-per-video YouTube transcript API on Apify. Callable from any MCP client (Claude, Cursor, ChatGPT). Supports YouTube videos, Shorts, and every URL format.",
-          "users30d": 8117,
+          "users30d": 8139,
           "rating": 4.812037981277059,
           "reviews": 12,
           "price": {
@@ -1164,7 +1164,7 @@
           "title": "TikTok, Instagram, Facebook & YouTube Transcript API",
           "url": "https://apify.com/tictechid/anoxvanzi-transcriber",
           "description": "Extract accurate transcripts from Instagram Reels, Facebook Reels, YouTube Shorts, and TikTok videos. Use video URLs to transcribe public content with timestamps. Export transcripts in JSON format, run via API, MCP, schedule runs, or integrate with other tools for automated transcription workflows.",
-          "users30d": 87,
+          "users30d": 86,
           "rating": 4.061585174597886,
           "reviews": 10,
           "price": {
@@ -1192,7 +1192,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:53Z",
+      "fetched_at": "2026-12-07T15:00:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1221,7 +1221,7 @@
           "title": "Instagram Transcript Scraper — Instagram Reels Transcript API",
           "url": "https://apify.com/steadyfetch/instagram-reel-transcript-scraper",
           "description": "Instagram reel transcripts: reels to text, Instagram video to text. One Instagram video transcript per reel: hook, language, timestamps, plays, likes. Handle, reel links or dataset ID in. No login. Private and failed reels are never charged; on-screen text read off a silent reel costs a transcript.",
-          "users30d": 4636,
+          "users30d": 4624,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -1242,7 +1242,7 @@
           "title": "Instagram Reels Transcript Scraper — Instagram Video Transcript",
           "url": "https://apify.com/afanasenko/instagram-reel-script-extractor",
           "description": "Instagram reels scraper with transcripts — spoken words plus on-screen text (OCR), each reel's hook, beats and call to action. Transcribes silent music-only reels too. Paste reel links, a scraper's dataset, Instagram reels by hashtag or keyword, or a handle: Instagram profile reels transcript.",
-          "users30d": 603,
+          "users30d": 584,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1263,7 +1263,7 @@
           "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
           "url": "https://apify.com/tubetext/instagram-reels-transcript",
           "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
-          "users30d": 1409,
+          "users30d": 1493,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1291,7 +1291,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:56Z",
+      "fetched_at": "2026-12-07T15:00:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1320,7 +1320,7 @@
           "title": "YouTube Channel Scraper",
           "url": "https://apify.com/apidojo/youtube-channel-information-scraper",
           "description": "YouTube channel scraper API for channel profiles from keywords, URLs and @handles at $0.50 per 1,000 channels. Extract subscriber counts, video totals, descriptions, verification status and tags, with country and language targeting. No login.",
-          "users30d": 547,
+          "users30d": 541,
           "rating": 5,
           "reviews": 8,
           "price": {
@@ -1389,7 +1389,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:48:58Z",
+      "fetched_at": "2026-12-07T15:00:19Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1418,7 +1418,7 @@
           "title": "Naver Blog & Cafe Scraper | 네이버 블로그·카페",
           "url": "https://apify.com/huggable_quote/naver-blog-cafe-scraper",
           "description": "Scrape Naver Blog and Naver Cafe posts by keyword, post URL, or a blog/cafe's latest posts: full text, images, places with GPS, comments and likes. Returns the number of posts you ask for, flags sponsored posts (협찬) and handles members-only cafes. No API key.",
-          "users30d": 135,
+          "users30d": 133,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1439,7 +1439,7 @@
           "title": "Naver Cafe, Naver Blog & Naver News Scraper | 네이버 카페·블로그·뉴스",
           "url": "https://apify.com/zen-studio/naver-blog-cafe-scraper",
           "description": "Extract Naver Cafe posts, Naver Blog posts and Naver News articles by keyword: full text, author, date, images and comment threads. Point it at a cafe address to go past Naver's 1,000-result limit, about 1,000 posts a minute. News adds publisher, section and reader comments.",
-          "users30d": 58,
+          "users30d": 59,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1487,7 +1487,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:00Z",
+      "fetched_at": "2026-12-07T15:00:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1516,7 +1516,7 @@
           "title": "Google Hotels Scraper",
           "url": "https://apify.com/zerobreak/google-hotels-scraper",
           "description": "Google Hotels scraper that collects hotel listings, prices, ratings, amenities, and per-vendor booking sources for any destination and date range, so you can monitor accommodation prices and build travel comparison tools.",
-          "users30d": 530,
+          "users30d": 528,
           "rating": 5,
           "reviews": 7,
           "price": {
@@ -1537,7 +1537,7 @@
           "title": "Google Hotels Scraper - Prices & Booking Sites",
           "url": "https://apify.com/eiv/google-hotels-scraper",
           "description": "Scrape Google Hotels by destination or hotel: price per night and total for your dates and guests, deals, stars, rating, reviews, amenities and location. Add-on: every booking site's price and link (Booking.com, Expedia, the hotel's own site). Price calendars, vacation rentals. No login.",
-          "users30d": 13,
+          "users30d": 12,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1586,7 +1586,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:02Z",
+      "fetched_at": "2026-12-07T15:00:22Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -1636,7 +1636,7 @@
           "title": "Shopify App Store Scraper - Reviews, Ratings, Pricing",
           "url": "https://apify.com/scrapewise/shopify-app-store-stats",
           "description": "Scrape Shopify App Store apps by keyword, category or URL: rank, rating, every pricing plan, developer, launch date. Review texts, newest first, with the developer's reply. No login.",
-          "users30d": 26,
+          "users30d": 25,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1653,24 +1653,24 @@
           }
         },
         {
-          "id": "powerai/shopify-app-reviews-scraper",
-          "title": "Shopify App Reviews Scraper",
-          "url": "https://apify.com/powerai/shopify-app-reviews-scraper",
-          "description": "Scrape customer reviews from Shopify App Store by providing a review page URL, with automatic pagination and comprehensive review information extraction.",
-          "users30d": 5,
+          "id": "alwaysprimedev/shopify-app-store-scraper",
+          "title": "Shopify App Store Scraper",
+          "url": "https://apify.com/alwaysprimedev/shopify-app-store-scraper",
+          "description": "Scrape the Shopify App Store for app metadata, pricing tiers, ratings, reviews, and Built-for-Shopify badges. Designed for delta-tracking — daily price drops, rating shifts, and badge wins.",
+          "users30d": 72,
           "rating": 0,
           "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
             "event": "apify-default-dataset-item",
-            "event_title": "result",
-            "free_per_1k": 4.99,
-            "gold_per_1k": 4.99,
-            "tiered": false,
+            "event_title": "App",
+            "free_per_1k": 50.0,
+            "gold_per_1k": 2.5,
+            "tiered": true,
             "per_run": false,
-            "start_fee": 0.09,
+            "start_fee": 5e-05,
             "monthly": null,
-            "note": "plus $0.09 per run (start fee)"
+            "note": ""
           }
         }
       ]
@@ -1684,7 +1684,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:04Z",
+      "fetched_at": "2026-12-07T15:00:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -1713,7 +1713,7 @@
           "title": "Tech Stack Detector – Website Technology Lookup",
           "url": "https://apify.com/automation-lab/tech-stack-detector",
           "description": "Affordable BuiltWith and Wappalyzer alternative. Detect 125+ technologies on any website — CMS, e-commerce, payments, ad pixels, analytics, frameworks, CDN, hosting — plus the email provider and SaaS tools from DNS, with versions and evidence. Failed URLs are not charged.",
-          "users30d": 29,
+          "users30d": 30,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1755,7 +1755,7 @@
           "title": "Shopify Store Leads Scraper - Emails, Revenue & Tech Stack",
           "url": "https://apify.com/zaver.api/shopify-store-finder",
           "description": "Build Shopify store leads from 6.6M Shopify websites: filter by country, industry, traffic rank, tech stack or Shopify Plus, then attach emails, phones and socials, revenue estimates, apps and ad pixels. A storeleads alternative with no subscription - pay per store. CSV, Excel or JSON.",
-          "users30d": 55,
+          "users30d": 60,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1782,7 +1782,7 @@
         "combinator"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:06Z",
+      "fetched_at": "2026-12-07T15:00:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ycombinator-companies-founders-api",
@@ -1880,7 +1880,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:07Z",
+      "fetched_at": "2026-12-07T15:00:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -1909,7 +1909,7 @@
           "title": "Substack Posts Scraper 📚",
           "url": "https://apify.com/easyapi/substack-posts-scraper",
           "description": "Scrape Substack posts and articles by keywords. Extract comprehensive post data including title, author, publication details, podcast information, reactions, and more. Perfect for content analysis and research.",
-          "users30d": 23,
+          "users30d": 22,
           "rating": 2.597076057557823,
           "reviews": 3,
           "price": {
@@ -1951,7 +1951,7 @@
           "title": "Substack Scraper | All-In-One",
           "url": "https://apify.com/fatihtahta/substack-scraper",
           "description": "Get full articles, user profiles, and search results with All-in-One Substack Scraper. Extract rich data including titles, bios, subscriber counts, social links and engagement metrics. ideal for market research, creator discovery, trend tracking, and audience analysis.",
-          "users30d": 35,
+          "users30d": 34,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1978,7 +1978,7 @@
         "sec"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:09Z",
+      "fetched_at": "2026-12-07T15:00:31Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/sec-edgar-filings-insider-api",
@@ -2049,7 +2049,7 @@
           "title": "SEC EDGAR Scraper",
           "url": "https://apify.com/constructive_calm/sec-edgar-scraper",
           "description": "Fetches SEC EDGAR filings, normalized financial statements, XBRL facts, insider trades (Form 4), institutional holdings (13F), activist stakes (13D/G), full-text search hits, and parsed 8-K items via official SEC APIs. Zero anti-bot. Optional AI summaries.",
-          "users30d": 18,
+          "users30d": 17,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -2076,7 +2076,7 @@
         "hacker"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:11Z",
+      "fetched_at": "2026-12-07T15:00:33Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/hacker-news-show-hiring-intel-api",
@@ -2106,7 +2106,7 @@
           "url": "https://apify.com/epctex/hackernews-scraper",
           "description": "Extract Y Combinator's Hacker News based on any search criteria. Crawl the front page, Show HN, Ask HN, news, job listings, and historical data. Get links, titles, comments, ratings, and more!",
           "users30d": 7,
-          "rating": 5,
+          "rating": 5.000000000000001,
           "reviews": 7,
           "price": {
             "model": "PAY_PER_EVENT",
@@ -2174,7 +2174,7 @@
         "npm"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:13Z",
+      "fetched_at": "2026-12-07T15:00:35Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/npm-pypi-package-health-intel-api",
@@ -2272,7 +2272,7 @@
         "pubmed"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:15Z",
+      "fetched_at": "2026-12-07T15:00:37Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/pubmed-arxiv-research-rag-api",
@@ -2370,7 +2370,7 @@
         "polymarket"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:17Z",
+      "fetched_at": "2026-12-07T15:00:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/polymarket-markets-orderbook-intel-api",
@@ -2420,7 +2420,7 @@
           "title": "Kalshi & Polymarket Prediction Market Odds Scraper",
           "url": "https://apify.com/scrapebench/kalshi-polymarket-prediction-market-scraper",
           "description": "Get live prediction market odds from Kalshi and Polymarket by keyword, category or series: one row per market with question, yes/no prices, implied probability, volume, liquidity, close time and result, in one schema. Weather markets add city, station and temperature bracket. $0.0015 per market.",
-          "users30d": 17,
+          "users30d": 16,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -2442,7 +2442,7 @@
           "url": "https://apify.com/scrapemint/polymarket-scraper",
           "description": "Bulk pull Polymarket prediction markets by category, keyword, tag, slug, or condition ID. One row per market with outcomes, YES and NO prices, 24h volume, liquidity, end date, plus optional order book, recent trades, and price history. No third party API key. Pay per row.",
           "users30d": 12,
-          "rating": 5,
+          "rating": 4.999999999999999,
           "reviews": 1,
           "price": {
             "model": "PAY_PER_EVENT",
@@ -2468,7 +2468,7 @@
         "chrome"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:19Z",
+      "fetched_at": "2026-12-07T15:00:40Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -2497,7 +2497,7 @@
           "title": "Chrome Web Store Extension",
           "url": "https://apify.com/calm_builder/chrome-web-store-scraper",
           "description": "Scrape Chrome Web Store extensions by keyword, category or URL. Get ratings, users, developer emails and phones, permissions and reviews (newest or lowest rated first), and download extension source code as .zip. Filter by rating, users and publisher.",
-          "users30d": 56,
+          "users30d": 57,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -2518,7 +2518,7 @@
           "title": "Chrome Web Store Reviews Scraper",
           "url": "https://apify.com/automation-lab/chrome-web-store-reviews-scraper",
           "description": "Scrape public Chrome Web Store extension reviews with ratings, reviewer names, dates, versions, locales, helpful votes, and source URLs.",
-          "users30d": 35,
+          "users30d": 38,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -2535,24 +2535,24 @@
           }
         },
         {
-          "id": "easyapi/chrome-extension-scraper",
-          "title": "Chrome Extension Scraper",
-          "url": "https://apify.com/easyapi/chrome-extension-scraper",
-          "description": "Scrape Chrome Web Store extensions data including ratings, reviews, user counts, descriptions, and manifest details. Perfect for market research, competitor analysis, and tracking extension trends.",
-          "users30d": 3,
-          "rating": 5,
-          "reviews": 1,
+          "id": "vujeen/chrome-web-store-scraper",
+          "title": "Chrome Web Store Scraper",
+          "url": "https://apify.com/vujeen/chrome-web-store-scraper",
+          "description": "Scrape Chrome Web Store: search extensions, get users, ratings, review counts and monetization signals. Fast, no browser, no login.",
+          "users30d": 26,
+          "rating": 0,
+          "reviews": 0,
           "price": {
-            "model": "PAY_PER_EVENT",
-            "event": "apify-default-dataset-item",
-            "event_title": "result",
-            "free_per_1k": 4.99,
-            "gold_per_1k": 4.99,
+            "model": "FREE",
+            "event": null,
+            "event_title": null,
+            "free_per_1k": 0.0,
+            "gold_per_1k": 0.0,
             "tiered": false,
             "per_run": false,
-            "start_fee": 0.09,
+            "start_fee": null,
             "monthly": null,
-            "note": "plus $0.09 per run (start fee)"
+            "note": "free Actor; you pay only Apify platform usage"
           }
         }
       ]
@@ -2566,7 +2566,7 @@
         "workday"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:21Z",
+      "fetched_at": "2026-12-07T15:00:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
@@ -2595,7 +2595,7 @@
           "title": "Workday Jobs API",
           "url": "https://apify.com/fantastic-jobs/workday-jobs-api",
           "description": "The perfect Workday Job Scraper API! Direct postings from thousands of company career sites. Enriched with AI and LinkedIn company data, with up to 60 fields per job! Powered by Fantastic.jobs",
-          "users30d": 192,
+          "users30d": 190,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -2637,7 +2637,7 @@
           "title": "Workday Jobs Scraper & API (Fast Edition)",
           "url": "https://apify.com/miladamirzadeh/workday-job-scraper-fast-edition",
           "description": "Extract structured jobs from one or multiple public Workday career sites in a single run. Get titles, multiple locations, country, job IDs, posting dates, employment type, descriptions, qualifications, and direct URLs. Filter results, export datasets, use the API, or schedule recurring collection.",
-          "users30d": 83,
+          "users30d": 82,
           "rating": 4.8814530619653915,
           "reviews": 4,
           "price": {
@@ -2664,7 +2664,7 @@
         "remote"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:23Z",
+      "fetched_at": "2026-12-07T15:00:44Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
@@ -2693,8 +2693,8 @@
           "title": "Jobs API, Job Scraper: LinkedIn Jobs, Indeed, Glassdoor Scraper",
           "url": "https://apify.com/openclawai/job-board-scraper",
           "description": "Jobs API & job listings scraper: LinkedIn jobs, Indeed API, Glassdoor jobs, remote jobs, ZipRecruiter & more job boards in one run. A LinkedIn jobs scraper, Indeed scraper and Glassdoor scraper in one: title, company, salary, location, full description as JSON/CSV. No login. MCP-ready.",
-          "users30d": 1500,
-          "rating": 4.999999999999999,
+          "users30d": 1517,
+          "rating": 5,
           "reviews": 8,
           "price": {
             "model": "PAY_PER_EVENT",
@@ -2735,7 +2735,7 @@
           "title": "Himalayas Remote Jobs Scraper",
           "url": "https://apify.com/inlifeprojects/himalayas-jobs-scraper",
           "description": "Scrape remote job listings from Himalayas.app public API. Filter by keyword, seniority, employment type, country, and worldwide availability. Returns structured job data with salary, company info, and apply links. No API key required.",
-          "users30d": 198,
+          "users30d": 195,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -2762,7 +2762,7 @@
         "github"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:25Z",
+      "fetched_at": "2026-12-07T15:00:46Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/github-trending-repos-intel-api",
@@ -2792,7 +2792,7 @@
           "url": "https://apify.com/viralanalyzer/github-trending-scraper",
           "description": "Scrape GitHub trending repositories, stars, forks, languages, and developer profiles. Track open source trends daily/weekly/monthly.",
           "users30d": 4,
-          "rating": 5,
+          "rating": 4.999999999999999,
           "reviews": 4,
           "price": {
             "model": "PAY_PER_EVENT",
@@ -2812,15 +2812,15 @@
           "title": "GitHub Trending Scraper",
           "url": "https://apify.com/automation-lab/github-trending-scraper",
           "description": "Scrape GitHub Trending repositories by language and time range: today, this week, or this month. Extracts repo names, star counts, forks, star gains, and top contributors. Great for dev trend tracking, tech newsletters, and investment research. Export to JSON, CSV, or Excel.",
-          "users30d": 50,
+          "users30d": 51,
           "rating": 0,
           "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
             "event": "repo",
             "event_title": "Repo extracted",
-            "free_per_1k": 1.15,
-            "gold_per_1k": 0.6,
+            "free_per_1k": 1.0,
+            "gold_per_1k": 0.8,
             "tiered": true,
             "per_run": false,
             "start_fee": null,
@@ -2833,7 +2833,7 @@
           "title": "Github Trending Scraper",
           "url": "https://apify.com/mohamedgb00714/github-trending-scraper",
           "description": "github trending scraper",
-          "users30d": 3,
+          "users30d": 2,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -2860,7 +2860,7 @@
         "hugging"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:27Z",
+      "fetched_at": "2026-12-07T15:00:48Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/huggingface-models-datasets-intel-api",
@@ -2958,7 +2958,7 @@
         "app store"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:29Z",
+      "fetched_at": "2026-12-07T15:00:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
@@ -2987,7 +2987,7 @@
           "title": "Apple App Store Scraper - iOS Apps, App Store Reviews & Charts",
           "url": "https://apify.com/automation-lab/apple-app-store-scraper",
           "description": "Scrape iOS App Store apps, reviews, search results and top charts from many countries and keywords in one run. Reviews with no 500 cap, developer replies, star/date filters and critical-first sort. 30+ app fields, 1–5 star histogram. No API key needed.",
-          "users30d": 273,
+          "users30d": 279,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -3008,7 +3008,7 @@
           "title": "App Store Reviews Scraper API | $0.10/1K Reviews",
           "url": "https://apify.com/thewolves/appstore-reviews-scraper",
           "description": "App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves.",
-          "users30d": 631,
+          "users30d": 630,
           "rating": 4.979383365719433,
           "reviews": 10,
           "price": {
@@ -3029,7 +3029,7 @@
           "title": "Apple App Store: Reviews, Apps, Charts & IAPs Scraper",
           "url": "https://apify.com/sourabhbgp/apple-app-store-scraper",
           "description": "Apple App Store data in 10 modes: app reviews (thousands per app per country), app details with ratings histogram, top charts, In-App Purchases, App Store events, similar apps, country availability matrix, developer portfolio, in-Store editorial, and search. 50+ countries. $2 per 1,000 rows, flat.",
-          "users30d": 52,
+          "users30d": 50,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -3056,7 +3056,7 @@
         "patent"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:31Z",
+      "fetched_at": "2026-12-07T15:00:52Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-patents-claims-intel-api",
@@ -3085,7 +3085,7 @@
           "title": "Google Patents Scraper — Search, Citations, Family Graph",
           "url": "https://apify.com/khadinakbar/google-patents-scraper",
           "description": "Scrape Google Patents across USPTO, EPO, WIPO, JPO, CN, KR and 100+ other patent offices. Six modes cover search, full details with claims and citations, assignee and inventor portfolios, family graphs and citation networks. Built for prior-art search and IP landscaping, with no API key.",
-          "users30d": 42,
+          "users30d": 45,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -3127,7 +3127,7 @@
           "title": "Google Patents Scraper & API - US Patent Search by Company",
           "url": "https://apify.com/s-r/google-patents",
           "description": "Search USPTO, EPO, WIPO and worldwide patents on Google Patents by keyword, company, inventor, country or date window, or read patents in full: every inventor, four dates, CPC codes, claims, citations and how many later patents cite it. For IP teams, competitor watch and prior art research.",
-          "users30d": 6,
+          "users30d": 7,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -3154,7 +3154,7 @@
         "podcast"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:33Z",
+      "fetched_at": "2026-12-07T15:00:54Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/podcast-rss-episodes-intel-api",
@@ -3252,7 +3252,7 @@
         "keyword"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:35Z",
+      "fetched_at": "2026-12-07T15:00:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/keyword-autocomplete-multiengine-api",
@@ -3350,7 +3350,7 @@
         "government"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:37Z",
+      "fetched_at": "2026-12-07T15:00:58Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/us-federal-contracts-grants-api",
@@ -3448,7 +3448,7 @@
         "vscode"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:39Z",
+      "fetched_at": "2026-12-07T15:01:00Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/vscode-marketplace-extensions-api",
@@ -3482,7 +3482,7 @@
         "play"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:41Z",
+      "fetched_at": "2026-12-07T15:01:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-play-apps-reviews-intel-api",
@@ -3511,7 +3511,7 @@
           "title": "Google Play Reviews: Brand Monitoring & Sentiment",
           "url": "https://apify.com/thewolves/google-play-reviews-scraper",
           "description": "Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, developer replies, feature ratings and app versions by package ID or URL. Filter by country and language, sort by relevance or date.",
-          "users30d": 582,
+          "users30d": 584,
           "rating": 3.9686681877241923,
           "reviews": 8,
           "price": {
@@ -3553,7 +3553,7 @@
           "title": "Fast Google Play Reviews Scraper API | Android App Reviews",
           "url": "https://apify.com/theagents/googleplay-reviews",
           "description": "Fast and efficient Google Play Store review scraper that extracts user feedback with precision. Set app IDs, customize parameters like country and language, and receive detailed review data including ratings, comments, and user info. Priced at $0.1 per 1000 reviews.",
-          "users30d": 116,
+          "users30d": 120,
           "rating": 4.898142899391501,
           "reviews": 8,
           "price": {
@@ -3580,7 +3580,7 @@
         "wordpress"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:43Z",
+      "fetched_at": "2026-12-07T15:01:03Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/wordpress-plugins-themes-intel-api",
@@ -3678,7 +3678,7 @@
         "wikipedia"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:45Z",
+      "fetched_at": "2026-12-07T15:01:05Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/wikipedia-wikimedia-pageviews-intel-api",
@@ -3728,7 +3728,7 @@
           "title": "Wikipedia Pageviews: Daily Views by Article, No Login",
           "url": "https://apify.com/one_dollar_store/wikipedia-pageviews-stats",
           "description": "Daily or monthly Wikipedia page views per article from the official Wikimedia API, or the most viewed articles of a day or month. Any language edition, device and visitor type filters. No key. From $1 per 1,000 results, platform usage included.",
-          "users30d": 5,
+          "users30d": 6,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -3776,7 +3776,7 @@
         "clinical"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:47Z",
+      "fetched_at": "2026-12-07T15:01:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/clinicaltrials-gov-studies-api",
@@ -3827,7 +3827,7 @@
           "url": "https://apify.com/parseforge/clinicaltrials-scraper",
           "description": "Scrapes clinical trial records from ClinicalTrials.gov by search query or direct URL. Returns each trial as a flat row with status, phase, enrollment, eligibility, contacts, locations, and posted dates.",
           "users30d": 2,
-          "rating": 5,
+          "rating": 4.999999999999999,
           "reviews": 1,
           "price": {
             "model": "PAY_PER_EVENT",
@@ -3874,7 +3874,7 @@
         "fda"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:49Z",
+      "fetched_at": "2026-12-07T15:01:09Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/openfda-recalls-drugs-safety-api",
@@ -3972,7 +3972,7 @@
         "saramin"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:51Z",
+      "fetched_at": "2026-12-07T15:01:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/saramin-wanted-korea-jobs-api",
@@ -4022,7 +4022,7 @@
           "title": "LinkedIn Indeed ZipRecruiter Jobs Scraper API",
           "url": "https://apify.com/truefetch/job-search",
           "description": "All-in-One job search scraper API that turns LinkedIn, Indeed, USAJOBS, Talent.com, Jooble, CV-Library, HelloWork, Saramin and doda postings into comparable JSON records from the boards serving your market. Each keeps its posting link, with pay in one currency and company contact details if posted.",
-          "users30d": 20,
+          "users30d": 19,
           "rating": 5,
           "reviews": 4,
           "price": {
@@ -4070,7 +4070,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:53Z",
+      "fetched_at": "2026-12-07T15:01:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/musinsa-kr-fashion-ranking-api",
@@ -4120,7 +4120,7 @@
           "title": "Musinsa & 29CM Scraper — Rankings & Reviews [💰 $2/1K]",
           "url": "https://apify.com/cocomoon/musinsa-scraper",
           "description": "Scrape Musinsa (musinsa.com) and 29CM (29cm.co.kr), Korea's top fashion stores: keyword search, official best-seller rankings by category, gender and age, and every review with size fit plus reviewer height and weight. Prices, discounts, ratings, likes and brands as clean JSON. No login.",
-          "users30d": 15,
+          "users30d": 17,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -4168,7 +4168,7 @@
         "korea"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:56Z",
+      "fetched_at": "2026-12-07T15:01:15Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/dart-korea-filings-intel-api",
@@ -4266,7 +4266,7 @@
         "dexscreener"
       ],
       "status": "live",
-      "fetched_at": "2026-12-06T14:49:59Z",
+      "fetched_at": "2026-12-07T15:01:17Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/dexscreener-pairs-tokens-intel-api",
@@ -4295,7 +4295,7 @@
           "title": "DexScreener Scraper",
           "url": "https://apify.com/muhammetakkurtt/dexscreener-scraper",
           "description": "DexScreener Token Scraper collects real-time cryptocurrency data from DexScreener. It extracts token prices, liquidity, volumes and transactions across multiple blockchains (Solana, Ethereum, BSC). Supports custom sorting, time frames and delivers comprehensive token analytics for market analysis.",
-          "users30d": 22,
+          "users30d": 23,
           "rating": 5,
           "reviews": 6,
           "price": {
@@ -4317,7 +4317,7 @@
           "url": "https://apify.com/crypto-scraper/dexscreener-tokens-scraper",
           "description": "Scrape blazing fast token data from DexScreener.com and uncover the next big crypto gem. Stay ahead with live price changes, liquidity, and market cap across multiple chains. Integrate easily into your workflow and make data-driven investment decisions.",
           "users30d": 11,
-          "rating": 5,
+          "rating": 5.000000000000001,
           "reviews": 4,
           "price": {
             "model": "PAY_PER_EVENT",
@@ -4363,19 +4363,29 @@
       "must": [
         "ai"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-06T14:50:01Z",
+      "status": "live",
+      "fetched_at": "2026-12-07T15:01:19Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-llms-txt-sitemap-ai-audit-api",
         "title": "Website llms.txt, robots.txt & AI Bot Audit API",
         "url": "https://apify.com/studio001/website-llms-txt-sitemap-ai-audit-api",
-        "description": "Audit /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot) and XML sitemaps cleanly.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+        "description": "Zero-browser, $0-proxy AI readiness & SEO crawler auditor checking /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) & /sitemap.xml URLs at 256MB RAM with Standby /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "site-audited",
+          "event_title": "Website AI readiness audited",
+          "free_per_1k": 2.2,
+          "gold_per_1k": 1.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -4425,7 +4435,7 @@
           "title": "Website Content Crawler - Clean Text, Markdown & RAG Chunks",
           "url": "https://apify.com/topapi/website-content-crawler",
           "description": "Crawl any website or URL list for $1.20 per 1,000 pages: one row per page with clean text, Markdown, HTML, metadata, links, headings, tables and RAG chunks. Plain HTTP first, headless Chrome only for JavaScript pages. Sitemaps, llms.txt, PDF/DOCX text, Bing/DuckDuckGo search, change monitor.",
-          "users30d": 44,
+          "users30d": 46,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -4451,19 +4461,29 @@
       "must": [
         "defi"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-06T14:50:02Z",
+      "status": "live",
+      "fetched_at": "2026-12-07T15:01:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/defillama-tvl-yields-intel-api",
         "title": "DefiLlama TVL, Protocols & DeFi Yields API",
         "url": "https://apify.com/studio001/defillama-tvl-yields-intel-api",
-        "description": "Query DefiLlama 9,100+ DeFi protocols TVL, chain TVLs, raises and 15,400+ yield pools APY with zero proxy cost.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+        "description": "Zero-browser, zero-API-key, $0-proxy DefiLlama protocol TVL rankings, deep-dive raises/chain TVLs/treasuries & 15,400+ DeFi yield pools/APYs API at 256MB RAM with Standby /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "record-extracted",
+          "event_title": "DefiLlama protocol or yield pool extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.2,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -4471,7 +4491,7 @@
           "title": "Token Unlocks & Vesting Calendar (Crypto)",
           "url": "https://apify.com/foxlabs/token-unlocks-calendar",
           "description": "Calendar of upcoming crypto token unlocks from DefiLlama emissions — ~326 projects. Filter by days ahead, % of max supply, recipient (insiders/investors) and cliff/linear; sort by date or size. Flat CSV/Excel, no API key, no proxy.",
-          "users30d": 10,
+          "users30d": 9,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -4539,19 +4559,29 @@
       "must": [
         "crates"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-06T14:50:04Z",
+      "status": "live",
+      "fetched_at": "2026-12-07T15:01:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/crates-io-rust-packages-intel-api",
         "title": "crates.io Rust Packages & Reverse Deps API",
         "url": "https://apify.com/studio001/crates-io-rust-packages-intel-api",
-        "description": "Search crates.io Rust packages for downloads, MSRV rust_version, Rust edition, SPDX licenses, sizes and reverse dependency counts.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+        "description": "Zero-browser, zero-API-key, $0-proxy crates.io Rust package & Cargo intelligence API: search crates by downloads or recency, inspect latest version MSRV/edition/license/size, and fetch exact reverse dependency counts at 256MB RAM with Standby /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "crate-extracted",
+          "event_title": "crates.io Rust crate extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.2,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -4627,19 +4657,29 @@
       "must": [
         "docker"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-06T14:50:06Z",
+      "status": "live",
+      "fetched_at": "2026-12-07T15:01:26Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/docker-hub-images-tags-intel-api",
         "title": "Docker Hub Images, Tags & Multi-Arch Intel API",
         "url": "https://apify.com/studio001/docker-hub-images-tags-intel-api",
-        "description": "Search Docker Hub repositories and tags with pull counts, stars, multi-arch platforms (amd64/arm64), SHA-256 digests and sizes.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+        "description": "Zero-browser, zero-API-key, $0-proxy Docker Hub Registry API v2 intelligence extracting repositories, official images, star/pull counts, multi-arch tags (linux/amd64, linux/arm64), SHA256 digests & byte sizes at 256MB RAM with Standby /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "image-extracted",
+          "event_title": "Docker Hub image or tag extracted",
+          "free_per_1k": 2.0,
+          "gold_per_1k": 1.2,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -4648,7 +4688,7 @@
           "url": "https://apify.com/shahidirfan/docker-hub-scraper",
           "description": "Scrape Docker Hub repositories, container images & metadata efficiently. Essential for market research, competitive analysis, developer tool insights, registry monitoring & API integrations.",
           "users30d": 4,
-          "rating": 4.999999999999999,
+          "rating": 5,
           "reviews": 2,
           "price": {
             "model": "FREE",
@@ -4715,19 +4755,29 @@
       "must": [
         "crossref"
       ],
-      "status": "launching",
-      "fetched_at": "2026-12-06T14:50:08Z",
+      "status": "live",
+      "fetched_at": "2026-12-07T15:01:28Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/crossref-scholarly-citations-api",
         "title": "Crossref Scholarly Works, Citations & DOIs API",
         "url": "https://apify.com/studio001/crossref-scholarly-citations-api",
-        "description": "Search Crossref scholarly works, DOIs, citation counts, JATS-cleaned abstracts, funders and academic journals via Polite Pool.",
-        "users30d": null,
-        "rating": null,
-        "reviews": null,
-        "price": null,
-        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+        "description": "Zero-browser, zero-API-key, $0-proxy Crossref REST v1 Polite Pool API extracting scholarly works, DOIs, citation counts, JATS-free abstracts, authors, ORCIDs, funders & journals at 256MB RAM with Standby /mcp.",
+        "users30d": 0,
+        "rating": 0,
+        "reviews": 0,
+        "price": {
+          "model": "PAY_PER_EVENT",
+          "event": "work-extracted",
+          "event_title": "Crossref work, funder, or journal extracted",
+          "free_per_1k": 2.5,
+          "gold_per_1k": 1.5,
+          "tiered": true,
+          "per_run": false,
+          "start_fee": 5e-05,
+          "monthly": null,
+          "note": ""
+        }
       },
       "competitors": [
         {
@@ -4789,6 +4839,425 @@
             "tiered": false,
             "per_run": false,
             "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "osv-security-vulnerabilities-intel-api",
+      "group": "competitive",
+      "job": "Query Google OSV.dev across PyPI, npm, Go, crates.io, Maven, NuGet & Linux for CVEs, GHSAs, CVSS vectors and fixed versions.",
+      "query": "osv vulnerability",
+      "must": [
+        "vulnerability"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-07T15:01:30Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/osv-security-vulnerabilities-intel-api",
+        "title": "OSV Security Vulnerabilities & CVE Intel API",
+        "url": "https://apify.com/studio001/osv-security-vulnerabilities-intel-api",
+        "description": "Query Google OSV.dev across PyPI, npm, Go, crates.io, Maven, NuGet & Linux for CVEs, GHSAs, CVSS vectors and fixed versions.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "smart-digital/website-security-vulnerability-audit",
+          "title": "Website Security Audit - Headers, SSL & Exposure Scanner",
+          "url": "https://apify.com/smart-digital/website-security-vulnerability-audit",
+          "description": "Scan any website and get a 0-100 security score with the findings behind it: missing HTTP security headers, SSL/TLS issues, exposed files and server banners, CMS admin exposure, each with a severity and a concrete fix.",
+          "users30d": 2,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "PAGE_AUDITED",
+            "event_title": "Page",
+            "free_per_1k": 20.0,
+            "gold_per_1k": 20.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.01,
+            "monthly": null,
+            "note": "plus $0.01 per run (start fee)"
+          }
+        },
+        {
+          "id": "ryanclinton/nvd-cve-vulnerability-search",
+          "title": "NVD CVE Vulnerability Search",
+          "url": "https://apify.com/ryanclinton/nvd-cve-vulnerability-search",
+          "description": "NVD CVE Vulnerability Search queries the NIST National Vulnerability Database (NVD) REST API v2.0 to retrieve detailed information about Common Vulnerabilities and Exposures (CVEs). The NVD is the U.S.",
+          "users30d": 2,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "cve-fetched",
+            "event_title": "CVE fetched",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 3.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "fairquery/osv-dependency-vulnerability-check",
+          "title": "OSV Vulnerability Scanner: npm, PyPI, Go & Maven",
+          "url": "https://apify.com/fairquery/osv-dependency-vulnerability-check",
+          "description": "Check npm, PyPI, Go, Maven, crates.io and other packages, or a package.json, package-lock, requirements.txt or go.mod, against the free OSV.dev database. One row per package and per vulnerability with CVE, CVSS, severity and fixed versions. $0.50 per 1,000 packages + $1.50 per 1,000 vulns.",
+          "users30d": 2,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "vulnerability-found",
+            "event_title": "Vulnerability found",
+            "free_per_1k": 1.5,
+            "gold_per_1k": 1.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "federal-register-us-regulations-api",
+      "group": "finance",
+      "job": "Search official US Federal Register rules, proposed rules, notices & executive orders with CFR citations, dockets & comment deadlines.",
+      "query": "federal register",
+      "must": [
+        "federal"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-07T15:01:32Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/federal-register-us-regulations-api",
+        "title": "Federal Register US Regulations & Rules API",
+        "url": "https://apify.com/studio001/federal-register-us-regulations-api",
+        "description": "Search official US Federal Register rules, proposed rules, notices & executive orders with CFR citations, dockets & comment deadlines.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.50 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "pink_comic/federal-register-search",
+          "title": "Federal Register Scraper - Rules & Regulations API",
+          "url": "https://apify.com/pink_comic/federal-register-search",
+          "description": "Scrape Federal Register rules, proposed rules, notices, and presidential documents by keyword, agency, date, CFR title/part, or comment deadline. Built for regulatory monitoring, compliance, lobbying, and policy research. No API key needed.",
+          "users30d": 2,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.0001,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "memo23/bundesanzeiger-scraper",
+          "title": "Bundesanzeiger Scraper — German Filings & Financials",
+          "url": "https://apify.com/memo23/bundesanzeiger-scraper",
+          "description": "Scrape bundesanzeiger.de, Germany's federal gazette: annual reports with parsed financials (revenue, equity, net income), insolvency notices, company announcements and capital-markets filings. Free built-in CAPTCHA solving, full publication text, multi-query runs.",
+          "users30d": 25,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Publication scraped",
+            "free_per_1k": 1.5,
+            "gold_per_1k": 1.2,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "benthepythondev/federal-register-intelligence",
+          "title": "🏛️ Federal Register Intelligence - Track US Rules",
+          "url": "https://apify.com/benthepythondev/federal-register-intelligence",
+          "description": "Extract US federal regulations, rules, notices, and proposed regulations from the official Federal Register. Track regulatory changes affecting your industry, find public comment  periods, monitor agency actions from EPA, SEC, FDA, and 400+ agencies.",
+          "users30d": 0,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.6,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "geckoterminal-dex-pools-tokens-api",
+      "group": "finance",
+      "job": "Track live GeckoTerminal multi-chain DEX pools (trending, new, top & search) with reserves, 24h volume, FDV & buy/sell txns.",
+      "query": "geckoterminal",
+      "must": [
+        "geckoterminal"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-07T15:01:34Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/geckoterminal-dex-pools-tokens-api",
+        "title": "GeckoTerminal DEX Pools & Tokens API",
+        "url": "https://apify.com/studio001/geckoterminal-dex-pools-tokens-api",
+        "description": "Track live GeckoTerminal multi-chain DEX pools (trending, new, top & search) with reserves, 24h volume, FDV & buy/sell txns.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "kawsar/geckoterminal-dex-pools-scraper",
+          "title": "Geckoterminal Dex Pools Scraper",
+          "url": "https://apify.com/kawsar/geckoterminal-dex-pools-scraper",
+          "description": "Collect trending DEX pools across multi-chain networks into clean JSON, CSV, or Excel datasets for crypto research and market monitoring.",
+          "users30d": 1,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 5.99,
+            "gold_per_1k": 2.99,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "scrapnel/dex-new-token-launches",
+          "title": "New DEX Token Launches 🚀 Fresh Pools on Solana, Base, BSC",
+          "url": "https://apify.com/scrapnel/dex-new-token-launches",
+          "description": "Brand-new liquidity pools and freshly promoted tokens from GeckoTerminal and DEX Screener's public APIs: token, pool age, liquidity, FDV, buys/sells, unique buyers and price change, filtered by minimum liquidity and volume, with optional GoPlus honeypot / tax / mintable checks. Memecoin and…",
+          "users30d": 0,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Result",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 3.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "worldbank-macro-indicators-data-api",
+      "group": "finance",
+      "job": "Pull official World Bank v2 macroeconomic indicators (GDP, CPI inflation, population), indicator definitions and country profiles.",
+      "query": "world bank",
+      "must": [
+        "world"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-07T15:01:36Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/worldbank-macro-indicators-data-api",
+        "title": "World Bank Macro Indicators & Country Data API",
+        "url": "https://apify.com/studio001/worldbank-macro-indicators-data-api",
+        "description": "Pull official World Bank v2 macroeconomic indicators (GDP, CPI inflation, population), indicator definitions and country profiles.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "foxlabs/worldbank-tenders",
+          "title": "World Bank Tenders Scraper — Procurement & Bid Notices",
+          "url": "https://apify.com/foxlabs/worldbank-tenders",
+          "description": "World Bank procurement notices from the official API: open tenders, RFPs, expressions of interest, prequalifications and contract awards across 100+ countries. Filter by country, notice type, keyword, date. Contact emails included. B2G leads, tender alerts, procurement intel.",
+          "users30d": 5,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 2.5,
+            "gold_per_1k": 2.5,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "themineworks/global-trade-data",
+          "title": "World Bank Trade Scraper | Imports, Exports & 12 Fields",
+          "url": "https://apify.com/themineworks/global-trade-data",
+          "description": "Scrape bilateral import/export trade values by country & product from World Bank WITS. India, China, US & 200+ economies, no API key. Free tier, zero charge on empty runs. Works in Claude, ChatGPT & any MCP agent.",
+          "users30d": 0,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "trade-point-scraped",
+            "event_title": "Trade data point",
+            "free_per_1k": 2.5,
+            "gold_per_1k": 1.5,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "publicmoney/world-bank-procurement-scraper",
+          "title": "World Bank Procurement Notice Scraper",
+          "url": "https://apify.com/publicmoney/world-bank-procurement-scraper",
+          "description": "Extract World Bank project procurement notices: notice id and type, country, project id and name, bid reference, description, procurement method, submission deadline and full notice text. Export data, run via API, schedule and monitor runs, or integrate with other tools.",
+          "users30d": 3,
+          "rating": 5,
+          "reviews": 1,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "tender-scraper",
+            "event_title": "Tender",
+            "free_per_1k": 2.0,
+            "gold_per_1k": 1.0,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nuget-dotnet-packages-intel-api",
+      "group": "competitive",
+      "job": "Query official NuGet v3 AzureSearch & gzipped registrations for .NET downloads, SPDX licenses, target frameworks & advisories.",
+      "query": "nuget",
+      "must": [
+        "nuget"
+      ],
+      "status": "launching",
+      "fetched_at": "2026-12-07T15:01:37Z",
+      "our_search_position": null,
+      "ours": {
+        "id": "studio001/nuget-dotnet-packages-intel-api",
+        "title": "NuGet .NET Packages & Vulns Intel API",
+        "url": "https://apify.com/studio001/nuget-dotnet-packages-intel-api",
+        "description": "Query official NuGet v3 AzureSearch & gzipped registrations for .NET downloads, SPDX licenses, target frameworks & advisories.",
+        "users30d": null,
+        "rating": null,
+        "reviews": null,
+        "price": null,
+        "price_label": "$1.20 / 1K at Gold (verified on Cloud, launching next)"
+      },
+      "competitors": [
+        {
+          "id": "scrapesage/nuget-scraper",
+          "title": "NuGet Scraper - .NET Packages & Downloads",
+          "url": "https://apify.com/scrapesage/nuget-scraper",
+          "description": "Search NuGet or look up .NET packages by id: total downloads, latest version, authors, owners, tags, project and license URLs. Official search API - no key, no browser. Independent tool, not affiliated with Microsoft.",
+          "users30d": 1,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "package",
+            "event_title": "Package scraped",
+            "free_per_1k": 1.0,
+            "gold_per_1k": 0.55,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": null,
+            "monthly": null,
+            "note": ""
+          }
+        },
+        {
+          "id": "outstanding_vegetable/nuget-scraper",
+          "title": "Nuget Scraper — No Login, $5/1k",
+          "url": "https://apify.com/outstanding_vegetable/nuget-scraper",
+          "description": "Scrape NuGet.org: 300K+ .NET packages with download counts, version history, authors, dependencies, project URLs, and license info. Pure public API. No login or cookies. MCP-ready for AI agents. $5 per 1,000 records.",
+          "users30d": 0,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Result",
+            "free_per_1k": 5.0,
+            "gold_per_1k": 5.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": 0.005,
+            "monthly": null,
+            "note": "plus $0.005 per run (start fee)"
+          }
+        },
+        {
+          "id": "shawndunn/package-registry-stats",
+          "title": "Package Registry Stats: npm, PyPI, crates.io, NuGet & More",
+          "url": "https://apify.com/shawndunn/package-registry-stats",
+          "description": "Bulk metadata and download counts for open-source packages across 6 registries in one schema: latest version, release date, license, repository, dependency count, maintainers count, monthly downloads, deprecation flag. Extracts fields: ecosystem, name, version, description, license, homepage.",
+          "users30d": 1,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "package",
+            "event_title": "Package",
+            "free_per_1k": 1.0,
+            "gold_per_1k": 1.0,
+            "tiered": false,
+            "per_run": false,
+            "start_fee": null,
             "monthly": null,
             "note": ""
           }
