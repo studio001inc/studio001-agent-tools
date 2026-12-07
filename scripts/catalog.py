@@ -7,8 +7,8 @@ count as a real alternative for that query (filters out unrelated search hits).
 
 NAMESPACE = "studio001"
 STORE_BASE = "https://apify.com/studio001"
-REPO_URL = "https://github.com/yeongjunyoo/studio001-agent-tools"
-PAGES_URL = "https://yeongjunyoo.github.io/studio001-agent-tools/"
+REPO_URL = "https://github.com/studio001inc/studio001-agent-tools"
+PAGES_URL = "https://studio001inc.github.io/studio001-agent-tools/"
 CONTACT = "studio001.kr@gmail.com"
 
 GROUPS = [

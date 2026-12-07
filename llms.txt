@@ -8,10 +8,10 @@ Lean MCP URL (no Store search, docs or tasks): https://mcp.apify.com/?tools=fetc
 
 ## Docs & Free Browser Tools
 
-- [Free Instant DNS/MX/SPF/DMARC & Tech-Stack Diagnostic (zero login)](https://yeongjunyoo.github.io/studio001-agent-tools/#diagnostic): live client-side browser diagnostic via DoH + RDAP
-- [Interactive MCP & API Quick-Config Builder](https://yeongjunyoo.github.io/studio001-agent-tools/#mcp-builder): generate Claude/Cursor MCP, Standby cURL, Python and n8n configs
-- [README](https://github.com/yeongjunyoo/studio001-agent-tools#readme): install for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Gemini CLI
-- [Honest comparison vs top Apify Store alternatives](https://yeongjunyoo.github.io/studio001-agent-tools/#compare): live prices, 30-day users, ratings
+- [Free Instant DNS/MX/SPF/DMARC & Tech-Stack Diagnostic (zero login)](https://studio001inc.github.io/studio001-agent-tools/#diagnostic): live client-side browser diagnostic via DoH + RDAP
+- [Interactive MCP & API Quick-Config Builder](https://studio001inc.github.io/studio001-agent-tools/#mcp-builder): generate Claude/Cursor MCP, Standby cURL, Python and n8n configs
+- [README](https://github.com/studio001inc/studio001-agent-tools#readme): install for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Gemini CLI
+- [Honest comparison vs top Apify Store alternatives](https://studio001inc.github.io/studio001-agent-tools/#compare): live prices, 30-day users, ratings
 - [Glama MCP Connector Listing](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
 - [Glama MCP Server Listing](https://glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools)
 - [Studio 001 on Apify Store](https://apify.com/studio001)

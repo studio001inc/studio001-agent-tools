@@ -36,7 +36,7 @@ from tools_ui import (GLAMA_CONNECTOR_URL, GLAMA_SERVER_URL, GROUP_SHORT_LABELS,
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.apify.com/v2"
-UA = {"User-Agent": "studio001-agent-tools-compare/1.0 (+https://github.com/yeongjunyoo/studio001-agent-tools)"}
+UA = {"User-Agent": "studio001-agent-tools-compare/1.0 (+https://github.com/studio001inc/studio001-agent-tools)"}
 
 
 def get_json(url, tries=4):

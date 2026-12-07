@@ -16,14 +16,14 @@ Every Actor is pay-per-event on Apify: you pay per delivered item at the price s
 and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and current prices live at
 [apify.com/studio001](https://apify.com/studio001).
 
-- **Free instant DNS / B2B email diagnostic (zero login):** [run live in your browser](https://yeongjunyoo.github.io/studio001-agent-tools/#diagnostic)
+- **Free instant DNS / B2B email diagnostic (zero login):** [run live in your browser](https://studio001inc.github.io/studio001-agent-tools/diagnostic.html)
   (100% client-side MX, SPF, DMARC, DNS-inferred SaaS tech stack and IANA RDAP age check — no signup, no cookies).
-- **Interactive MCP & API config builder:** [build Claude/Cursor MCP, Standby cURL, Python & n8n configs](https://yeongjunyoo.github.io/studio001-agent-tools/#mcp-builder)
-- **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://yeongjunyoo.github.io/studio001-agent-tools/#compare)
+- **Interactive MCP & API config builder:** [build Claude/Cursor MCP, Standby cURL, Python & n8n configs](https://studio001inc.github.io/studio001-agent-tools/#mcp-builder)
+- **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://studio001inc.github.io/studio001-agent-tools/#compare)
   (live prices, 30-day users, ratings, including where competitors are cheaper or more established).
 - **MCP Directory listings:** [Glama Connector](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools) · [Glama Server](https://glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools)
 - **Machine-readable summary:** [`llms.txt`](./llms.txt)
-- **Code samples, n8n workflows, Clay recipes:** [studio001-apify-clients](https://github.com/yeongjunyoo/studio001-apify-clients)
+- **Code samples, n8n workflows, Clay recipes:** [studio001-apify-clients](https://github.com/studio001inc/studio001-apify-clients)
 
 ## The pinned URL
 
@@ -49,12 +49,12 @@ The configs in this repo only reference `APIFY_TOKEN`; they never contain a toke
 
 | Client | One-line install / config |
 |---|---|
-| **Claude Code** | `claude mcp add --transport http studio001-apify "<pinned URL>" --header "Authorization: Bearer $APIFY_TOKEN"` or as a plugin: `claude plugin marketplace add yeongjunyoo/studio001-agent-tools && claude plugin install studio001-agent-tools@studio001` |
+| **Claude Code** | `claude mcp add --transport http studio001-apify "<pinned URL>" --header "Authorization: Bearer $APIFY_TOKEN"` or as a plugin: `claude plugin marketplace add studio001inc/studio001-agent-tools && claude plugin install studio001-agent-tools@studio001` |
 | **Claude Desktop** | Settings > Connectors > Add custom connector > paste the pinned URL (Apify OAuth sign-in), or copy [`configs/claude_desktop_config.json`](./configs/claude_desktop_config.json) into `claude_desktop_config.json` (uses `mcp-remote`) |
 | **Cursor** | Copy [`configs/cursor_mcp.json`](./configs/cursor_mcp.json) to `~/.cursor/mcp.json` or `.cursor/mcp.json` (reads `${env:APIFY_TOKEN}`) |
 | **VS Code** | Copy [`configs/vscode_mcp.json`](./configs/vscode_mcp.json) to `.vscode/mcp.json` (prompts for the token once, stores it securely) |
 | **Windsurf** | Merge [`configs/windsurf_mcp_config.json`](./configs/windsurf_mcp_config.json) into `~/.codeium/windsurf/mcp_config.json` (uses `serverUrl`) |
-| **Gemini CLI** | `gemini extensions install https://github.com/yeongjunyoo/studio001-agent-tools` (asks for the token), or merge [`configs/gemini_settings.json`](./configs/gemini_settings.json) |
+| **Gemini CLI** | `gemini extensions install https://github.com/studio001inc/studio001-agent-tools` (asks for the token), or merge [`configs/gemini_settings.json`](./configs/gemini_settings.json) |
 | **Any MCP client** | Add a streamable-HTTP server with the pinned URL and the `Authorization: Bearer <token>` header |
 
 Check it works: ask your agent to call `fetch-actor-details` for `studio001/tiktok-shop-best-sellers-scraper`.
@@ -153,7 +153,7 @@ _Prices read live from the Apify Store API at 2026-12-07T14:59:45Z (UTC). The St
 
 ## Glama MCP Directory
 
-Studio 001 Agent Tools is published on the Official MCP Registry (`io.github.yeongjunyoo/studio001-agent-tools`) and indexed on Glama:
+Studio 001 Agent Tools is published on the Official MCP Registry (`io.github.studio001inc/studio001-agent-tools`) and indexed on Glama:
 
 - **Glama Connector:** [glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
 - **Glama Server:** [glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools](https://glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools)
@@ -165,7 +165,7 @@ Studio 001 Agent Tools is published on the Official MCP Registry (`io.github.yeo
 [`skills/apify-tiktok-shop-winning-products/`](./skills/apify-tiktok-shop-winning-products/SKILL.md) tells an agent
 how to find winning TikTok Shop US products and audit the sellers behind them with the three TikTok Shop Actors:
 which Actor to call for which question, real input and output field names, costs and failure modes.
-Install it with `npx skills add yeongjunyoo/studio001-agent-tools` or copy the folder into your agent's skills directory.
+Install it with `npx skills add studio001inc/studio001-agent-tools` or copy the folder into your agent's skills directory.
 
 ## Rebuild
 

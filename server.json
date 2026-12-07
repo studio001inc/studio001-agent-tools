@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.yeongjunyoo/studio001-agent-tools",
+  "name": "io.github.studio001inc/studio001-agent-tools",
   "title": "Studio 001 Apify Agent Tools",
   "description": "55 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
-  "version": "1.0.9",
-  "websiteUrl": "https://yeongjunyoo.github.io/studio001-agent-tools/",
+  "version": "2.0.0",
+  "websiteUrl": "https://studio001inc.github.io/studio001-agent-tools/",
   "icons": [
     {
-      "src": "https://yeongjunyoo.github.io/studio001-agent-tools/assets/studio001-icon-96-dark.png",
+      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-icon-96-dark.png",
       "mimeType": "image/png",
       "sizes": [
         "96x96"
@@ -15,7 +15,7 @@
       "theme": "dark"
     },
     {
-      "src": "https://yeongjunyoo.github.io/studio001-agent-tools/assets/studio001-icon-96-light.png",
+      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-icon-96-light.png",
       "mimeType": "image/png",
       "sizes": [
         "96x96"
@@ -23,7 +23,7 @@
       "theme": "light"
     },
     {
-      "src": "https://yeongjunyoo.github.io/studio001-agent-tools/assets/studio001-mark-dark.svg",
+      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-mark-dark.svg",
       "mimeType": "image/svg+xml",
       "sizes": [
         "any"
@@ -31,7 +31,7 @@
       "theme": "dark"
     },
     {
-      "src": "https://yeongjunyoo.github.io/studio001-agent-tools/assets/studio001-mark-light.svg",
+      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-mark-light.svg",
       "mimeType": "image/svg+xml",
       "sizes": [
         "any"
@@ -40,7 +40,7 @@
     }
   ],
   "repository": {
-    "url": "https://github.com/yeongjunyoo/studio001-agent-tools",
+    "url": "https://github.com/studio001inc/studio001-agent-tools",
     "source": "github"
   },
   "remotes": [
