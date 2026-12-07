@@ -3,8 +3,42 @@
   "name": "io.github.yeongjunyoo/studio001-agent-tools",
   "title": "Studio 001 Apify Agent Tools",
   "description": "55 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "websiteUrl": "https://yeongjunyoo.github.io/studio001-agent-tools/",
+  "icons": [
+    {
+      "src": "https://yeongjunyoo.github.io/studio001-agent-tools/assets/studio001-icon-96-dark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ],
+      "theme": "dark"
+    },
+    {
+      "src": "https://yeongjunyoo.github.io/studio001-agent-tools/assets/studio001-icon-96-light.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://yeongjunyoo.github.io/studio001-agent-tools/assets/studio001-mark-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "dark"
+    },
+    {
+      "src": "https://yeongjunyoo.github.io/studio001-agent-tools/assets/studio001-mark-light.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "light"
+    }
+  ],
   "repository": {
     "url": "https://github.com/yeongjunyoo/studio001-agent-tools",
     "source": "github"

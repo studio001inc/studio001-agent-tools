@@ -28,10 +28,11 @@ import urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from catalog import (ACTORS, CONTACT, GROUPS, NAMESPACE, PAGES_URL, REPO_URL,  # noqa: E402
                      STORE_BASE, mcp_url, store_url)
-from tools_ui import (GLAMA_CONNECTOR_URL, GLAMA_SERVER_URL, TOOLS_CSS,  # noqa: E402
-                      render_footer, render_site_header,
-                      render_standalone_diagnostic_html, render_tools_script,
-                      render_tools_section)
+from tools_ui import (GLAMA_CONNECTOR_URL, GLAMA_SERVER_URL, GROUP_SHORT_LABELS,  # noqa: E402
+                      render_diagnostic_section, render_footer, render_head_meta,
+                      render_mcp_builder, render_site_header,
+                      render_standalone_diagnostic_html, render_storefront_hero,
+                      render_tools_script)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.apify.com/v2"
@@ -239,14 +240,14 @@ def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
 
 
-def short(s, n=170):
+def short(s, n=120):
     s = re.sub(r"\s+", " ", s or "").strip()
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
 def users_cell(u, ours=False):
     if u is None:
-        return "not live yet"
+        return "launching"
     if ours and u == 0:
         return "0 (new)"
     return f"{u:,}"
@@ -258,91 +259,209 @@ def rating_cell(c):
     return f"{c['rating']:.1f}/5 ({c['reviews']})"
 
 
+def _tier_cell(mine, tier):
+    p = mine.get("price")
+    if not p:
+        lbl = mine.get("price_label") or ""
+        m = re.search(r"\$[0-9]+(?:\.[0-9]+)?", lbl)
+        return m.group(0) if (m and tier == "gold") else "TBA"
+    if p.get("per_run"):
+        return money(p["run_gold"] if tier == "gold" else p["run_free"]) + "/run"
+    if p.get("monthly") is not None:
+        return f"${p['monthly']:g}/mo"
+    val = p.get("gold_per_1k") if tier == "gold" else p.get("free_per_1k")
+    return money(val)
+
+
+def _render_comparison_table(r):
+    mine = r["ours"]
+    mine_price = price_label(mine["price"]) if mine.get("price") else mine.get("price_label", "n/a")
+    ev = (
+        f'<br><span class="muted">per {esc(mine["price"]["event_title"])}</span>'
+        if mine.get("price") and mine["price"].get("event_title")
+        else ""
+    )
+    parts = [
+        '<div class="table-scroll"><table class="cmp-table"><thead><tr>',
+        "<th>Actor</th><th>Main price</th><th>30d users</th><th>Rating</th>",
+        "<th>Store summary</th><th>Honest take</th></tr></thead><tbody>",
+        f'<tr class="ours"><td><a href="{esc(mine["url"])}">{esc(mine["id"])}</a><br><span class="muted">Studio 001</span></td>'
+        f'<td class="num-cell">{esc(mine_price)}{ev}</td>'
+        f'<td class="num-cell">{esc(users_cell(mine["users30d"], ours=True))}</td>'
+        f'<td class="num-cell">{esc(rating_cell(mine) if mine.get("reviews") is not None else "no reviews")}</td>'
+        f'<td class="desc-cell">{esc(short(mine["description"]))}</td>'
+        '<td class="muted">Baseline</td></tr>',
+    ]
+    if not r["competitors"]:
+        parts.append('<tr><td colspan="6" class="muted">No matching competitor in the top 10 Store results.</td></tr>')
+    for c in r["competitors"]:
+        p = c["price"]
+        cev = (
+            f'<br><span class="muted">per {esc(p["event_title"])}</span>'
+            if p.get("event_title") and not p.get("per_run")
+            else ""
+        )
+        note = f'<br><span class="muted">{esc(p["note"])}</span>' if p.get("note") else ""
+        takes = (
+            "<br>".join(f'<span class="{k}">{esc(t)}</span>' for k, t in verdict(mine, c))
+            or '<span class="same">&mdash;</span>'
+        )
+        parts.append(
+            f'<tr><td><a href="{esc(c["url"])}">{esc(c["id"])}</a><br><span class="muted">{esc(short(c["title"], 64))}</span></td>'
+            f'<td class="num-cell">{esc(price_label(p))}{cev}{note}</td>'
+            f'<td class="num-cell">{esc(users_cell(c["users30d"]))}</td>'
+            f'<td class="num-cell">{esc(rating_cell(c))}</td>'
+            f'<td class="desc-cell">{esc(short(c["description"]))}</td>'
+            f"<td>{takes}</td></tr>"
+        )
+    parts.append("</tbody></table></div>")
+    return "".join(parts)
+
+
 def render_html(data):
-    rows_by_group = {}
-    for r in data["rows"]:
-        rows_by_group.setdefault(r["group"], []).append(r)
-    cheaper_count = sum(1 for r in data["rows"] for c in r["competitors"]
-                        if any(k == "worse" and t.startswith("Cheaper") for k, t in verdict(r["ours"], c)))
-    total_comp = sum(len(r["competitors"]) for r in data["rows"])
-    out = []
-    out.append("<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
-               "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
-               "<title>Studio 001: Free Instant DNS/Email Diagnostic, MCP Config Builder &amp; Honest Apify Price Comparison</title>"
-               "<meta name=\"description\" content=\"Free zero-login browser DNS/MX/SPF/DMARC, tech-stack &amp; RDAP "
-               "diagnostic, interactive Apify MCP/API config builder, and live honest comparison of Studio 001 "
-               "Apify Actors against the top 3 Apify Store alternatives.\">"
-               f"<link rel=\"canonical\" href=\"{esc(PAGES_URL)}\"><style>{TOOLS_CSS}</style></head><body>")
-    out.append(render_site_header(active_page="index"))
-    out.append("<main>")
-    out.append(render_tools_section(data, standalone=False))
-    out.append("<section id=\"compare\">")
-    out.append("<h2 class=\"section-h\">Studio 001 vs the top Apify Store alternatives</h2>")
-    out.append("<p>An honest, regenerated-from-live-data comparison of every Studio 001 Actor against the first three "
-               "competing Actors the Apify Store shows for the same job. Where a competitor is cheaper or more "
-               "established, this page says so.</p>")
-    out.append(f"<div class=\"box\"><p><b>Data fetched:</b> {esc(data['fetched_at'])} (UTC) from the public, anonymous "
-               f"Apify Store API (<code>{esc(data['source'])}</code>). Prices and usage change daily; the Store page "
-               "linked on every row is the source of truth.</p>"
-               f"<p><b>Our usage is honest:</b> our Actors are new. 30-day users shown for Studio 001 are the real Store "
-               "numbers (currently 0 for most), and we have no reviews yet.</p>"
-               f"<p><b>Summary:</b> {cheaper_count} of the {total_comp} competitor listings below are cheaper than us "
-               "on at least one tier, and almost all of them have more users and reviews than we do.</p></div>")
-    out.append("<h2 class=\"section-h\" id=\"method\">How this comparison is built</h2><ul>"
-               "<li>For each of our Actors we run one Store search with the query a buyer would type for that job "
-               "(shown above each table) and keep the first 3 results that are not ours and whose title or "
-               "description mention the job's key words.</li>"
-               "<li><b>Main price</b> is the Actor's primary pay-per-event charge, shown per 1,000 events at the "
-               "<b>Free</b>-plan tier and the <b>Gold</b> tier (Apify gives discounts by subscription tier). Per-run "
-               "fees and monthly rentals are shown as-is. What one event contains differs between Actors, so a lower "
-               "number is not automatically better value.</li>"
-               "<li><b>Search position</b> is where our own Actor appears in the same Store search (top 10 only).</li>"
-               f"<li>Rebuild it yourself: <code>python scripts/build_compare.py</code> in <a href=\"{esc(REPO_URL)}\">the repo</a>.</li></ul>")
-    out.append("<p>Jump to: " + " · ".join(f"<a href=\"#{g}\">{esc(t)}</a>" for g, t in GROUPS if g in rows_by_group) + "</p>")
-    for g, title in GROUPS:
-        if g not in rows_by_group:
-            continue
-        out.append(f"<h2 class=\"section-h\" id=\"{g}\">{esc(title)}</h2>")
-        for r in rows_by_group[g]:
-            mine = r["ours"]
-            pos = r["our_search_position"]
-            pos_txt = f"#{pos}" if pos else "not in the top 10"
-            status = "" if r["status"] == "live" else " <span class=\"tag\">launching</span>"
-            out.append(f"<h3 class=\"actor-h\" id=\"{esc(r['slug'])}\"><a href=\"{esc(mine['url'])}\">{esc(mine['title'])}</a>{status}</h3>")
-            out.append(f"<p>{esc(r['job'])}</p>")
-            out.append(f"<p class=\"muted\">Store search <code>{esc(r['query'])}</code> fetched {esc(r['fetched_at'])}. "
-                       f"Our position in that search: {esc(pos_txt)}.</p>")
-            out.append("<div class=\"table-wrap\"><table><thead><tr><th>Actor</th><th>Main price</th><th>Users (30 days)</th><th>Rating</th>"
-                       "<th>What it returns (Store description)</th><th>Honest take</th></tr></thead><tbody>")
-            mine_price = price_label(mine["price"]) if mine.get("price") else mine.get("price_label", "n/a")
-            ev = f"<br><span class=\"muted\">per {esc(mine['price']['event_title'])}</span>" if mine.get("price") and mine["price"].get("event_title") else ""
-            out.append(f"<tr class=\"ours\"><td><a href=\"{esc(mine['url'])}\">{esc(mine['id'])}</a><br><span class=\"tag\">ours</span></td>"
-                       f"<td>{esc(mine_price)}{ev}</td><td>{esc(users_cell(mine['users30d'], ours=True))}</td>"
-                       f"<td>{esc(rating_cell(mine) if mine.get('reviews') is not None else 'no reviews')}</td>"
-                       f"<td>{esc(short(mine['description']))}</td><td class=\"muted\">Baseline</td></tr>")
-            if not r["competitors"]:
-                out.append("<tr><td colspan=\"6\" class=\"muted\">No matching competitor in the top 10 results.</td></tr>")
-            for c in r["competitors"]:
-                p = c["price"]
-                ev = f"<br><span class=\"muted\">per {esc(p['event_title'])}</span>" if p.get("event_title") and not p.get("per_run") else ""
-                note = f"<br><span class=\"muted\">{esc(p['note'])}</span>" if p.get("note") else ""
-                takes = "<br>".join(f"<span class=\"{k}\">{esc(t)}</span>" for k, t in verdict(mine, c)) or "<span class=\"same\">—</span>"
-                out.append(f"<tr><td><a href=\"{esc(c['url'])}\">{esc(c['id'])}</a><br><span class=\"muted\">{esc(short(c['title'], 70))}</span></td>"
-                           f"<td>{esc(price_label(p))}{ev}{note}</td><td>{esc(users_cell(c['users30d']))}</td>"
-                           f"<td>{esc(rating_cell(c))}</td><td>{esc(short(c['description']))}</td><td>{takes}</td></tr>")
-            out.append("</tbody></table></div>")
-    out.append("</section>")
-    out.append("<h2 class=\"section-h\" id=\"use\">Use our Actors from an AI agent</h2>"
-               f"<p>All Studio 001 Actors are pinned in one MCP server URL; setup for Claude, Cursor, VS Code and Windsurf is in "
-               f"<a href=\"{esc(REPO_URL)}\">studio001-agent-tools</a>, or build a custom subset in the "
-               "<a href=\"#mcp-builder\">interactive MCP &amp; API builder above</a>. Also listed on "
-               f"<a href=\"{esc(GLAMA_CONNECTOR_URL)}\">Glama MCP Connectors</a> and "
-               f"<a href=\"{esc(GLAMA_SERVER_URL)}\">Glama MCP Servers</a>.</p>"
-               f"<p style=\"word-break:break-all\"><code>{esc(mcp_url())}</code></p>")
-    out.append(render_footer(standalone=False))
-    out.append("</main>")
-    out.append(render_tools_script(data))
-    out.append("</body></html>\n")
+    rows = data["rows"]
+    group_counts = {}
+    for r in rows:
+        group_counts[r["group"]] = group_counts.get(r["group"], 0) + 1
+    live_count = sum(1 for r in rows if r["status"] == "live")
+    launching_count = len(rows) - live_count
+    cheaper_count = sum(
+        1 for r in rows for c in r["competitors"]
+        if any(k == "worse" and t.startswith("Cheaper") for k, t in verdict(r["ours"], c))
+    )
+    total_comp = sum(len(r["competitors"]) for r in rows)
+
+    title = "Studio 001 · Zero-Browser Data APIs, MCP Hub &amp; Live Apify Price Audit"
+    desc = (
+        f"Zero-browser pay-per-event data APIs and one-URL MCP server across {len(rows)} Apify Actors. "
+        "Search the live catalog, inspect honest 3-competitor Store pricing, build 9-client MCP configs, "
+        "or run the zero-login browser DNS diagnostic."
+    )
+
+    out = [
+        render_head_meta(title, desc, PAGES_URL),
+        "<body>",
+        render_site_header(active_page="index"),
+        "<main>",
+        render_storefront_hero(data),
+        '<section id="compare" class="page-section" aria-labelledby="compare-heading">',
+        '<div class="section-head"><div>',
+        f'<h2 id="compare-heading">{len(rows)}-Actor Catalog &amp; Honest Competitor Pricing</h2>',
+        '<p class="section-lead">Every Studio 001 Actor compared against the first three matching Apify Store '
+        "alternatives fetched live from the anonymous Store API. Where competitors are cheaper or more established, "
+        "each row says so.</p></div>",
+        f'<span class="badge">Snapshot {esc(data["fetched_at"][:10])} UTC</span></div>',
+        '<div class="audit-note">'
+        f'<p><b>Live Store audit:</b> Fetched <code>{esc(data["fetched_at"])}</code> from '
+        f'<code>{esc(data["source"])}</code>. {cheaper_count} of {total_comp} competitor listings are cheaper '
+        "than ours on at least one tier, and most have more 30-day users and reviews than our new listings.</p>"
+        '<details class="method-details"><summary>How this comparison is built</summary><ul>'
+        "<li>For each Actor we query the anonymous Apify Store API with the search phrase a buyer would type "
+        "and keep the first 3 non-Studio-001 results matching the required domain terms.</li>"
+        "<li><b>Gold / 1K</b> and <b>Free / 1K</b> reflect each Actor's primary pay-per-event charge. Per-run "
+        "fees and monthly rentals are shown as-is. Event granularity differs across Actors.</li>"
+        f'<li>Rebuild locally: <code>python scripts/build_compare.py</code> in <a href="{esc(REPO_URL)}">the repo</a>.</li>'
+        "</ul></details></div>",
+    ]
+
+    # Controls bar
+    group_pills = [f'<button type="button" class="pill-btn active" data-filter-group="all">All ({len(rows)})</button>']
+    for g, _label in GROUPS:
+        cnt = group_counts.get(g, 0)
+        if cnt:
+            short_lbl = GROUP_SHORT_LABELS.get(g, g.title())
+            group_pills.append(
+                f'<button type="button" class="pill-btn" data-filter-group="{esc(g)}">{esc(short_lbl)} ({cnt})</button>'
+            )
+
+    out.append(
+        '<div class="catalog-controls">'
+        '<div class="catalog-search-row">'
+        f'<input id="catalog-search" class="search-input" type="search" '
+        f'placeholder="Search {len(rows)} Actors by name, domain, or task (press /)..." '
+        'aria-label="Search Studio 001 Actor catalog">'
+        '<div class="filter-pills" role="group" aria-label="Filter by launch status">'
+        f'<button type="button" class="pill-btn active" data-filter-status="all">All Status</button>'
+        f'<button type="button" class="pill-btn" data-filter-status="live">Live ({live_count})</button>'
+        f'<button type="button" class="pill-btn" data-filter-status="launching">Launching ({launching_count})</button>'
+        "</div></div>"
+        f'<div class="filter-pills" role="group" aria-label="Filter by category">{"".join(group_pills)}</div>'
+        '<div class="catalog-meta-row">'
+        f'<span id="catalog-count" class="num">Showing {len(rows)} of {len(rows)} Actors</span>'
+        '<div class="catalog-meta-actions">'
+        '<button type="button" id="catalog-expand-all" class="btn btn-sm">Expand visible</button>'
+        '<button type="button" id="catalog-collapse-all" class="btn btn-sm">Collapse all</button>'
+        '<button type="button" id="catalog-reset" class="btn btn-sm">Reset filters</button>'
+        "</div></div></div>"
+    )
+
+    # Column header + 55 high-density Actor rows with inline collapsible comparison tables
+    out.append(
+        '<div class="catalog-head" aria-hidden="true">'
+        "<span>Actor</span><span>Category</span><span class=\"col-r\">Gold / 1K</span>"
+        "<span class=\"col-r\">Free / 1K</span><span class=\"col-r\">30d Users</span>"
+        "<span>Status</span><span class=\"col-r\">MCP</span></div>"
+        '<div class="catalog-list">'
+    )
+
+    for r in rows:
+        mine = r["ours"]
+        slug = r["slug"]
+        grp = r["group"]
+        grp_short = GROUP_SHORT_LABELS.get(grp, grp.title())
+        st = r["status"]
+        st_badge = '<span class="badge badge-good">Live</span>' if st == "live" else '<span class="badge badge-warn">Launching</span>'
+        gold_str = _tier_cell(mine, "gold")
+        free_str = _tier_cell(mine, "free")
+        users_str = users_cell(mine["users30d"], ours=True)
+        pos = r["our_search_position"]
+        pos_txt = f"#{pos}" if pos else "outside top 10"
+        comp_n = len(r["competitors"])
+        comp_lbl = (
+            f"Compare vs {comp_n} Apify Store alternative{'s' if comp_n != 1 else ''}"
+            if comp_n
+            else "No direct Store alternative in top 10"
+        )
+        search_blob = " ".join([
+            slug, mine.get("title") or "", r.get("job") or "", grp, grp_short, r.get("query") or "",
+            " ".join(c["id"] for c in r["competitors"]),
+        ]).lower()
+
+        out.append(
+            f'<article class="catalog-row" id="{esc(slug)}" data-group="{esc(grp)}" '
+            f'data-status="{esc(st)}" data-search="{esc(search_blob)}">'
+            '<div class="cat-main">'
+            '<div class="cat-col-actor">'
+            f'<div class="cat-title-line"><a class="cat-title" href="{esc(mine["url"])}">{esc(mine["title"])}</a>'
+            f'<span class="cat-slug">{esc(mine["id"])}</span></div>'
+            f'<p class="cat-job">{esc(r["job"])}</p></div>'
+            '<div class="cat-meta-strip">'
+            f'<div class="cat-col-group"><span class="badge">{esc(grp_short)}</span></div>'
+            f'<div class="cat-col-num"><span class="cat-mobile-lbl">Gold</span>{esc(gold_str)}</div>'
+            f'<div class="cat-col-num muted-num"><span class="cat-mobile-lbl">Free</span>{esc(free_str)}</div>'
+            f'<div class="cat-col-num muted-num"><span class="cat-mobile-lbl">30d</span>{esc(users_str)}</div>'
+            f'<div class="cat-col-status">{st_badge}</div>'
+            f'<div class="cat-col-actions"><button type="button" class="btn btn-sm add-mcp-btn" data-add-mcp="{esc(slug)}">+ MCP</button></div>'
+            "</div></div>"
+            '<details class="cmp-details">'
+            '<summary class="cmp-summary">'
+            f'<span class="cmp-toggle-txt"><span class="cmp-caret" aria-hidden="true">&gt;</span> {esc(comp_lbl)}</span>'
+            f'<span class="cmp-summary-meta">Query: <code>{esc(r["query"])}</code> &middot; Store rank: {esc(pos_txt)}</span>'
+            "</summary>"
+            f'<div class="cmp-body">{_render_comparison_table(r)}</div>'
+            "</details></article>"
+        )
+
+    out.extend([
+        "</div></section>",
+        render_mcp_builder(data),
+        render_diagnostic_section(data, standalone=False),
+        render_footer(standalone=False),
+        "</main>",
+        render_tools_script(data),
+        "</body></html>",
+        "",
+    ])
     return "\n".join(out)
 
 

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <rect width="512" height="512" fill="#F6F6F3"/>
+  <circle cx="256" cy="256" r="236" stroke="#C8D0CD" stroke-width="4"/>
+  <!-- Top-left: Slashed Zero Ø (bold squircle outer 138x140, stroke 30 -> wide open interior) -->
+  <rect x="119" y="117" width="108" height="110" rx="28" stroke="#111615" stroke-width="30"/>
+  <line x1="138" y1="208" x2="208" y2="136" stroke="#111615" stroke-width="22" stroke-linecap="butt"/>
+  <!-- Top-right: Geometric Zero 0 (matching 138x140 mass, 28px column gap) -->
+  <rect x="285" y="117" width="108" height="110" rx="28" stroke="#111615" stroke-width="30"/>
+  <!-- Bottom-left: Architectural Verdigris signal/pipeline bar (x=104..242, centered optically at y=341) -->
+  <rect x="104" y="322" width="138" height="38" rx="7" fill="#1D6B5B"/>
+  <!-- Bottom-right: Monolith Chamfered Numeral 1 (aligned with top-right 0 optical center x=339) -->
+  <path d="M290 314 L338 272 H376 V410 H336 V318 L302 346 Z" fill="#111615"/>
+</svg>

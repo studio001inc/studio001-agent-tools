@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" fill="none">
+  <!-- 48x48 Mark Badge -->
+  <rect x="4" y="8" width="48" height="48" rx="11" fill="#0B0E0D" stroke="#24302C" stroke-width="1.5"/>
+  <g transform="translate(4, 8) scale(0.09375)">
+    <rect x="119" y="117" width="108" height="110" rx="28" stroke="#F2F4F3" stroke-width="30"/>
+    <line x1="138" y1="208" x2="208" y2="136" stroke="#F2F4F3" stroke-width="22" stroke-linecap="butt"/>
+    <rect x="285" y="117" width="108" height="110" rx="28" stroke="#F2F4F3" stroke-width="30"/>
+    <rect x="104" y="322" width="138" height="38" rx="7" fill="#4AC2A6"/>
+    <path d="M290 314 L338 272 H376 V410 H336 V318 L302 346 Z" fill="#F2F4F3"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="68" y="40" fill="#F2F4F3" font-family="'Geist', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.6">STUDIO</text>
+  <text x="163" y="40" fill="#4AC2A6" font-family="'IBM Plex Mono', 'JetBrains Mono', Consolas, monospace" font-size="23" font-weight="600" letter-spacing="0.4">001</text>
+</svg>

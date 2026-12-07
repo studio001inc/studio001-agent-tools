@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <style>
+    .bg { fill: #0B0E0D; }
+    .ink { stroke: #F2F4F3; }
+    .inkf { fill: #F2F4F3; }
+    .acc { fill: #4AC2A6; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #0B0E0D; }
+    }
+  </style>
+  <rect class="bg" width="32" height="32" rx="7"/>
+  <!-- Top row: crisp pixel-aligned 00 -->
+  <rect class="ink" x="5.5" y="5.5" width="8" height="8" rx="2" stroke-width="2.6"/>
+  <rect class="ink" x="18.5" y="5.5" width="8" height="8" rx="2" stroke-width="2.6"/>
+  <!-- Bottom-left: Verdigris dash -->
+  <rect class="acc" x="4.5" y="20.5" width="10" height="3.2" rx="1"/>
+  <!-- Bottom-right: crisp geometric 1 -->
+  <path class="inkf" d="M19.2 19.8 L22.2 17.2 H25.2 V27 H22.2 V20.4 L20.0 22.1 Z"/>
+</svg>

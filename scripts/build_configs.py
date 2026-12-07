@@ -9,12 +9,13 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from catalog import ACTORS, REPO_URL, STORE_BASE, mcp_url  # noqa: E402
+from catalog import ACTORS, PAGES_URL, REPO_URL, STORE_BASE, mcp_url  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "studio001-apify"
 URL = mcp_url()
-VERSION = "1.0.8"
+VERSION = "1.0.9"
+ASSETS_BASE = PAGES_URL.rstrip("/") + "/assets"
 DESC = (f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, "
         "Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, "
         "Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, "
@@ -91,7 +92,33 @@ def main():
         "title": "Studio 001 Apify Agent Tools",
         "description": f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
         "version": VERSION,
-        "websiteUrl": "https://yeongjunyoo.github.io/studio001-agent-tools/",
+        "websiteUrl": PAGES_URL,
+        "icons": [
+            {
+                "src": f"{ASSETS_BASE}/studio001-icon-96-dark.png",
+                "mimeType": "image/png",
+                "sizes": ["96x96"],
+                "theme": "dark",
+            },
+            {
+                "src": f"{ASSETS_BASE}/studio001-icon-96-light.png",
+                "mimeType": "image/png",
+                "sizes": ["96x96"],
+                "theme": "light",
+            },
+            {
+                "src": f"{ASSETS_BASE}/studio001-mark-dark.svg",
+                "mimeType": "image/svg+xml",
+                "sizes": ["any"],
+                "theme": "dark",
+            },
+            {
+                "src": f"{ASSETS_BASE}/studio001-mark-light.svg",
+                "mimeType": "image/svg+xml",
+                "sizes": ["any"],
+                "theme": "light",
+            },
+        ],
         "repository": {"url": REPO_URL, "source": "github"},
         "remotes": [{
             "type": "streamable-http",
