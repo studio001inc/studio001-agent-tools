@@ -1,6 +1,6 @@
 # Studio 001 agent tools
 
-[![Studio 001 Apify Agent Tools on Glama](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
+[![Studio 001 Apify Agent Tools on Glama](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools)
 
 One MCP server URL that pins all 55 Studio 001 Actors on Apify into a single tool list, so an AI agent
 can call them directly without browsing a store. TikTok Shop products, best sellers and seller stores;
@@ -21,7 +21,7 @@ and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and cur
 - **Interactive MCP & API config builder:** [build Claude/Cursor MCP, Standby cURL, Python & n8n configs](https://studio001inc.github.io/studio001-agent-tools/#mcp-builder)
 - **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://studio001inc.github.io/studio001-agent-tools/#compare)
   (live prices, 30-day users, ratings, including where competitors are cheaper or more established).
-- **MCP Directory listings:** [Glama Connector](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools) · [Glama Server](https://glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools)
+- **MCP Directory listings:** [Glama Connector](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools) · [Glama Server](https://glama.ai/mcp/servers/studio001inc/studio001-agent-tools)
 - **Machine-readable summary:** [`llms.txt`](./llms.txt)
 - **Code samples, n8n workflows, Clay recipes:** [studio001-apify-clients](https://github.com/studio001inc/studio001-apify-clients)
 
@@ -155,10 +155,10 @@ _Prices read live from the Apify Store API at 2026-12-07T14:59:45Z (UTC). The St
 
 Studio 001 Agent Tools is published on the Official MCP Registry (`io.github.studio001inc/studio001-agent-tools`) and indexed on Glama:
 
-- **Glama Connector:** [glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
-- **Glama Server:** [glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools](https://glama.ai/mcp/servers/yeongjunyoo/studio001-agent-tools)
+- **Glama Connector:** [glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools)
+- **Glama Server:** [glama.ai/mcp/servers/studio001inc/studio001-agent-tools](https://glama.ai/mcp/servers/studio001inc/studio001-agent-tools)
 
-[![Studio 001 Apify Agent Tools on Glama](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools)
+[![Studio 001 Apify Agent Tools on Glama](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools)
 
 ## Agent skill
 

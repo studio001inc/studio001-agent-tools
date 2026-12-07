@@ -78,7 +78,7 @@ def main():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     if mcp_url() not in readme:
         failures.append("README.md does not contain the exact pinned URL from catalog.mcp_url()")
-    glama_url = "https://glama.ai/mcp/connectors/io.github.yeongjunyoo/studio001-agent-tools"
+    glama_url = "https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools"
     if glama_url not in readme:
         failures.append("README.md missing Glama connector backlink")
 
