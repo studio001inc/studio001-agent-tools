@@ -322,6 +322,31 @@ SAMPLE_INPUTS = {
         "includeRegistrationMeta": True,
         "maxPackagesPerTarget": 5,
     },
+    "coupang-search-scraper": {
+        "queries": ["선크림"],
+        "sort": "scoreDesc",
+        "maxProductsPerQuery": 20,
+        "excludeAds": True,
+    },
+    "coupang-product-detail-scraper": {
+        "productUrls": ["https://www.coupang.com/vp/products/7232503577?itemId=18355800324&vendorItemId=85499654739"],
+        "maxProducts": 5,
+    },
+    "oliveyoung-reviews-scraper": {
+        "targets": ["GA240824996", "sunscreen"],
+        "language": "en",
+        "maxReviewsPerProduct": 20,
+    },
+    "shopify-store-products-scraper": {
+        "storeUrls": ["https://www.allbirds.com", "https://medicube.us"],
+        "maxProductsPerStore": 25,
+    },
+    "trustpilot-reviews-scraper": {
+        "domains": ["apify.com"],
+        "maxReviewsPerDomain": 20,
+        "sort": "recency",
+        "languages": "all",
+    },
 }
 
 _missing_samples = [a["slug"] for a in ACTORS if a["slug"] not in SAMPLE_INPUTS]

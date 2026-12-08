@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "studio001-apify"
 URL = mcp_url()
 LEAN_URL = mcp_url(lean=True)
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 ASSETS_BASE = PAGES_URL.rstrip("/") + "/assets"
 PUBLIC_CONTACT = "hello@studio001.co.kr"
 DESC = (f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, "
