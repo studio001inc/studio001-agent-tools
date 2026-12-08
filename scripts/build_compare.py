@@ -545,7 +545,9 @@ def main():
     (ROOT / "docs" / "diagnostic.html").write_text(render_standalone_diagnostic_html(data), encoding="utf-8")
     (ROOT / "docs" / ".nojekyll").write_text("", encoding="utf-8")
     replace_block(ROOT / "README.md", "<!-- ACTOR-TABLE:START -->", "<!-- ACTOR-TABLE:END -->", readme_table(data))
-    (ROOT / "llms.txt").write_text(render_llms(data), encoding="utf-8")
+    llms_body = render_llms(data)
+    (ROOT / "llms.txt").write_text(llms_body, encoding="utf-8")
+    (ROOT / "docs" / "llms.txt").write_text(llms_body, encoding="utf-8")
     print("fetched_at", data["fetched_at"], "finished_at", data["finished_at"])
     for r in data["rows"]:
         print(f"{r['slug']}: status={r['status']} pos={r['our_search_position']} comps={[c['id'] for c in r['competitors']]}")

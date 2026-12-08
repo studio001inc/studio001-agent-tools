@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "publisher": {
+    "name": "Studio 001",
+    "website": "https://studio001inc.github.io/studio001-agent-tools/",
+    "repository": "https://github.com/studio001inc/studio001-agent-tools",
+    "contact": "hello@studio001.co.kr"
+  },
+  "skills": [
+    {
+      "name": "apify-tiktok-shop-winning-products",
+      "type": "skill-md",
+      "description": "Find winning TikTok Shop US products and audit the sellers behind them with three Apify Actors. studio001/tiktok-shop-best-sellers-scraper ranks best sellers per category or keyword with sold_count, estimated_gmv_usd and a sales_velocity_tier. studio001/tiktok-shop-products-sellers-api searches by keyword or pulls one product page with SKUs, stock and review samples. studio001/tiktok-shop-seller-store-scraper audits a seller storefront: shop_sold_count, followers, rating and the catalog. Use when the user asks for TikTok Shop winning products, best sellers in a category, product research for dropshipping or Amazon-to-TikTok sourcing, what sells in a niche, TikTok Shop GMV estimates, a competitor's TikTok Shop store, a seller's catalog and pricing, SKU stock checks, or a weekly TikTok Shop trend watch. US storefront only, public data, no login. All three routed Actors are built by this skill's author (see Disclosure).",
+      "url": "https://raw.githubusercontent.com/studio001inc/studio001-agent-tools/main/skills/apify-tiktok-shop-winning-products/SKILL.md",
+      "repositoryUrl": "https://github.com/studio001inc/studio001-agent-tools/blob/main/skills/apify-tiktok-shop-winning-products/SKILL.md",
+      "digest": "sha256:c5edbff57df93830a68b2ec678745c3bd857e7c651a4d49265c74ef5917e352e"
+    }
+  ],
+  "catalog": {
+    "name": "Studio 001 Apify Agent Tools",
+    "serverName": "io.github.studio001inc/studio001-agent-tools",
+    "version": "2.0.0",
+    "toolCount": 55,
+    "liveToolCount": 50,
+    "llmsTxt": "https://studio001inc.github.io/studio001-agent-tools/llms.txt",
+    "diagnosticUrl": "https://studio001inc.github.io/studio001-agent-tools/diagnostic.html",
+    "mcpServerCard": "https://studio001inc.github.io/studio001-agent-tools/.well-known/mcp/server-card.json",
+    "storefrontUrl": "https://studio001inc.github.io/studio001-agent-tools/",
+    "apifyStoreUrl": "https://apify.com/studio001?fpr=fp2m8h",
+    "endpoints": {
+      "full": "https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/dexscreener-pairs-tokens-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/defillama-tvl-yields-intel-api,studio001/crates-io-rust-packages-intel-api,studio001/docker-hub-images-tags-intel-api,studio001/crossref-scholarly-citations-api,studio001/osv-security-vulnerabilities-intel-api,studio001/federal-register-us-regulations-api,studio001/geckoterminal-dex-pools-tokens-api,studio001/worldbank-macro-indicators-data-api,studio001/nuget-dotnet-packages-intel-api",
+      "lean": "https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/dexscreener-pairs-tokens-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/defillama-tvl-yields-intel-api,studio001/crates-io-rust-packages-intel-api,studio001/docker-hub-images-tags-intel-api,studio001/crossref-scholarly-citations-api,studio001/osv-security-vulnerabilities-intel-api,studio001/federal-register-us-regulations-api,studio001/geckoterminal-dex-pools-tokens-api,studio001/worldbank-macro-indicators-data-api,studio001/nuget-dotnet-packages-intel-api"
+    },
+    "domains": [
+      {
+        "id": "ecommerce",
+        "label": "Find winning e-commerce products and audit sellers",
+        "actorCount": 10
+      },
+      {
+        "id": "competitive",
+        "label": "Watch competitors: ads, traffic, AI-search presence, demand",
+        "actorCount": 16
+      },
+      {
+        "id": "leads",
+        "label": "Build and verify B2B lead lists",
+        "actorCount": 10
+      },
+      {
+        "id": "finance",
+        "label": "Track SEC filings, insider trades and financial disclosures",
+        "actorCount": 8
+      },
+      {
+        "id": "content",
+        "label": "Turn video, newsletters and social posts into text for AI and RAG",
+        "actorCount": 10
+      },
+      {
+        "id": "travel",
+        "label": "Monitor hotel prices across booking sites",
+        "actorCount": 1
+      }
+    ]
+  }
+}

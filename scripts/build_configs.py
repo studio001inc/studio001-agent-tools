@@ -4,22 +4,70 @@ Run: python scripts/build_configs.py
 No network access, no secrets: configs reference the APIFY_TOKEN environment variable
 (or prompt for it) and never contain a token value.
 """
+import hashlib
 import json
 import pathlib
+import shutil
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from catalog import ACTORS, PAGES_URL, REPO_URL, STORE_BASE, mcp_url  # noqa: E402
+from catalog import (ACTORS, GROUPS, NAMESPACE, PAGES_URL, REPO_URL, STORE_BASE,  # noqa: E402
+                     STORE_PROFILE_URL, mcp_url, store_url)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "studio001-apify"
 URL = mcp_url()
+LEAN_URL = mcp_url(lean=True)
 VERSION = "2.0.0"
 ASSETS_BASE = PAGES_URL.rstrip("/") + "/assets"
+PUBLIC_CONTACT = "hello@studio001.co.kr"
 DESC = (f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, "
         "Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, "
         "Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, "
         "YouTube/Instagram transcripts, Korean e-commerce. Needs an Apify API token.")
+
+
+def _skill_frontmatter(skill_md_path):
+    """Extract name & description from SKILL.md YAML frontmatter without external deps."""
+    text = skill_md_path.read_text(encoding="utf-8")
+    meta = {}
+    if text.startswith("---"):
+        parts = text.split("---", 2)
+        if len(parts) >= 3:
+            for line in parts[1].splitlines():
+                if ":" in line and not line.startswith(" "):
+                    k, v = line.split(":", 1)
+                    meta[k.strip()] = v.strip().strip('"').strip("'")
+    digest = "sha256:" + hashlib.sha256(skill_md_path.read_bytes()).hexdigest()
+    return meta, digest
+
+
+ICONS = [
+    {
+        "src": f"{ASSETS_BASE}/studio001-icon-96-dark.png",
+        "mimeType": "image/png",
+        "sizes": ["96x96"],
+        "theme": "dark",
+    },
+    {
+        "src": f"{ASSETS_BASE}/studio001-icon-96-light.png",
+        "mimeType": "image/png",
+        "sizes": ["96x96"],
+        "theme": "light",
+    },
+    {
+        "src": f"{ASSETS_BASE}/studio001-mark-dark.svg",
+        "mimeType": "image/svg+xml",
+        "sizes": ["any"],
+        "theme": "dark",
+    },
+    {
+        "src": f"{ASSETS_BASE}/studio001-mark-light.svg",
+        "mimeType": "image/svg+xml",
+        "sizes": ["any"],
+        "theme": "light",
+    },
+]
 
 
 def write(rel, obj):
@@ -93,32 +141,7 @@ def main():
         "description": f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
         "version": VERSION,
         "websiteUrl": PAGES_URL,
-        "icons": [
-            {
-                "src": f"{ASSETS_BASE}/studio001-icon-96-dark.png",
-                "mimeType": "image/png",
-                "sizes": ["96x96"],
-                "theme": "dark",
-            },
-            {
-                "src": f"{ASSETS_BASE}/studio001-icon-96-light.png",
-                "mimeType": "image/png",
-                "sizes": ["96x96"],
-                "theme": "light",
-            },
-            {
-                "src": f"{ASSETS_BASE}/studio001-mark-dark.svg",
-                "mimeType": "image/svg+xml",
-                "sizes": ["any"],
-                "theme": "dark",
-            },
-            {
-                "src": f"{ASSETS_BASE}/studio001-mark-light.svg",
-                "mimeType": "image/svg+xml",
-                "sizes": ["any"],
-                "theme": "light",
-            },
-        ],
+        "icons": ICONS,
         "repository": {"url": REPO_URL, "source": "github"},
         "remotes": [{
             "type": "streamable-http",
@@ -139,6 +162,146 @@ def main():
             }],
         }],
     })
+
+    # Ensure GitHub Pages serves docs/.well-known/* dot-directories without Jekyll stripping them.
+    nojekyll = ROOT / "docs" / ".nojekyll"
+    nojekyll.parent.mkdir(parents=True, exist_ok=True)
+    nojekyll.write_text("", encoding="utf-8")
+    print("wrote docs/.nojekyll")
+
+    pages_base = PAGES_URL.rstrip("/")
+    live_count = sum(1 for a in ACTORS if a["status"] == "live")
+    grouped_actors = [
+        {
+            "domain": g,
+            "label": label,
+            "actors": [
+                {
+                    "name": f"{NAMESPACE}/{a['slug']}",
+                    "status": a["status"],
+                    "description": a["job"],
+                    "url": store_url(a["slug"]),
+                }
+                for a in ACTORS
+                if a["group"] == g
+            ],
+        }
+        for g, label in GROUPS
+        if any(a["group"] == g for a in ACTORS)
+    ]
+
+    write("docs/.well-known/mcp/server-card.json", {
+        "name": "io.github.studio001inc/studio001-agent-tools",
+        "title": "Studio 001 Apify Agent Tools",
+        "version": VERSION,
+        "description": DESC,
+        "serverInfo": {"name": NAME, "version": VERSION},
+        "endpoint": {"full": URL, "lean": LEAN_URL},
+        "transport": {"type": "streamable-http", "endpoint": URL},
+        "remotes": [
+            {
+                "name": "full",
+                "type": "streamable-http",
+                "url": URL,
+                "headers": [
+                    {
+                        "name": "Authorization",
+                        "description": "Apify API token sent as Bearer (or use Apify OAuth).",
+                        "isRequired": True,
+                        "isSecret": True,
+                    }
+                ],
+            },
+            {
+                "name": "lean",
+                "type": "streamable-http",
+                "url": LEAN_URL,
+                "headers": [
+                    {
+                        "name": "Authorization",
+                        "description": "Apify API token sent as Bearer (or use Apify OAuth).",
+                        "isRequired": True,
+                        "isSecret": True,
+                    }
+                ],
+            },
+        ],
+        "authentication": {
+            "schemes": ["bearer", "oauth"],
+            "bearer": {
+                "header": "Authorization",
+                "prefix": "Bearer ",
+                "tokenUrl": "https://console.apify.com/settings/integrations",
+            },
+            "oauth": {
+                "provider": "apify",
+                "supported": True,
+            },
+        },
+        "website": PAGES_URL,
+        "websiteUrl": PAGES_URL,
+        "repository": {"url": REPO_URL, "source": "github"},
+        "icons": ICONS,
+        "toolCount": len(ACTORS),
+        "liveToolCount": live_count,
+        "domains": [g for g, _ in GROUPS],
+        "contact": PUBLIC_CONTACT,
+        "llmsTxt": f"{pages_base}/llms.txt",
+        "agentSkillsIndex": f"{pages_base}/.well-known/agent-skills/index.json",
+        "actors": grouped_actors,
+    })
+
+    skills_entries = []
+    skills_dir = ROOT / "skills"
+    if skills_dir.exists():
+        for skill_md in sorted(skills_dir.glob("*/SKILL.md")):
+            slug = skill_md.parent.name
+            meta, digest = _skill_frontmatter(skill_md)
+            skills_entries.append({
+                "name": meta.get("name") or slug,
+                "type": "skill-md",
+                "description": meta.get("description") or f"Studio 001 agent skill: {slug}",
+                "url": f"https://raw.githubusercontent.com/studio001inc/studio001-agent-tools/main/skills/{slug}/SKILL.md",
+                "repositoryUrl": f"{REPO_URL}/blob/main/skills/{slug}/SKILL.md",
+                "digest": digest,
+            })
+
+    write("docs/.well-known/agent-skills/index.json", {
+        "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+        "publisher": {
+            "name": "Studio 001",
+            "website": PAGES_URL,
+            "repository": REPO_URL,
+            "contact": PUBLIC_CONTACT,
+        },
+        "skills": skills_entries,
+        "catalog": {
+            "name": "Studio 001 Apify Agent Tools",
+            "serverName": "io.github.studio001inc/studio001-agent-tools",
+            "version": VERSION,
+            "toolCount": len(ACTORS),
+            "liveToolCount": live_count,
+            "llmsTxt": f"{pages_base}/llms.txt",
+            "diagnosticUrl": f"{pages_base}/diagnostic.html",
+            "mcpServerCard": f"{pages_base}/.well-known/mcp/server-card.json",
+            "storefrontUrl": PAGES_URL,
+            "apifyStoreUrl": STORE_PROFILE_URL,
+            "endpoints": {"full": URL, "lean": LEAN_URL},
+            "domains": [
+                {
+                    "id": g,
+                    "label": label,
+                    "actorCount": sum(1 for a in ACTORS if a["group"] == g),
+                }
+                for g, label in GROUPS
+            ],
+        },
+    })
+
+    root_llms = ROOT / "llms.txt"
+    if root_llms.exists():
+        shutil.copyfile(root_llms, ROOT / "docs" / "llms.txt")
+        print("wrote docs/llms.txt")
 
 
 if __name__ == "__main__":
