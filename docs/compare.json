@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-07T14:59:45Z",
-  "finished_at": "2026-12-07T15:01:39Z",
+  "fetched_at": "2026-12-08T01:31:20Z",
+  "finished_at": "2026-12-08T01:33:04Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T14:59:48Z",
+      "fetched_at": "2026-12-08T01:31:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -111,7 +111,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T14:59:51Z",
+      "fetched_at": "2026-12-08T01:31:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -210,7 +210,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T14:59:52Z",
+      "fetched_at": "2026-12-08T01:31:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -308,22 +308,22 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T14:59:55Z",
+      "fetched_at": "2026-12-08T01:31:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
-        "title": "OliveYoung Global & KR Beauty Scraper — No Login ($1.80/1K)",
+        "title": "Olive Young Scraper (올리브영) · $0.99/1K · Global & KR",
         "url": "https://apify.com/studio001/oliveyoung-global-kr-beauty-api",
-        "description": "No-login OliveYoung Global & KR beauty products, Top 100 Best Sellers, and trending K-Beauty API ($1.80/1K Gold, 256MB RAM). Split-proxy routing ($0 proxy on Global) extracting USD/KRW prices, discounts, ratings & reviews—MCP & Standby ready.",
+        "description": "No-login Olive Young Global & Korea (올리브영) beauty scraper ($0.99/1K Free, $0.79/1K Gold, 256MB RAM). Split-proxy routing ($0 proxy on Global, auto KR on Korea) extracting USD/KRW prices, discounts, Top 100 Best Sellers, ratings & reviews—$0 on errors, MCP & Standby ready.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
         "price": {
           "model": "PAY_PER_EVENT",
           "event": "product-extracted",
-          "event_title": "OliveYoung product or keyword extracted",
-          "free_per_1k": 2.5,
-          "gold_per_1k": 1.8,
+          "event_title": "Olive Young product or keyword extracted",
+          "free_per_1k": 0.99,
+          "gold_per_1k": 0.79,
           "tiered": true,
           "per_run": false,
           "start_fee": 5e-05,
@@ -406,7 +406,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T14:59:57Z",
+      "fetched_at": "2026-12-08T01:31:30Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -505,7 +505,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T14:59:59Z",
+      "fetched_at": "2026-12-08T01:31:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:01Z",
+      "fetched_at": "2026-12-08T01:31:34Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -701,7 +701,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:04Z",
+      "fetched_at": "2026-12-08T01:31:36Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -799,7 +799,7 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:06Z",
+      "fetched_at": "2026-12-08T01:31:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -897,7 +897,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:08Z",
+      "fetched_at": "2026-12-08T01:31:40Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -995,7 +995,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:10Z",
+      "fetched_at": "2026-12-08T01:31:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1093,7 +1093,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:12Z",
+      "fetched_at": "2026-12-08T01:31:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1192,13 +1192,13 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:14Z",
+      "fetched_at": "2026-12-08T01:31:45Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
-        "title": "Viral Hook & Transcript Miner — Instagram Reels ($3.80/1K)",
+        "title": "Instagram Reels Transcript Scraper · $3.80/1K · Audio-Only",
         "url": "https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor",
-        "description": "Reverse-engineer 3.5s viral hooks, hookType, speaking-rate WPS & Whisper scripts from Instagram Reels — built for UGC ad teams & AI copywriters. Audio-only DASH (~189KB vs 10MB video, zero proxy markup, $3.80/1K Gold, $0 on silent Reels), MCP & n8n ready.",
+        "description": "Extract Instagram Reels transcripts, 3.5s viral opening hooks, hookType & speaking-rate WPS via audio-only DASH (~189KB vs 10MB video) — 4x cheaper than $18/1K competitors ($5.00 Free / $3.80/1K Gold, pre-baked Whisper, no login, zero proxy markup, $0 on silent Reels), MCP ready.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1221,7 +1221,7 @@
           "title": "Instagram Transcript Scraper — Instagram Reels Transcript API",
           "url": "https://apify.com/steadyfetch/instagram-reel-transcript-scraper",
           "description": "Instagram reel transcripts: reels to text, Instagram video to text. One Instagram video transcript per reel: hook, language, timestamps, plays, likes. Handle, reel links or dataset ID in. No login. Private and failed reels are never charged; on-screen text read off a silent reel costs a transcript.",
-          "users30d": 4624,
+          "users30d": 4626,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -1263,7 +1263,7 @@
           "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
           "url": "https://apify.com/tubetext/instagram-reels-transcript",
           "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
-          "users30d": 1493,
+          "users30d": 1491,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1291,7 +1291,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:16Z",
+      "fetched_at": "2026-12-08T01:31:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1389,7 +1389,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:19Z",
+      "fetched_at": "2026-12-08T01:31:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1487,7 +1487,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:21Z",
+      "fetched_at": "2026-12-08T01:31:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1586,13 +1586,13 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:22Z",
+      "fetched_at": "2026-12-08T01:31:53Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
-        "title": "Shopify App Store Niche, Pricing & Review Audit ($1.50/1K)",
+        "title": "Shopify App Store Scraper · $0.99/1K · Reviews & Pricing",
         "url": "https://apify.com/studio001/shopify-app-store-intel-api",
-        "description": "Audit Shopify App Store category rankings, competitor pricing tiers, Built for Shopify badges & merchant review pain points — built for SaaS founders, PMs & VC researchers. 256MB zero-browser SSR HTTP ($1.50/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST.",
+        "description": "Scrape Shopify App Store rankings, structured pricing plans, Built for Shopify badges & merchant reviews — built for SaaS founders, PMs & AI agents. 256MB zero-browser SSR HTTP ($0.99/1K Free, $0.75/1K Gold, $0 proxy markup, $0 on 404/WAF blocks), Standby /mcp & REST ready.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1600,8 +1600,8 @@
           "model": "PAY_PER_EVENT",
           "event": "app-extracted",
           "event_title": "Shopify app record extracted",
-          "free_per_1k": 2.2,
-          "gold_per_1k": 1.5,
+          "free_per_1k": 0.99,
+          "gold_per_1k": 0.75,
           "tiered": true,
           "per_run": false,
           "start_fee": 5e-05,
@@ -1684,7 +1684,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:25Z",
+      "fetched_at": "2026-12-08T01:31:54Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -1734,7 +1734,7 @@
           "title": "BuiltWith Alternative — Tech Stack, Emails & Phones API",
           "url": "https://apify.com/apivault_labs/tech-stack-lookup",
           "description": "Look up website technologies or discover indexed technology leads; distinguish indexed evidence from live checks. Bulk export: JSON, CSV, Excel and API. PPE: $3/1K website results; start fee extra.",
-          "users30d": 31,
+          "users30d": 34,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -1782,7 +1782,7 @@
         "combinator"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:27Z",
+      "fetched_at": "2026-12-08T01:31:56Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ycombinator-companies-founders-api",
@@ -1880,13 +1880,13 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:29Z",
+      "fetched_at": "2026-12-08T01:31:58Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
-        "title": "Substack Newsletters & Posts RAG API ($1.50/1K)",
+        "title": "Substack Newsletter Scraper · $0.50/1K · Clean RAG Markdown",
         "url": "https://apify.com/studio001/substack-newsletters-rag-api",
-        "description": "Zero-browser, $0-proxy Substack API (256MB RAM) extracting full newsletter archives & individual posts from *.substack.com and custom Substack domains into clean RAG-ready Markdown, plain text, word counts, authors, tags & engagement. Native Standby MCP.",
+        "description": "Zero-browser, $0-proxy Substack Newsletter Scraper (256MB RAM, No Cookies) pulling archives & full posts from *.substack.com and custom domains into clean RAG Markdown, plain text, authors, tags & engagement ($0.50/1K Free, $0.40/1K Gold, $0 on errors). Standby /mcp & REST.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1894,8 +1894,8 @@
           "model": "PAY_PER_EVENT",
           "event": "post-extracted",
           "event_title": "Substack post extracted",
-          "free_per_1k": 2.2,
-          "gold_per_1k": 1.5,
+          "free_per_1k": 0.5,
+          "gold_per_1k": 0.4,
           "tiered": true,
           "per_run": false,
           "start_fee": 5e-05,
@@ -1978,7 +1978,7 @@
         "sec"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:31Z",
+      "fetched_at": "2026-12-08T01:32:00Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/sec-edgar-filings-insider-api",
@@ -2076,7 +2076,7 @@
         "hacker"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:33Z",
+      "fetched_at": "2026-12-08T01:32:02Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/hacker-news-show-hiring-intel-api",
@@ -2174,7 +2174,7 @@
         "npm"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:35Z",
+      "fetched_at": "2026-12-08T01:32:03Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/npm-pypi-package-health-intel-api",
@@ -2272,7 +2272,7 @@
         "pubmed"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:37Z",
+      "fetched_at": "2026-12-08T01:32:05Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/pubmed-arxiv-research-rag-api",
@@ -2370,7 +2370,7 @@
         "polymarket"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:38Z",
+      "fetched_at": "2026-12-08T01:32:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/polymarket-markets-orderbook-intel-api",
@@ -2468,7 +2468,7 @@
         "chrome"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:40Z",
+      "fetched_at": "2026-12-08T01:32:08Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -2566,7 +2566,7 @@
         "workday"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:42Z",
+      "fetched_at": "2026-12-08T01:32:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
@@ -2664,7 +2664,7 @@
         "remote"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:44Z",
+      "fetched_at": "2026-12-08T01:32:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
@@ -2762,7 +2762,7 @@
         "github"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:46Z",
+      "fetched_at": "2026-12-08T01:32:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/github-trending-repos-intel-api",
@@ -2860,7 +2860,7 @@
         "hugging"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:48Z",
+      "fetched_at": "2026-12-08T01:32:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/huggingface-models-datasets-intel-api",
@@ -2958,7 +2958,7 @@
         "app store"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:49Z",
+      "fetched_at": "2026-12-08T01:32:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
@@ -3056,7 +3056,7 @@
         "patent"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:52Z",
+      "fetched_at": "2026-12-08T01:32:19Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-patents-claims-intel-api",
@@ -3154,7 +3154,7 @@
         "podcast"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:54Z",
+      "fetched_at": "2026-12-08T01:32:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/podcast-rss-episodes-intel-api",
@@ -3252,7 +3252,7 @@
         "keyword"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:55Z",
+      "fetched_at": "2026-12-08T01:32:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/keyword-autocomplete-multiengine-api",
@@ -3350,7 +3350,7 @@
         "government"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:00:58Z",
+      "fetched_at": "2026-12-08T01:32:24Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/us-federal-contracts-grants-api",
@@ -3448,7 +3448,7 @@
         "vscode"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:00Z",
+      "fetched_at": "2026-12-08T01:32:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/vscode-marketplace-extensions-api",
@@ -3482,7 +3482,7 @@
         "play"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:01Z",
+      "fetched_at": "2026-12-08T01:32:28Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-play-apps-reviews-intel-api",
@@ -3580,7 +3580,7 @@
         "wordpress"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:03Z",
+      "fetched_at": "2026-12-08T01:32:30Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/wordpress-plugins-themes-intel-api",
@@ -3678,7 +3678,7 @@
         "wikipedia"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:05Z",
+      "fetched_at": "2026-12-08T01:32:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/wikipedia-wikimedia-pageviews-intel-api",
@@ -3776,7 +3776,7 @@
         "clinical"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:07Z",
+      "fetched_at": "2026-12-08T01:32:34Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/clinicaltrials-gov-studies-api",
@@ -3874,7 +3874,7 @@
         "fda"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:09Z",
+      "fetched_at": "2026-12-08T01:32:36Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/openfda-recalls-drugs-safety-api",
@@ -3972,7 +3972,7 @@
         "saramin"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:10Z",
+      "fetched_at": "2026-12-08T01:32:37Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/saramin-wanted-korea-jobs-api",
@@ -4070,8 +4070,8 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:12Z",
-      "our_search_position": null,
+      "fetched_at": "2026-12-08T01:32:39Z",
+      "our_search_position": 9,
       "ours": {
         "id": "studio001/musinsa-kr-fashion-ranking-api",
         "title": "Musinsa Korea Fashion Ranking & Catalog API",
@@ -4168,7 +4168,7 @@
         "korea"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:15Z",
+      "fetched_at": "2026-12-08T01:32:41Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/dart-korea-filings-intel-api",
@@ -4235,24 +4235,24 @@
           }
         },
         {
-          "id": "zen-studio/naver-place-scraper",
-          "title": "Naver Map & Place Scraper 네이버 지도·플레이스 - Korean Business Data",
-          "url": "https://apify.com/zen-studio/naver-place-scraper",
-          "description": "네이버 지도·플레이스 수집: 주소, 전화번호, 영업시간, 메뉴와 가격, 평점, 리뷰, 사진까지. 검색어 하나로 300곳, 지역 전체를 훑으면 그 이상. Scrape Naver Map and Naver Place for Korean local business data: addresses, phone, opening hours, menus with prices, ratings, reviews and photos.",
-          "users30d": 24,
+          "id": "kdatafactory/encar-scraper",
+          "title": "Encar Scraper - Korean Used Car Export Data API",
+          "url": "https://apify.com/kdatafactory/encar-scraper",
+          "description": "Korean used-car listings from Encar.com as JSON with English make, model family, fuel and region, plus year, mileage, KRW price and optional VIN & spec. No API key or login needed. Built for used-car exporters and dealers in Central Asia, Mongolia, the Middle East and Africa.",
+          "users30d": 8,
           "rating": 0,
           "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
-            "event": "place",
-            "event_title": "Place",
-            "free_per_1k": 3.99,
-            "gold_per_1k": 3.99,
+            "event": "apify-default-dataset-item",
+            "event_title": "result",
+            "free_per_1k": 3.0,
+            "gold_per_1k": 5.0,
             "tiered": true,
             "per_run": false,
-            "start_fee": 0.005,
+            "start_fee": 5e-05,
             "monthly": null,
-            "note": "plus $0.005 per run (start fee)"
+            "note": ""
           }
         }
       ]
@@ -4266,7 +4266,7 @@
         "dexscreener"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:17Z",
+      "fetched_at": "2026-12-08T01:32:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/dexscreener-pairs-tokens-intel-api",
@@ -4364,7 +4364,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:19Z",
+      "fetched_at": "2026-12-08T01:32:45Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-llms-txt-sitemap-ai-audit-api",
@@ -4462,8 +4462,8 @@
         "defi"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:21Z",
-      "our_search_position": null,
+      "fetched_at": "2026-12-08T01:32:47Z",
+      "our_search_position": 8,
       "ours": {
         "id": "studio001/defillama-tvl-yields-intel-api",
         "title": "DefiLlama TVL, Protocols & DeFi Yields API",
@@ -4560,7 +4560,7 @@
         "crates"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:23Z",
+      "fetched_at": "2026-12-08T01:32:48Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/crates-io-rust-packages-intel-api",
@@ -4658,7 +4658,7 @@
         "docker"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:26Z",
+      "fetched_at": "2026-12-08T01:32:50Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/docker-hub-images-tags-intel-api",
@@ -4756,7 +4756,7 @@
         "crossref"
       ],
       "status": "live",
-      "fetched_at": "2026-12-07T15:01:28Z",
+      "fetched_at": "2026-12-08T01:32:52Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/crossref-scholarly-citations-api",
@@ -4854,12 +4854,12 @@
         "vulnerability"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-07T15:01:30Z",
+      "fetched_at": "2026-12-08T01:32:54Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/osv-security-vulnerabilities-intel-api",
         "title": "OSV Security Vulnerabilities & CVE Intel API",
-        "url": "https://apify.com/studio001/osv-security-vulnerabilities-intel-api",
+        "url": "https://apify.com/studio001/osv-security-vulnerabilities-intel-api?fpr=fp2m8h",
         "description": "Query Google OSV.dev across PyPI, npm, Go, crates.io, Maven, NuGet & Linux for CVEs, GHSAs, CVSS vectors and fixed versions.",
         "users30d": null,
         "rating": null,
@@ -4942,12 +4942,12 @@
         "federal"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-07T15:01:32Z",
+      "fetched_at": "2026-12-08T01:32:56Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/federal-register-us-regulations-api",
         "title": "Federal Register US Regulations & Rules API",
-        "url": "https://apify.com/studio001/federal-register-us-regulations-api",
+        "url": "https://apify.com/studio001/federal-register-us-regulations-api?fpr=fp2m8h",
         "description": "Search official US Federal Register rules, proposed rules, notices & executive orders with CFR citations, dockets & comment deadlines.",
         "users30d": null,
         "rating": null,
@@ -5030,12 +5030,12 @@
         "geckoterminal"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-07T15:01:34Z",
+      "fetched_at": "2026-12-08T01:32:58Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/geckoterminal-dex-pools-tokens-api",
         "title": "GeckoTerminal DEX Pools & Tokens API",
-        "url": "https://apify.com/studio001/geckoterminal-dex-pools-tokens-api",
+        "url": "https://apify.com/studio001/geckoterminal-dex-pools-tokens-api?fpr=fp2m8h",
         "description": "Track live GeckoTerminal multi-chain DEX pools (trending, new, top & search) with reserves, 24h volume, FDV & buy/sell txns.",
         "users30d": null,
         "rating": null,
@@ -5097,12 +5097,12 @@
         "world"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-07T15:01:36Z",
+      "fetched_at": "2026-12-08T01:33:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/worldbank-macro-indicators-data-api",
         "title": "World Bank Macro Indicators & Country Data API",
-        "url": "https://apify.com/studio001/worldbank-macro-indicators-data-api",
+        "url": "https://apify.com/studio001/worldbank-macro-indicators-data-api?fpr=fp2m8h",
         "description": "Pull official World Bank v2 macroeconomic indicators (GDP, CPI inflation, population), indicator definitions and country profiles.",
         "users30d": null,
         "rating": null,
@@ -5185,12 +5185,12 @@
         "nuget"
       ],
       "status": "launching",
-      "fetched_at": "2026-12-07T15:01:37Z",
+      "fetched_at": "2026-12-08T01:33:02Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/nuget-dotnet-packages-intel-api",
         "title": "NuGet .NET Packages & Vulns Intel API",
-        "url": "https://apify.com/studio001/nuget-dotnet-packages-intel-api",
+        "url": "https://apify.com/studio001/nuget-dotnet-packages-intel-api?fpr=fp2m8h",
         "description": "Query official NuGet v3 AzureSearch & gzipped registrations for .NET downloads, SPDX licenses, target frameworks & advisories.",
         "users30d": null,
         "rating": null,
