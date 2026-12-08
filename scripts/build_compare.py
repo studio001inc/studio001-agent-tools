@@ -27,7 +27,7 @@ import urllib.request
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from catalog import (ACTORS, CONTACT, GROUPS, NAMESPACE, PAGES_URL, REPO_URL,  # noqa: E402
-                     STORE_BASE, mcp_url, store_url)
+                     STORE_BASE, STORE_PROFILE_URL, mcp_url, store_url)
 from tools_ui import (GLAMA_CONNECTOR_URL, GLAMA_SERVER_URL, GROUP_SHORT_LABELS,  # noqa: E402
                       render_diagnostic_section, render_footer, render_head_meta,
                       render_mcp_builder, render_site_header,
@@ -285,7 +285,7 @@ def _render_comparison_table(r):
         '<div class="table-scroll"><table class="cmp-table"><thead><tr>',
         "<th>Actor</th><th>Main price</th><th>30d users</th><th>Rating</th>",
         "<th>Store summary</th><th>Honest take</th></tr></thead><tbody>",
-        f'<tr class="ours"><td><a href="{esc(mine["url"])}">{esc(mine["id"])}</a><br><span class="muted">Studio 001</span></td>'
+        f'<tr class="ours"><td><a href="{esc(store_url(r["slug"]))}">{esc(mine["id"])}</a><br><span class="muted">Studio 001</span></td>'
         f'<td class="num-cell">{esc(mine_price)}{ev}</td>'
         f'<td class="num-cell">{esc(users_cell(mine["users30d"], ours=True))}</td>'
         f'<td class="num-cell">{esc(rating_cell(mine) if mine.get("reviews") is not None else "no reviews")}</td>'
@@ -432,7 +432,7 @@ def render_html(data):
             f'data-status="{esc(st)}" data-search="{esc(search_blob)}">'
             '<div class="cat-main">'
             '<div class="cat-col-actor">'
-            f'<div class="cat-title-line"><a class="cat-title" href="{esc(mine["url"])}">{esc(mine["title"])}</a>'
+            f'<div class="cat-title-line"><a class="cat-title" href="{esc(store_url(slug))}">{esc(mine["title"])}</a>'
             f'<span class="cat-slug">{esc(mine["id"])}</span></div>'
             f'<p class="cat-job">{esc(r["job"])}</p></div>'
             '<div class="cat-meta-strip">'
@@ -510,7 +510,7 @@ def render_llms(data):
            f"- [Honest comparison vs top Apify Store alternatives]({PAGES_URL}#compare): live prices, 30-day users, ratings",
            f"- [Glama MCP Connector Listing]({GLAMA_CONNECTOR_URL})",
            f"- [Glama MCP Server Listing]({GLAMA_SERVER_URL})",
-           f"- [Studio 001 on Apify Store]({STORE_BASE})", "", "## Actors by job", ""]
+           f"- [Studio 001 on Apify Store]({STORE_PROFILE_URL})", "", "## Actors by job", ""]
     for g, title in GROUPS:
         out.append(f"### {title}")
         out.append("")

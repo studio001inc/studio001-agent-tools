@@ -330,7 +330,7 @@ APP_JS_TAIL = r"""
 
   function generateSnippet() {
     const actor = bySlug[primarySlug] || actors[0];
-    if (!actor) return { caption: "", code: "", storeUrl: "https://apify.com/studio001" };
+    if (!actor) return { caption: "", code: "", storeUrl: "https://apify.com/studio001?fpr=fp2m8h" };
     const url = buildMcpUrl();
     const selCount = selected.size || 1;
     const standbyUrl = "https://" + catalog.namespace + "--" + actor.slug + ".apify.actor/api/run";

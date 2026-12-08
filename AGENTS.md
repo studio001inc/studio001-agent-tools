@@ -8,6 +8,7 @@ This repository is the **public storefront, umbrella MCP config hub, free browse
 - **Official MCP Registry:** `io.github.studio001inc/studio001-agent-tools` (`server.json`, `description <= 100 chars`, 4 `icons[]`)
 - **Glama Canonical URLs:** `https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools` & `https://glama.ai/mcp/servers/studio001inc/studio001-agent-tools`
 - **Clients Repo:** `https://github.com/studio001inc/studio001-apify-clients`
+- **Apify Affiliate Tag (organic links only, never paid ads):** Append `?fpr=fp2m8h` to human-clickable `https://apify.com/studio001...` Store links (`scripts/catalog.py` `FPR = "fp2m8h"`). Never append `?fpr=` to `mcp.apify.com` API endpoints or `server.json`.
 
 ## 2. Studio 001 v2.0 Design System & Modular UI (`scripts/ui/`)
 - **Palette:** Dark default (`#0B0E0D` Carbon Mineral, `#4AC2A6` Architectural Verdigris) + Light toggle (`#F6F6F3`, `#1D6B5B`), WCAG 2.1 AA/AAA contrast, flat non-nested hairlines, zero external CDNs, zero cookies.

@@ -1,5 +1,5 @@
 """Shared page chrome: head meta/favicons/OG tags, inline Ø0/—1 mark header, Storefront Hero, Footer."""
-from catalog import CONTACT, PAGES_URL, REPO_URL, STORE_BASE, mcp_url
+from catalog import CONTACT, PAGES_URL, REPO_URL, STORE_PROFILE_URL, mcp_url
 from ui.samples import (CLIENTS_REPO, ELSINORE_URL, GLAMA_BADGE_URL, GLAMA_CONNECTOR_URL,
                         GLAMA_SERVER_URL, OG_IMAGE_URL, STUDIO_KR_URL, esc)
 from ui.tokens_css import TOOLS_CSS
@@ -68,7 +68,7 @@ def render_site_header(active_page="index"):
       <a href="{catalog_href}" class="{'active' if not is_diag else ''}">Catalog</a>
       <a href="#mcp-builder">MCP Builder</a>
       <a href="{diag_href}" class="{'active' if is_diag else ''}">DNS Diagnostic</a>
-      <a href="{esc(STORE_BASE)}">Apify Store</a>
+      <a href="{esc(STORE_PROFILE_URL)}">Apify Store</a>
       <a href="{esc(REPO_URL)}">GitHub</a>
       <button type="button" id="theme-toggle" class="theme-btn" aria-label="Switch color theme" aria-pressed="false">Light</button>
     </nav>
@@ -141,7 +141,7 @@ def render_footer(standalone=False):
   <div class="footer-top">
     <div class="footer-links">
       {nav_link}
-      <a href="{esc(STORE_BASE)}">apify.com/studio001</a>
+      <a href="{esc(STORE_PROFILE_URL)}">apify.com/studio001</a>
       <a href="{esc(REPO_URL)}">studio001-agent-tools</a>
       <a href="{esc(CLIENTS_REPO)}">studio001-apify-clients</a>
       <a href="{esc(GLAMA_CONNECTOR_URL)}">Glama Connector</a>

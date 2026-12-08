@@ -1,5 +1,5 @@
 """Non-nested 9-tab interactive Apify MCP & Standby REST Quick-Config Builder."""
-from catalog import STORE_BASE
+from catalog import STORE_PROFILE_URL
 from ui.samples import esc
 
 
@@ -64,7 +64,7 @@ def render_mcp_builder(data):
       <div class="snippet-head">
         <span id="snippet-caption"></span>
         <div class="snippet-actions">
-          <a id="snippet-store-link" class="btn btn-sm" href="{esc(STORE_BASE)}">Actor Store Page</a>
+          <a id="snippet-store-link" class="btn btn-sm" href="{esc(STORE_PROFILE_URL)}">Actor Store Page</a>
           <button type="button" id="copy-snippet" class="btn btn-primary btn-sm">Copy Config</button>
         </div>
       </div>

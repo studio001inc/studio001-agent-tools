@@ -1,5 +1,5 @@
 """Client-side zero-login DNS/MX/SPF/DMARC/SaaS Stack + RDAP diagnostic section and standalone page."""
-from catalog import PAGES_URL, STORE_BASE
+from catalog import PAGES_URL, store_url
 from ui.chrome import render_footer, render_head_meta, render_site_header
 from ui.mcp_builder import render_mcp_builder
 from ui.samples import (GLAMA_CONNECTOR_URL, N8N_EMAIL_TEMPLATE_URL, N8N_TECHSTACK_TEMPLATE_URL,
@@ -115,7 +115,7 @@ def render_diagnostic_section(data, standalone=False):
               <div class="diag-cta-desc">Port-25 SMTP verification, catch-all detection, corporate email pattern discovery, and bulk MX/SPF/DMARC.</div>
             </div>
             <div class="diag-cta-links">
-              <a class="btn btn-primary btn-sm" href="{esc(STORE_BASE)}/b2b-email-finder-smtp-mx-verifier">Apify Store</a>
+              <a class="btn btn-primary btn-sm" href="{esc(store_url('b2b-email-finder-smtp-mx-verifier'))}">Apify Store</a>
               <a class="btn btn-sm" href="{esc(N8N_EMAIL_TEMPLATE_URL)}">n8n Workflow</a>
             </div>
           </div>
@@ -126,7 +126,7 @@ def render_diagnostic_section(data, standalone=False):
               <div class="diag-cta-desc">50+ HTML and header technology signatures, DNS/MX/SPF/DMARC, IANA RDAP age, TLS expiry, and <code>llms.txt</code> readiness.</div>
             </div>
             <div class="diag-cta-links">
-              <a class="btn btn-primary btn-sm" href="{esc(STORE_BASE)}/website-tech-stack-whois-profiler">Apify Store</a>
+              <a class="btn btn-primary btn-sm" href="{esc(store_url('website-tech-stack-whois-profiler'))}">Apify Store</a>
               <a class="btn btn-sm" href="{esc(N8N_TECHSTACK_TEMPLATE_URL)}">n8n Workflow</a>
             </div>
           </div>

@@ -5,7 +5,7 @@ MCP & API Builder never falls back to a generic placeholder payload.
 """
 import html
 
-from catalog import ACTORS, CONTACT, GROUPS, NAMESPACE, PAGES_URL, REPO_URL, STORE_BASE
+from catalog import ACTORS, CONTACT, GROUPS, NAMESPACE, PAGES_URL, REPO_URL, STORE_BASE, store_url
 
 CLIENTS_REPO = "https://github.com/studio001inc/studio001-apify-clients"
 N8N_TEMPLATES_URL = f"{CLIENTS_REPO}/tree/main/n8n"
@@ -370,7 +370,7 @@ def catalog_payload_for_js(data):
             "groupTitle": group_labels.get(r.get("group"), r.get("group") or "Other"),
             "status": r.get("status") or "live",
             "job": r.get("job") or "",
-            "url": (r.get("ours") or {}).get("url") or f"{STORE_BASE}/{slug}",
+            "url": store_url(slug),
             "price": format_actor_price(r),
             "sample": SAMPLE_INPUTS[slug],
         })
