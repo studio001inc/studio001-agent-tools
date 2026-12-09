@@ -349,6 +349,33 @@ SAMPLE_INPUTS = {
         "sort": "recency",
         "languages": "all",
     },
+    "google-flights-scraper": {
+        "origin": "ICN",
+        "destination": "NRT",
+        "maxFlightsPerRoute": 20,
+        "currency": "USD",
+    },
+    "zillow-search-scraper": {
+        "locations": ["Austin, TX"],
+        "listingType": "for_sale",
+        "maxListingsPerLocation": 20,
+        "maxPagesPerLocation": 1,
+    },
+    "booking-reviews-scraper": {
+        "hotelUrls": ["https://www.booking.com/hotel/us/the-plaza.html"],
+        "maxReviewsPerHotel": 25,
+        "sort": "most_relevant",
+    },
+    "naver-place-reviews-scraper": {
+        "targets": ["11620554", "성수동 카페"],
+        "businessType": "restaurant",
+        "maxReviewsPerPlace": 10,
+    },
+    "musinsa-reviews-scraper": {
+        "targets": ["3849428"],
+        "sort": "up_cnt_desc",
+        "maxReviewsPerProduct": 10,
+    },
 }
 
 _missing_samples = [a["slug"] for a in ACTORS if a["slug"] not in SAMPLE_INPUTS]
