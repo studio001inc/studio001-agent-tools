@@ -1,7 +1,7 @@
 """Shared page chrome: head meta/favicons/OG tags, inline Ø0/—1 mark header, Storefront Hero, Footer."""
 from catalog import CONTACT, PAGES_URL, REPO_URL, STORE_PROFILE_URL, mcp_url
 from ui.samples import (CLIENTS_REPO, ELSINORE_URL, GLAMA_BADGE_URL, GLAMA_CONNECTOR_URL,
-                        GLAMA_SERVER_URL, OG_IMAGE_URL, STUDIO_KR_URL, esc)
+                        GLAMA_SERVER_URL, OG_IMAGE_URL, SERVERDEX_URL, STUDIO_KR_URL, esc)
 from ui.tokens_css import TOOLS_CSS
 
 BRAND_MARK_SVG = (
@@ -146,6 +146,7 @@ def render_footer(standalone=False):
       <a href="{esc(CLIENTS_REPO)}">studio001-apify-clients</a>
       <a href="{esc(GLAMA_CONNECTOR_URL)}">Glama Connector</a>
       <a href="{esc(GLAMA_SERVER_URL)}">Glama Server</a>
+      <a href="{esc(SERVERDEX_URL)}">Serverdex</a>
       <a href="{esc(STUDIO_KR_URL)}">studio001.co.kr</a>
       <a href="mailto:{esc(CONTACT)}">{esc(CONTACT)}</a>
     </div>
