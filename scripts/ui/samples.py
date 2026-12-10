@@ -331,7 +331,7 @@ SAMPLE_INPUTS = {
         "excludeAds": True,
     },
     "coupang-product-detail-scraper": {
-        "productUrls": ["https://www.coupang.com/vp/products/7232503577?itemId=18355800324&vendorItemId=85499654739"],
+        "productUrls": ["https://www.coupang.com/vp/products/8515211110"],
         "maxProducts": 5,
     },
     "oliveyoung-reviews-scraper": {
@@ -375,6 +375,36 @@ SAMPLE_INPUTS = {
         "targets": ["3849428"],
         "sort": "up_cnt_desc",
         "maxReviewsPerProduct": 10,
+    },
+    "amazon-bestsellers-scraper": {
+        "categories": ["beauty"],
+        "listType": "bestsellers",
+        "marketplace": "US",
+        "maxItemsPerCategory": 20,
+    },
+    "aliexpress-search-scraper": {
+        "queries": ["wireless earbuds"],
+        "sort": "default",
+        "maxProductsPerQuery": 20,
+        "currency": "USD",
+        "shipToCountry": "US",
+    },
+    "airbnb-listings-scraper": {
+        "locations": ["Austin, TX"],
+        "adults": 2,
+        "currency": "USD",
+        "maxListingsPerLocation": 15,
+    },
+    "naver-place-search-scraper": {
+        "queries": ["강남 맛집"],
+        "maxPlacesPerQuery": 20,
+    },
+    "amazon-search-scraper": {
+        "queries": ["wireless headphones"],
+        "marketplace": "US",
+        "sort": "featured",
+        "excludeSponsored": True,
+        "maxProductsPerQuery": 20,
     },
 }
 
