@@ -2,24 +2,24 @@
   "name": "io.github.studio001inc/studio001-agent-tools",
   "title": "Studio 001 Apify Agent Tools",
   "version": "2.0.3",
-  "description": "70 pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, YouTube/Instagram transcripts, Korean e-commerce. Needs an Apify API token.",
+  "description": "41 pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, YouTube/Instagram transcripts, Korean e-commerce. Needs an Apify API token.",
   "serverInfo": {
     "name": "studio001-apify",
     "version": "2.0.3"
   },
   "endpoint": {
-    "full": "https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/dexscreener-pairs-tokens-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/defillama-tvl-yields-intel-api,studio001/crates-io-rust-packages-intel-api,studio001/docker-hub-images-tags-intel-api,studio001/crossref-scholarly-citations-api,studio001/osv-security-vulnerabilities-intel-api,studio001/federal-register-us-regulations-api,studio001/geckoterminal-dex-pools-tokens-api,studio001/worldbank-macro-indicators-data-api,studio001/nuget-dotnet-packages-intel-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/amazon-bestsellers-scraper,studio001/aliexpress-search-scraper,studio001/airbnb-listings-scraper,studio001/naver-place-search-scraper,studio001/amazon-search-scraper",
-    "lean": "https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/dexscreener-pairs-tokens-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/defillama-tvl-yields-intel-api,studio001/crates-io-rust-packages-intel-api,studio001/docker-hub-images-tags-intel-api,studio001/crossref-scholarly-citations-api,studio001/osv-security-vulnerabilities-intel-api,studio001/federal-register-us-regulations-api,studio001/geckoterminal-dex-pools-tokens-api,studio001/worldbank-macro-indicators-data-api,studio001/nuget-dotnet-packages-intel-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/amazon-bestsellers-scraper,studio001/aliexpress-search-scraper,studio001/airbnb-listings-scraper,studio001/naver-place-search-scraper,studio001/amazon-search-scraper"
+    "full": "https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/substack-newsletters-rag-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/google-play-apps-reviews-intel-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/naver-place-search-scraper",
+    "lean": "https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/substack-newsletters-rag-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/google-play-apps-reviews-intel-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/naver-place-search-scraper"
   },
   "transport": {
     "type": "streamable-http",
-    "endpoint": "https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/dexscreener-pairs-tokens-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/defillama-tvl-yields-intel-api,studio001/crates-io-rust-packages-intel-api,studio001/docker-hub-images-tags-intel-api,studio001/crossref-scholarly-citations-api,studio001/osv-security-vulnerabilities-intel-api,studio001/federal-register-us-regulations-api,studio001/geckoterminal-dex-pools-tokens-api,studio001/worldbank-macro-indicators-data-api,studio001/nuget-dotnet-packages-intel-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/amazon-bestsellers-scraper,studio001/aliexpress-search-scraper,studio001/airbnb-listings-scraper,studio001/naver-place-search-scraper,studio001/amazon-search-scraper"
+    "endpoint": "https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/substack-newsletters-rag-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/google-play-apps-reviews-intel-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/naver-place-search-scraper"
   },
   "remotes": [
     {
       "name": "full",
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/dexscreener-pairs-tokens-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/defillama-tvl-yields-intel-api,studio001/crates-io-rust-packages-intel-api,studio001/docker-hub-images-tags-intel-api,studio001/crossref-scholarly-citations-api,studio001/osv-security-vulnerabilities-intel-api,studio001/federal-register-us-regulations-api,studio001/geckoterminal-dex-pools-tokens-api,studio001/worldbank-macro-indicators-data-api,studio001/nuget-dotnet-packages-intel-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/amazon-bestsellers-scraper,studio001/aliexpress-search-scraper,studio001/airbnb-listings-scraper,studio001/naver-place-search-scraper,studio001/amazon-search-scraper",
+      "url": "https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/substack-newsletters-rag-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/google-play-apps-reviews-intel-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/naver-place-search-scraper",
       "headers": [
         {
           "name": "Authorization",
@@ -32,7 +32,7 @@
     {
       "name": "lean",
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/ycombinator-companies-founders-api,studio001/substack-newsletters-rag-api,studio001/sec-edgar-filings-insider-api,studio001/hacker-news-show-hiring-intel-api,studio001/npm-pypi-package-health-intel-api,studio001/pubmed-arxiv-research-rag-api,studio001/polymarket-markets-orderbook-intel-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/github-trending-repos-intel-api,studio001/huggingface-models-datasets-intel-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/podcast-rss-episodes-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/us-federal-contracts-grants-api,studio001/vscode-marketplace-extensions-api,studio001/google-play-apps-reviews-intel-api,studio001/wordpress-plugins-themes-intel-api,studio001/wikipedia-wikimedia-pageviews-intel-api,studio001/clinicaltrials-gov-studies-api,studio001/openfda-recalls-drugs-safety-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/dexscreener-pairs-tokens-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/defillama-tvl-yields-intel-api,studio001/crates-io-rust-packages-intel-api,studio001/docker-hub-images-tags-intel-api,studio001/crossref-scholarly-citations-api,studio001/osv-security-vulnerabilities-intel-api,studio001/federal-register-us-regulations-api,studio001/geckoterminal-dex-pools-tokens-api,studio001/worldbank-macro-indicators-data-api,studio001/nuget-dotnet-packages-intel-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/amazon-bestsellers-scraper,studio001/aliexpress-search-scraper,studio001/airbnb-listings-scraper,studio001/naver-place-search-scraper,studio001/amazon-search-scraper",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/substack-newsletters-rag-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/google-play-apps-reviews-intel-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/naver-place-search-scraper",
       "headers": [
         {
           "name": "Authorization",
@@ -98,8 +98,8 @@
       "theme": "light"
     }
   ],
-  "toolCount": 70,
-  "liveToolCount": 65,
+  "toolCount": 41,
+  "liveToolCount": 40,
   "domains": [
     "ecommerce",
     "competitive",
@@ -179,13 +179,13 @@
         {
           "name": "studio001/coupang-search-scraper",
           "status": "live",
-          "description": "Search Coupang Korea (쿠팡 검색) with organic rankings, Rocket Delivery badges, KRW prices, discounts & ad filtering via Standby /mcp.",
+          "description": "Search Coupang Korea (쿠팡 검색) with organic rankings, Rocket Delivery badges, KRW prices, discounts & ad filtering ($0.99/1K Free, $0.79/1K Gold).",
           "url": "https://apify.com/studio001/coupang-search-scraper?fpr=fp2m8h"
         },
         {
           "name": "studio001/coupang-product-detail-scraper",
           "status": "live",
-          "description": "Extract Coupang Korea product details (쿠팡 상세): Rocket Wow, seller, stock, unit price, breadcrumbs, options & specs via Standby /mcp.",
+          "description": "Extract Coupang Korea product details (쿠팡 상세): Rocket Wow, seller, stock, unit price, breadcrumbs, options & specs ($5.80/1K Gold).",
           "url": "https://apify.com/studio001/coupang-product-detail-scraper?fpr=fp2m8h"
         },
         {
@@ -205,24 +205,6 @@
           "status": "live",
           "description": "Extract Musinsa Korea product reviews (무신사 리뷰) with star ratings, height/weight/gender, fit surveys, purchased size options & photos ($0 proxy).",
           "url": "https://apify.com/studio001/musinsa-reviews-scraper?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/amazon-bestsellers-scraper",
-          "status": "launching",
-          "description": "Extract ranked Amazon Best Sellers, Hot New Releases & Movers & Shakers (#1-#100) across US, UK, DE, JP & CA with ASINs, prices & ratings ($0 proxy).",
-          "url": "https://apify.com/studio001/amazon-bestsellers-scraper?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/aliexpress-search-scraper",
-          "status": "launching",
-          "description": "Extract structured AliExpress search products with USD/EUR/KRW prices, discounts, sold counts, ratings, store info & Choice flags ($0 proxy).",
-          "url": "https://apify.com/studio001/aliexpress-search-scraper?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/amazon-search-scraper",
-          "status": "launching",
-          "description": "Extract Amazon search results across US, UK, DE, JP & CA with ASIN, organic/SERP rank, price, discount %, ratings, exact reviews & boughtPastMonth ($0 proxy).",
-          "url": "https://apify.com/studio001/amazon-search-scraper?fpr=fp2m8h"
         }
       ]
     },
@@ -255,76 +237,16 @@
           "url": "https://apify.com/studio001/google-trends-keyword-intel-api?fpr=fp2m8h"
         },
         {
-          "name": "studio001/npm-pypi-package-health-intel-api",
-          "status": "live",
-          "description": "Inspect npm and PyPI packages for monthly downloads, SPDX licenses, release cadence, dependencies and PyPI vulnerabilities.",
-          "url": "https://apify.com/studio001/npm-pypi-package-health-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/github-trending-repos-intel-api",
-          "status": "live",
-          "description": "Track daily/weekly/monthly GitHub Trending repositories, star velocity, trending developers and direct repo stats.",
-          "url": "https://apify.com/studio001/github-trending-repos-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/huggingface-models-datasets-intel-api",
-          "status": "live",
-          "description": "Query Hugging Face Hub models, datasets and Spaces for downloads, likes, trendingScore, licenses, pipeline tags and SDK.",
-          "url": "https://apify.com/studio001/huggingface-models-datasets-intel-api?fpr=fp2m8h"
-        },
-        {
           "name": "studio001/keyword-autocomplete-multiengine-api",
           "status": "live",
           "description": "Expand seed keywords across Google, YouTube, Amazon and DuckDuckGo autocomplete with A-Z/questions expansion and search intent.",
           "url": "https://apify.com/studio001/keyword-autocomplete-multiengine-api?fpr=fp2m8h"
         },
         {
-          "name": "studio001/vscode-marketplace-extensions-api",
-          "status": "live",
-          "description": "Query Visual Studio Code Marketplace for extension install counts, ratings, versions, verified publisher domains and GitHub repos.",
-          "url": "https://apify.com/studio001/vscode-marketplace-extensions-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/wordpress-plugins-themes-intel-api",
-          "status": "live",
-          "description": "Query official WordPress.org 1.2 REST APIs for plugin and theme active installs, normalized 5-star ratings, downloads and PHP compatibility.",
-          "url": "https://apify.com/studio001/wordpress-plugins-themes-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/openfda-recalls-drugs-safety-api",
-          "status": "live",
-          "description": "Unify official openFDA drug, food and device enforcement recalls, FAERS safety events and Drugs@FDA approvals in one schema.",
-          "url": "https://apify.com/studio001/openfda-recalls-drugs-safety-api?fpr=fp2m8h"
-        },
-        {
           "name": "studio001/website-llms-txt-sitemap-ai-audit-api",
           "status": "live",
           "description": "Audit /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot) and XML sitemaps cleanly.",
           "url": "https://apify.com/studio001/website-llms-txt-sitemap-ai-audit-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/crates-io-rust-packages-intel-api",
-          "status": "live",
-          "description": "Search crates.io Rust packages for downloads, MSRV rust_version, Rust edition, SPDX licenses, sizes and reverse dependency counts.",
-          "url": "https://apify.com/studio001/crates-io-rust-packages-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/docker-hub-images-tags-intel-api",
-          "status": "live",
-          "description": "Search Docker Hub repositories and tags with pull counts, stars, multi-arch platforms (amd64/arm64), SHA-256 digests and sizes.",
-          "url": "https://apify.com/studio001/docker-hub-images-tags-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/osv-security-vulnerabilities-intel-api",
-          "status": "live",
-          "description": "Query Google OSV.dev across PyPI, npm, Go, crates.io, Maven, NuGet & Linux for CVEs, GHSAs, CVSS vectors and fixed versions.",
-          "url": "https://apify.com/studio001/osv-security-vulnerabilities-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/nuget-dotnet-packages-intel-api",
-          "status": "live",
-          "description": "Query official NuGet v3 AzureSearch & gzipped registrations for .NET downloads, SPDX licenses, target frameworks & advisories.",
-          "url": "https://apify.com/studio001/nuget-dotnet-packages-intel-api?fpr=fp2m8h"
         }
       ]
     },
@@ -351,18 +273,6 @@
           "url": "https://apify.com/studio001/website-tech-stack-whois-profiler?fpr=fp2m8h"
         },
         {
-          "name": "studio001/ycombinator-companies-founders-api",
-          "status": "live",
-          "description": "Search 6,400+ Y Combinator startups by batch/industry/hiring flag with live founder LinkedIn/X profiles and open roles.",
-          "url": "https://apify.com/studio001/ycombinator-companies-founders-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/hacker-news-show-hiring-intel-api",
-          "status": "live",
-          "description": "Search Hacker News stories, Show HN launches and parsed monthly Who's Hiring jobs (company, remote, salary, apply URLs).",
-          "url": "https://apify.com/studio001/hacker-news-show-hiring-intel-api?fpr=fp2m8h"
-        },
-        {
           "name": "studio001/enterprise-ats-workday-smartrecruiters-api",
           "status": "live",
           "description": "Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals.",
@@ -373,18 +283,6 @@
           "status": "live",
           "description": "Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries.",
           "url": "https://apify.com/studio001/remote-jobs-multi-board-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/us-federal-contracts-grants-api",
-          "status": "live",
-          "description": "Search USAspending.gov federal contracts/awards and Grants.gov open funding opportunities via official US Gov JSON APIs.",
-          "url": "https://apify.com/studio001/us-federal-contracts-grants-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/clinicaltrials-gov-studies-api",
-          "status": "live",
-          "description": "Search ClinicalTrials.gov REST API v2 for Phase 1-4 clinical studies, sponsors, interventions, enrollments and recruiting site locations.",
-          "url": "https://apify.com/studio001/clinicaltrials-gov-studies-api?fpr=fp2m8h"
         },
         {
           "name": "studio001/saramin-wanted-korea-jobs-api",
@@ -423,52 +321,10 @@
       "label": "Track SEC filings, insider trades and financial disclosures",
       "actors": [
         {
-          "name": "studio001/sec-edgar-filings-insider-api",
-          "status": "live",
-          "description": "Pull official SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider trading XML and US-GAAP XBRL key financials by ticker or CIK.",
-          "url": "https://apify.com/studio001/sec-edgar-filings-insider-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/polymarket-markets-orderbook-intel-api",
-          "status": "live",
-          "description": "Track active Polymarket prediction markets with live implied probabilities, 24h volume, liquidity and bid-ask spreads.",
-          "url": "https://apify.com/studio001/polymarket-markets-orderbook-intel-api?fpr=fp2m8h"
-        },
-        {
           "name": "studio001/dart-korea-filings-intel-api",
           "status": "live",
           "description": "Search official Korean FSS DART corporate disclosures across KOSPI, KOSDAQ and KONEX with rcpNo, XBRL flags and zero API keys.",
           "url": "https://apify.com/studio001/dart-korea-filings-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/dexscreener-pairs-tokens-intel-api",
-          "status": "live",
-          "description": "Track live DexScreener multi-chain DEX liquidity pools, USD prices, 24h txns, token boosts and profiles with zero API keys.",
-          "url": "https://apify.com/studio001/dexscreener-pairs-tokens-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/defillama-tvl-yields-intel-api",
-          "status": "live",
-          "description": "Query DefiLlama 9,100+ DeFi protocols TVL, chain TVLs, raises and 15,400+ yield pools APY with zero proxy cost.",
-          "url": "https://apify.com/studio001/defillama-tvl-yields-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/federal-register-us-regulations-api",
-          "status": "live",
-          "description": "Search official US Federal Register rules, proposed rules, notices & executive orders with CFR citations, dockets & comment deadlines.",
-          "url": "https://apify.com/studio001/federal-register-us-regulations-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/geckoterminal-dex-pools-tokens-api",
-          "status": "live",
-          "description": "Track live GeckoTerminal multi-chain DEX pools (trending, new, top & search) with reserves, 24h volume, FDV & buy/sell txns.",
-          "url": "https://apify.com/studio001/geckoterminal-dex-pools-tokens-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/worldbank-macro-indicators-data-api",
-          "status": "live",
-          "description": "Pull official World Bank v2 macroeconomic indicators (GDP, CPI inflation, population), indicator definitions and country profiles.",
-          "url": "https://apify.com/studio001/worldbank-macro-indicators-data-api?fpr=fp2m8h"
         }
       ]
     },
@@ -507,34 +363,10 @@
           "url": "https://apify.com/studio001/substack-newsletters-rag-api?fpr=fp2m8h"
         },
         {
-          "name": "studio001/pubmed-arxiv-research-rag-api",
-          "status": "live",
-          "description": "Search NCBI PubMed and arXiv papers with structured abstracts, DOIs, MeSH terms, PDF links and clean RAG Markdown.",
-          "url": "https://apify.com/studio001/pubmed-arxiv-research-rag-api?fpr=fp2m8h"
-        },
-        {
           "name": "studio001/google-patents-claims-intel-api",
           "status": "live",
           "description": "Search Google Patents and extract full abstracts, claim excerpts, assignees, inventors, CPC codes, citations and PDF URLs.",
           "url": "https://apify.com/studio001/google-patents-claims-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/podcast-rss-episodes-intel-api",
-          "status": "live",
-          "description": "Search Apple Podcasts and parse live RSS XML feeds for show metadata, MP3 audio URLs, show notes and transcript links.",
-          "url": "https://apify.com/studio001/podcast-rss-episodes-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/wikipedia-wikimedia-pageviews-intel-api",
-          "status": "live",
-          "description": "Pull official Wikimedia human pageviews timeseries, 7-day attention momentum and clean Wikipedia REST extracts for RAG and trend intel.",
-          "url": "https://apify.com/studio001/wikipedia-wikimedia-pageviews-intel-api?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/crossref-scholarly-citations-api",
-          "status": "live",
-          "description": "Search Crossref scholarly works, DOIs, citation counts, JATS-cleaned abstracts, funders and academic journals via Polite Pool.",
-          "url": "https://apify.com/studio001/crossref-scholarly-citations-api?fpr=fp2m8h"
         }
       ]
     },
@@ -559,12 +391,6 @@
           "status": "live",
           "description": "Extract verified Booking.com hotel reviews with pros/cons text, 1-10 guest scores, room type, stay dates & hotel replies (zero add-ons).",
           "url": "https://apify.com/studio001/booking-reviews-scraper?fpr=fp2m8h"
-        },
-        {
-          "name": "studio001/airbnb-listings-scraper",
-          "status": "launching",
-          "description": "Extract Airbnb stay listings with nightly & total prices, ratings, reviews, GPS coordinates, Guest Favorite badges & photos ($0 proxy).",
-          "url": "https://apify.com/studio001/airbnb-listings-scraper?fpr=fp2m8h"
         }
       ]
     }
