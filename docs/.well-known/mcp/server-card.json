@@ -99,7 +99,7 @@
     }
   ],
   "toolCount": 41,
-  "liveToolCount": 40,
+  "liveToolCount": 41,
   "domains": [
     "ecommerce",
     "competitive",
@@ -310,7 +310,7 @@
         },
         {
           "name": "studio001/naver-place-search-scraper",
-          "status": "launching",
+          "status": "live",
           "description": "Extract Naver Map & Naver Place business listings (네이버 지도·플레이스) with addresses, phones, GPS, ratings, visitor & blog reviews & booking links.",
           "url": "https://apify.com/studio001/naver-place-search-scraper?fpr=fp2m8h"
         }
@@ -341,7 +341,7 @@
         {
           "name": "studio001/instagram-reels-ai-transcript-hook-extractor",
           "status": "live",
-          "description": "Transcribe public Instagram Reels and extract the opening 3-second hook.",
+          "description": "Transcribe Reels from URLs, creator handles or datasets, with hook analytics, optional SRT, timestamped text and RAG chunks.",
           "url": "https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor?fpr=fp2m8h"
         },
         {

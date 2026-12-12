@@ -21,7 +21,7 @@
     "serverName": "io.github.studio001inc/studio001-agent-tools",
     "version": "2.0.3",
     "toolCount": 41,
-    "liveToolCount": 40,
+    "liveToolCount": 41,
     "llmsTxt": "https://studio001inc.github.io/studio001-agent-tools/llms.txt",
     "diagnosticUrl": "https://studio001inc.github.io/studio001-agent-tools/diagnostic.html",
     "mcpServerCard": "https://studio001inc.github.io/studio001-agent-tools/.well-known/mcp/server-card.json",

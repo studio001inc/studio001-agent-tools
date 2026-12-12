@@ -56,7 +56,7 @@ Lean MCP URL (no Store search, docs or tasks): https://mcp.apify.com/?tools=fetc
 - [studio001/trustpilot-reviews-scraper](https://apify.com/studio001/trustpilot-reviews-scraper?fpr=fp2m8h): Extract Trustpilot company reviews, verified badges, owner replies, dates & TrustScore in clean JSON with zero add-on fees. Price: $0.99 Free / $0.79 Gold per 1K.
 - [studio001/zillow-search-scraper](https://apify.com/studio001/zillow-search-scraper?fpr=fp2m8h): Scrape Zillow US real estate listings (for sale, for rent, recently sold) with price, Zestimate, beds, baths, sqft & lat/lng at 256MB RAM. Price: $1.40 Free / $0.95 Gold per 1K.
 - [studio001/naver-place-reviews-scraper](https://apify.com/studio001/naver-place-reviews-scraper?fpr=fp2m8h): Extract cursor-paginated Naver Place & Naver Map visitor reviews (네이버 플레이스 리뷰) with ratings, voted keywords, visit counts, photos & owner replies. Price: $0.99 Free / $0.70 Gold per 1K.
-- [studio001/naver-place-search-scraper](https://apify.com/studio001/naver-place-search-scraper?fpr=fp2m8h) (launching): Extract Naver Map & Naver Place business listings (네이버 지도·플레이스) with addresses, phones, GPS, ratings, visitor & blog reviews & booking links. Price: $0.59 / 1K Gold ($0.79 Free, verified on Cloud, launching next).
+- [studio001/naver-place-search-scraper](https://apify.com/studio001/naver-place-search-scraper?fpr=fp2m8h): Extract Naver Map & Naver Place business listings (네이버 지도·플레이스) with addresses, phones, GPS, ratings, visitor & blog reviews & booking links. Price: $0.79 Free / $0.59 Gold per 1K.
 
 ### Track SEC filings, insider trades and financial disclosures
 
@@ -65,7 +65,7 @@ Lean MCP URL (no Store search, docs or tasks): https://mcp.apify.com/?tools=fetc
 ### Turn video, newsletters and social posts into text for AI and RAG
 
 - [studio001/youtube-transcript-chapters-pro-api](https://apify.com/studio001/youtube-transcript-chapters-pro-api?fpr=fp2m8h): Turn YouTube videos into transcripts with chapters (plain text, SRT, VTT, chapter markdown) for RAG. Price: $2.00 Free / $1.20 Gold per 1K.
-- [studio001/instagram-reels-ai-transcript-hook-extractor](https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor?fpr=fp2m8h): Transcribe public Instagram Reels and extract the opening 3-second hook. Price: $5.00 Free / $3.80 Gold per 1K.
+- [studio001/instagram-reels-ai-transcript-hook-extractor](https://apify.com/studio001/instagram-reels-ai-transcript-hook-extractor?fpr=fp2m8h): Transcribe Reels from URLs, creator handles or datasets, with hook analytics, optional SRT, timestamped text and RAG chunks. Price: $5.00 Free / $3.80 Gold per 1K.
 - [studio001/youtube-channel-search-pro-api](https://apify.com/studio001/youtube-channel-search-pro-api?fpr=fp2m8h): Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds. Price: $2.50 Free / $1.50 Gold per 1K.
 - [studio001/naver-blog-cafe-pro-scraper](https://apify.com/studio001/naver-blog-cafe-pro-scraper?fpr=fp2m8h): Collect Korean Naver Blog and Naver Cafe posts by keyword, with comments. Price: $2.00 Free / $1.40 Gold per 1K.
 - [studio001/substack-newsletters-rag-api](https://apify.com/studio001/substack-newsletters-rag-api?fpr=fp2m8h): Extract Substack newsletter posts (custom domains or *.substack.com) into clean denoised RAG Markdown with engagement stats. Price: $0.50 Free / $0.40 Gold per 1K.

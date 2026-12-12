@@ -100,9 +100,11 @@ SAMPLE_INPUTS = {
         "outputFormats": ["plainText", "chapterMarkdown"],
     },
     "instagram-reels-ai-transcript-hook-extractor": {
-        "reelUrls": ["https://www.instagram.com/reel/DgNoup-u6oz/"],
+        "handles": ["nike", "ted"],
+        "maxReelsPerHandle": 10,
         "language": "auto",
-        "hookWindowSeconds": 3.5,
+        "includeSrt": True,
+        "chunkWords": 120,
     },
     "youtube-channel-search-pro-api": {
         "queries": ["AI automation"],

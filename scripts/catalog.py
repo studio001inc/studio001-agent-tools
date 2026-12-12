@@ -61,7 +61,7 @@ ACTORS = [
      "job": "Turn YouTube videos into transcripts with chapters (plain text, SRT, VTT, chapter markdown) for RAG.",
      "query": "youtube transcript", "must": ["transcript"]},
     {"slug": "instagram-reels-ai-transcript-hook-extractor", "group": "content", "status": "live",
-     "job": "Transcribe public Instagram Reels and extract the opening 3-second hook.",
+     "job": "Transcribe Reels from URLs, creator handles or datasets, with hook analytics, optional SRT, timestamped text and RAG chunks.",
      "query": "instagram reels transcript", "must": ["instagram", "transcri"]},
     {"slug": "youtube-channel-search-pro-api", "group": "content", "status": "live",
      "job": "Find YouTube channels by keyword and resolve @handles to channel IDs and RSS feeds.",
@@ -144,11 +144,9 @@ ACTORS = [
     {"slug": "musinsa-reviews-scraper", "group": "ecommerce", "status": "live",
      "job": "Extract Musinsa Korea product reviews (무신사 리뷰) with star ratings, height/weight/gender, fit surveys, purchased size options & photos ($0 proxy).",
      "query": "musinsa reviews", "must": ["musinsa"]},
-    {"slug": "naver-place-search-scraper", "group": "leads", "status": "launching",
+    {"slug": "naver-place-search-scraper", "group": "leads", "status": "live",
      "job": "Extract Naver Map & Naver Place business listings (네이버 지도·플레이스) with addresses, phones, GPS, ratings, visitor & blog reviews & booking links.",
-     "query": "naver place", "must": ["naver"],
-     "fallback_title": "Naver Place Search Scraper (네이버 지도·플레이스) · $0.79/1K",
-     "fallback_price": "$0.59 / 1K Gold ($0.79 Free, verified on Cloud, launching next)"},
+     "query": "naver place", "must": ["naver"]},
 ]
 
 
