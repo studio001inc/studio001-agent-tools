@@ -143,7 +143,7 @@
         {
           "name": "studio001/coupang-search-detail-pro-api",
           "status": "live",
-          "description": "Search Coupang (Korea) and pull product details: price, rating, organic rank, Rocket delivery flag.",
+          "description": "Chain Coupang search datasets into SKU details with seller, options, specifications, organic rank, Rocket, price and stock.",
           "url": "https://apify.com/studio001/coupang-search-detail-pro-api?fpr=fp2m8h"
         },
         {
@@ -179,7 +179,7 @@
         {
           "name": "studio001/coupang-search-scraper",
           "status": "live",
-          "description": "Search Coupang Korea (쿠팡 검색) with organic rankings, Rocket Delivery badges, KRW prices, discounts & ad filtering ($0.99/1K Free, $0.79/1K Gold).",
+          "description": "Track Coupang search, price, organic rank, reviews, Rocket and stock changes with previousDatasetId and onlyChanges ($0.99/1K Free, $0.79/1K Gold).",
           "url": "https://apify.com/studio001/coupang-search-scraper?fpr=fp2m8h"
         },
         {
