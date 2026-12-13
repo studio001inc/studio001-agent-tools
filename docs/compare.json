@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T15:00:19Z",
-  "finished_at": "2026-12-13T15:01:45Z",
+  "fetched_at": "2026-12-13T15:11:38Z",
+  "finished_at": "2026-12-13T15:13:03Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:22Z",
+      "fetched_at": "2026-12-13T15:11:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -111,7 +111,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:23Z",
+      "fetched_at": "2026-12-13T15:11:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -210,7 +210,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:26Z",
+      "fetched_at": "2026-12-13T15:11:45Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -308,7 +308,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:28Z",
+      "fetched_at": "2026-12-13T15:11:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -406,13 +406,13 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:31Z",
+      "fetched_at": "2026-12-13T15:11:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
-        "title": "Coupang Scraper (쿠팡 검색·상세) · $1.40/1K · Search & Detail",
+        "title": "Coupang Search & Detail API · datasetId · $1.40/1K",
         "url": "https://apify.com/studio001/coupang-search-detail-pro-api",
-        "description": "Zero-browser Coupang Korea Scraper (쿠팡 검색·상품 상세 스크래퍼, $1.40/1K Gold, 256MB RAM vs 2GB browsers). Extracts organicRank, Rocket Delivery badges, prices, discounts, unit prices, ratings, options & vendor IDs—$0 on failed queries.",
+        "description": "Coupang Korea search and SKU detail API with datasetId chaining, organicRank, Rocket badges, prices, ratings, seller, options and specifications. Search $1.40/1K Gold; detail $5.50/1K Gold; no item fee on failures.",
         "users30d": 3,
         "rating": 0,
         "reviews": 0,
@@ -505,7 +505,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:33Z",
+      "fetched_at": "2026-12-13T15:11:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -603,7 +603,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:35Z",
+      "fetched_at": "2026-12-13T15:11:53Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -701,7 +701,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:37Z",
+      "fetched_at": "2026-12-13T15:11:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -799,7 +799,7 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:39Z",
+      "fetched_at": "2026-12-13T15:11:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -897,7 +897,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:41Z",
+      "fetched_at": "2026-12-13T15:11:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -995,7 +995,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:43Z",
+      "fetched_at": "2026-12-13T15:12:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1093,7 +1093,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:45Z",
+      "fetched_at": "2026-12-13T15:12:03Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1192,7 +1192,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:46Z",
+      "fetched_at": "2026-12-13T15:12:05Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1291,7 +1291,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:48Z",
+      "fetched_at": "2026-12-13T15:12:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1389,7 +1389,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:50Z",
+      "fetched_at": "2026-12-13T15:12:09Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1487,7 +1487,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:52Z",
+      "fetched_at": "2026-12-13T15:12:11Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1586,7 +1586,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:54Z",
+      "fetched_at": "2026-12-13T15:12:13Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -1684,7 +1684,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:56Z",
+      "fetched_at": "2026-12-13T15:12:15Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -1782,7 +1782,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:00:58Z",
+      "fetched_at": "2026-12-13T15:12:17Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -1880,7 +1880,7 @@
         "chrome"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:00Z",
+      "fetched_at": "2026-12-13T15:12:19Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -1978,7 +1978,7 @@
         "workday"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:02Z",
+      "fetched_at": "2026-12-13T15:12:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
@@ -2076,7 +2076,7 @@
         "remote"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:04Z",
+      "fetched_at": "2026-12-13T15:12:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
@@ -2174,7 +2174,7 @@
         "app store"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:06Z",
+      "fetched_at": "2026-12-13T15:12:26Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
@@ -2272,7 +2272,7 @@
         "patent"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:08Z",
+      "fetched_at": "2026-12-13T15:12:28Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-patents-claims-intel-api",
@@ -2370,7 +2370,7 @@
         "keyword"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:10Z",
+      "fetched_at": "2026-12-13T15:12:30Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/keyword-autocomplete-multiengine-api",
@@ -2468,7 +2468,7 @@
         "play"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:12Z",
+      "fetched_at": "2026-12-13T15:12:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-play-apps-reviews-intel-api",
@@ -2566,7 +2566,7 @@
         "saramin"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:14Z",
+      "fetched_at": "2026-12-13T15:12:34Z",
       "our_search_position": 10,
       "ours": {
         "id": "studio001/saramin-wanted-korea-jobs-api",
@@ -2664,7 +2664,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:16Z",
+      "fetched_at": "2026-12-13T15:12:36Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/musinsa-kr-fashion-ranking-api",
@@ -2762,7 +2762,7 @@
         "korea"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:18Z",
+      "fetched_at": "2026-12-13T15:12:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/dart-korea-filings-intel-api",
@@ -2860,7 +2860,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:20Z",
+      "fetched_at": "2026-12-13T15:12:39Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-llms-txt-sitemap-ai-audit-api",
@@ -2958,13 +2958,13 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:22Z",
+      "fetched_at": "2026-12-13T15:12:41Z",
       "our_search_position": 7,
       "ours": {
         "id": "studio001/coupang-search-scraper",
-        "title": "Coupang Search Scraper (쿠팡 검색) · $0.99/1K",
+        "title": "Coupang Search & Price Change API (쿠팡) · $0.99/1K",
         "url": "https://apify.com/studio001/coupang-search-scraper",
-        "description": "Zero-browser Coupang Korea search scraper (쿠팡 검색) at 256MB RAM ($0.99/1K Free, $0.79/1K Gold, Platform costs included). Extracts Rocket Delivery, organicRank, prices, discounts, unit prices, ratings, reviews & SKU IDs via Unblocker—$0 on blocked runs, MCP ready.",
+        "description": "Coupang Korea search and incremental change feed ($0.99/1K Free, $0.79/1K Gold). Compare a previous dataset for price, rank, rating, review, Rocket and stock changes; emit only changes and chain results to SKU detail.",
         "users30d": 1,
         "rating": 0,
         "reviews": 0,
@@ -3056,7 +3056,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:24Z",
+      "fetched_at": "2026-12-13T15:12:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-product-detail-scraper",
@@ -3154,7 +3154,7 @@
         "oliveyoung"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:26Z",
+      "fetched_at": "2026-12-13T15:12:45Z",
       "our_search_position": 8,
       "ours": {
         "id": "studio001/oliveyoung-reviews-scraper",
@@ -3252,7 +3252,7 @@
         "shopify"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:28Z",
+      "fetched_at": "2026-12-13T15:12:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-store-products-scraper",
@@ -3350,7 +3350,7 @@
         "trustpilot"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:30Z",
+      "fetched_at": "2026-12-13T15:12:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/trustpilot-reviews-scraper",
@@ -3448,7 +3448,7 @@
         "flights"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:33Z",
+      "fetched_at": "2026-12-13T15:12:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-flights-scraper",
@@ -3546,7 +3546,7 @@
         "zillow"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:35Z",
+      "fetched_at": "2026-12-13T15:12:53Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/zillow-search-scraper",
@@ -3644,7 +3644,7 @@
         "booking"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:37Z",
+      "fetched_at": "2026-12-13T15:12:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/booking-reviews-scraper",
@@ -3742,7 +3742,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:39Z",
+      "fetched_at": "2026-12-13T15:12:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-reviews-scraper",
@@ -3840,7 +3840,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:41Z",
+      "fetched_at": "2026-12-13T15:13:00Z",
       "our_search_position": 2,
       "ours": {
         "id": "studio001/musinsa-reviews-scraper",
@@ -3896,7 +3896,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-13T15:01:43Z",
+      "fetched_at": "2026-12-13T15:13:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-search-scraper",

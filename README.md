@@ -128,7 +128,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/google-flights-scraper`](https://apify.com/studio001/google-flights-scraper?fpr=fp2m8h) | Extract real-time Google Flights fares, airlines, flight numbers, stops, layovers, durations, CO2 emissions & booking tokens at $0 proxy cost. | $0.99 Free / $0.70 Gold per 1K (event: Google Flights itinerary scraped) | Live |
 | [`studio001/booking-reviews-scraper`](https://apify.com/studio001/booking-reviews-scraper?fpr=fp2m8h) | Extract verified Booking.com hotel reviews with pros/cons text, 1-10 guest scores, room type, stay dates & hotel replies (zero add-ons). | $1.40 Free / $0.95 Gold per 1K (event: Booking.com review extracted) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-13T15:00:19Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-13T15:11:38Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Glama MCP Directory
