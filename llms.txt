@@ -47,7 +47,7 @@ Lean MCP URL (no Store search, docs or tasks): https://mcp.apify.com/?tools=fetc
 
 ### Build and verify B2B lead lists
 
-- [studio001/b2b-email-finder-smtp-mx-verifier](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier?fpr=fp2m8h): Verify B2B email deliverability with MX, SMTP and DNS (SPF/DMARC) checks. Price: $0.75 Free / $0.49 Gold per 1K.
+- [studio001/b2b-email-finder-smtp-mx-verifier](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier?fpr=fp2m8h): Chain any Apify dataset to verify emails with MX, SMTP, SPF/DMARC and catch-all checks. No start fee. Price: $0.75 Free / $0.49 Gold per 1K.
 - [studio001/ats-jobs-direct-api](https://apify.com/studio001/ats-jobs-direct-api?fpr=fp2m8h): Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals. Price: $2.00 Free / $1.20 Gold per 1K.
 - [studio001/website-tech-stack-whois-profiler](https://apify.com/studio001/website-tech-stack-whois-profiler?fpr=fp2m8h): Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness. Price: $3.00 Free / $2.00 Gold per 1K.
 - [studio001/enterprise-ats-workday-smartrecruiters-api](https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api?fpr=fp2m8h): Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals. Price: $2.00 Free / $1.20 Gold per 1K.
