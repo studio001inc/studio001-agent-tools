@@ -20,6 +20,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (studio001-agent-tools link check)"}
 LAUNCHING = {store_url(a["slug"]) for a in ACTORS if a["status"] == "launching"}
 SKIP_HOSTS = ("mcp.apify.com",)  # API endpoints, not pages (need auth)
+# Search-engine ownership files (Naver Search Advisor, Google) are one-line tokens, not storefront pages.
+OWNERSHIP_FILE = re.compile(r"^(naver[0-9a-f]{32}|google[0-9a-f]{16})\.html$")
 
 
 class Hrefs(html.parser.HTMLParser):
@@ -94,7 +96,11 @@ def main():
         base = src.parent
         for link in md_links(src.read_text(encoding="utf-8")):
             links.setdefault(link, set()).add((src, base))
-    html_pages = sorted((ROOT / "docs").glob("*.html"))
+    html_pages = sorted(p for p in (ROOT / "docs").glob("*.html") if not OWNERSHIP_FILE.match(p.name))
+    for token_file in sorted(p for p in (ROOT / "docs").glob("*.html") if OWNERSHIP_FILE.match(p.name)):
+        body = token_file.read_text(encoding="utf-8").strip()
+        if token_file.name not in body or "<" in body:
+            failures.append(f"{token_file.relative_to(ROOT)} is not a bare ownership token file")
     for req_name in ("index.html", "diagnostic.html"):
         if not (ROOT / "docs" / req_name).exists():
             failures.append(f"docs/{req_name} missing")
