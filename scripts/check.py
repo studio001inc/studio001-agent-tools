@@ -81,6 +81,12 @@ def main():
         if not (ROOT / "docs" / crawl).exists():
             failures.append(f"docs/{crawl} missing")
 
+    snapshot = (ROOT / "endpoint" / "src" / "tools.js").read_text(encoding="utf-8")
+    stale = [a["slug"] for a in ACTORS if f'"name": "studio001--{a["slug"]}"' not in snapshot]
+    if stale:
+        failures.append(f"endpoint/src/tools.js lacks {len(stale)} catalog Actors ({', '.join(stale[:3])}...): "
+                        "run `npm run sync-tools` and `npm test` in endpoint/, then deploy the Worker")
+
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     if mcp_url() not in readme:
         failures.append("README.md does not contain the exact pinned URL from catalog.mcp_url()")

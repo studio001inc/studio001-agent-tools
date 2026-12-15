@@ -1,0 +1,16 @@
+{
+  "name": "studio001-agent-tools-endpoint",
+  "private": true,
+  "description": "Open MCP endpoint for Studio 001 Apify Agent Tools: tool listing without a token, tool calls with the caller's Apify token.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "npx --yes wrangler@4 dev",
+    "deploy": "npx --yes wrangler@4 deploy",
+    "sync-tools": "node scripts/sync-tools.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

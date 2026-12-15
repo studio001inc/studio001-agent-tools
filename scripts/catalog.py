@@ -160,6 +160,11 @@ def store_url(slug):
 
 FULL_TOOLS = ["actors", "docs", "tasks"]
 LEAN_TOOLS = ["fetch-actor-details"]
+# Tools of FULL_TOOLS that mcp.apify.com serves without an Apify account (Apify MCP server README).
+NO_ACCOUNT_TOOLS = ["search-actors", "fetch-actor-details", "search-apify-docs", "fetch-apify-docs"]
+# endpoint/ (Cloudflare Worker): answers initialize and tools/list without a token, relays tool
+# calls to mcp_url() with the caller's own Apify token. Published to the Official MCP Registry.
+OPEN_MCP_URL = "https://agent-tools.studio001.dev/mcp"
 
 
 def mcp_url(lean=False):

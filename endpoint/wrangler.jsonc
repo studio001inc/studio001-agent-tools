@@ -1,0 +1,19 @@
+{
+  "name": "agent-tools",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "agent-tools.studio001.dev",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "GLAMA_CLAIM": "glama_claim_JGeqhTqkLM1M6UYfPYl5wtPoAR6cL9Ow"
+  }
+}

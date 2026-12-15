@@ -36,6 +36,17 @@ categories go in the same comma-separated `tools` parameter.
 `https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper`.
 The full lean URL is in [`configs/lean_url.json`](./configs/lean_url.json).
 
+## Open endpoint (tool list without a token)
+
+```
+https://agent-tools.studio001.dev/mcp
+```
+
+- `initialize` and `tools/list` answer without credentials, so MCP directories and health checks can read every tool schema of the pinned URL. This is the URL published to the Official MCP Registry as `dev.studio001/agent-tools` and `io.github.studio001inc/studio001-agent-tools`.
+- `search-actors`, `fetch-actor-details`, `search-apify-docs` and `fetch-apify-docs` also run without a token. Every other tool runs on **your** Apify account: send your own token as `Authorization: Bearer <APIFY_TOKEN>`, and the endpoint relays it to `mcp.apify.com` for that call and stores nothing.
+- Want Apify OAuth sign-in instead of a token? Use the pinned URL above.
+- The endpoint is the small Cloudflare Worker in [`endpoint/`](./endpoint). `npm test` runs its checks, and `npm run sync-tools` refreshes the tool snapshot from `mcp.apify.com` with your `APIFY_TOKEN`.
+
 ## Install
 
 Get a token first: Apify Console, **Settings > API & Integrations**, then `export APIFY_TOKEN="apify_api_..."`.
