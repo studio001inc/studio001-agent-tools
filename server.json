@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.studio001inc/studio001-agent-tools",
   "title": "Studio 001 Apify Agent Tools",
-  "description": "41 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
+  "description": "41 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B leads, ads, travel, RAG.",
   "version": "2.0.3",
-  "websiteUrl": "https://studio001inc.github.io/studio001-agent-tools/",
+  "websiteUrl": "https://studio001.dev/",
   "icons": [
     {
-      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-icon-96-dark.png",
+      "src": "https://studio001.dev/assets/studio001-icon-96-dark.png",
       "mimeType": "image/png",
       "sizes": [
         "96x96"
@@ -15,7 +15,7 @@
       "theme": "dark"
     },
     {
-      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-icon-96-light.png",
+      "src": "https://studio001.dev/assets/studio001-icon-96-light.png",
       "mimeType": "image/png",
       "sizes": [
         "96x96"
@@ -23,7 +23,7 @@
       "theme": "light"
     },
     {
-      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-mark-dark.svg",
+      "src": "https://studio001.dev/assets/studio001-mark-dark.svg",
       "mimeType": "image/svg+xml",
       "sizes": [
         "any"
@@ -31,7 +31,7 @@
       "theme": "dark"
     },
     {
-      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-mark-light.svg",
+      "src": "https://studio001.dev/assets/studio001-mark-light.svg",
       "mimeType": "image/svg+xml",
       "sizes": [
         "any"

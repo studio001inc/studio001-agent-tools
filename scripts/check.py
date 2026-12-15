@@ -70,10 +70,14 @@ def main():
             failures.append(f"JSON {p.relative_to(ROOT)}: {e}")
     print("json files checked")
 
-    srv = json.loads((ROOT / "server.json").read_text(encoding="utf-8"))
-    srv_desc = srv.get("description") or ""
-    if len(srv_desc) > 100:
-        failures.append(f"server.json description exceeds 100 chars ({len(srv_desc)}): {srv_desc}")
+    for srv_path in [ROOT / "server.json"] + sorted((ROOT / "registry").glob("*/server.json")):
+        srv = json.loads(srv_path.read_text(encoding="utf-8"))
+        srv_desc = srv.get("description") or ""
+        if len(srv_desc) > 100:
+            failures.append(f"{srv_path.relative_to(ROOT)} description exceeds 100 chars ({len(srv_desc)}): {srv_desc}")
+    for crawl in ("robots.txt", "sitemap.xml"):
+        if not (ROOT / "docs" / crawl).exists():
+            failures.append(f"docs/{crawl} missing")
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     if mcp_url() not in readme:

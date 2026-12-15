@@ -10,10 +10,10 @@ Every Actor is pay-per-event on Apify: you pay per delivered item at the price s
 and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and current prices live at
 [apify.com/studio001](https://apify.com/studio001?fpr=fp2m8h).
 
-- **Free instant DNS / B2B email diagnostic (zero login):** [run live in your browser](https://studio001inc.github.io/studio001-agent-tools/diagnostic.html)
+- **Free instant DNS / B2B email diagnostic (zero login):** [run live in your browser](https://studio001.dev/diagnostic.html)
   (100% client-side MX, SPF, DMARC, DNS-inferred SaaS tech stack and IANA RDAP age check — no signup, no cookies).
-- **Interactive MCP & API config builder:** [build Claude/Cursor MCP, Standby cURL, Python & n8n configs](https://studio001inc.github.io/studio001-agent-tools/#mcp-builder)
-- **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://studio001inc.github.io/studio001-agent-tools/#compare)
+- **Interactive MCP & API config builder:** [build Claude/Cursor MCP, Standby cURL, Python & n8n configs](https://studio001.dev/#mcp-builder)
+- **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://studio001.dev/#compare)
   (live prices, 30-day users, ratings, including where competitors are cheaper or more established).
 - **MCP Directory listings:** [Glama Connector](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools) · [Glama Server](https://glama.ai/mcp/servers/studio001inc/studio001-agent-tools) · [Serverdex (Grade A)](https://serverdex.io/server/io-github-studio001inc-studio001-agent-tools)
 - **Machine-readable summary:** [`llms.txt`](./llms.txt)
@@ -133,7 +133,7 @@ _Prices read live from the Apify Store API at 2026-12-14T15:08:48Z (UTC). The St
 
 ## Glama MCP Directory
 
-Studio 001 Agent Tools is published on the Official MCP Registry (`io.github.studio001inc/studio001-agent-tools`) and indexed on Glama:
+Studio 001 Agent Tools is published on the Official MCP Registry as [`dev.studio001/agent-tools`](https://registry.modelcontextprotocol.io/v0/servers?search=dev.studio001) (also `io.github.studio001inc/studio001-agent-tools`) and indexed on Glama:
 
 - **Glama Connector:** [glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools)
 - **Glama Server:** [glama.ai/mcp/servers/studio001inc/studio001-agent-tools](https://glama.ai/mcp/servers/studio001inc/studio001-agent-tools)

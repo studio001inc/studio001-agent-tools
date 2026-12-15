@@ -10,7 +10,7 @@ FPR = "fp2m8h"
 STORE_BASE = "https://apify.com/studio001"
 STORE_PROFILE_URL = f"{STORE_BASE}?fpr={FPR}"
 REPO_URL = "https://github.com/studio001inc/studio001-agent-tools"
-PAGES_URL = "https://studio001inc.github.io/studio001-agent-tools/"
+PAGES_URL = "https://studio001.dev/"
 CONTACT = "studio001.kr@gmail.com"
 
 GROUPS = [

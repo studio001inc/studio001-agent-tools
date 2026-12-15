@@ -58,15 +58,15 @@
       "supported": true
     }
   },
-  "website": "https://studio001inc.github.io/studio001-agent-tools/",
-  "websiteUrl": "https://studio001inc.github.io/studio001-agent-tools/",
+  "website": "https://studio001.dev/",
+  "websiteUrl": "https://studio001.dev/",
   "repository": {
     "url": "https://github.com/studio001inc/studio001-agent-tools",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-icon-96-dark.png",
+      "src": "https://studio001.dev/assets/studio001-icon-96-dark.png",
       "mimeType": "image/png",
       "sizes": [
         "96x96"
@@ -74,7 +74,7 @@
       "theme": "dark"
     },
     {
-      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-icon-96-light.png",
+      "src": "https://studio001.dev/assets/studio001-icon-96-light.png",
       "mimeType": "image/png",
       "sizes": [
         "96x96"
@@ -82,7 +82,7 @@
       "theme": "light"
     },
     {
-      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-mark-dark.svg",
+      "src": "https://studio001.dev/assets/studio001-mark-dark.svg",
       "mimeType": "image/svg+xml",
       "sizes": [
         "any"
@@ -90,7 +90,7 @@
       "theme": "dark"
     },
     {
-      "src": "https://studio001inc.github.io/studio001-agent-tools/assets/studio001-mark-light.svg",
+      "src": "https://studio001.dev/assets/studio001-mark-light.svg",
       "mimeType": "image/svg+xml",
       "sizes": [
         "any"
@@ -109,8 +109,8 @@
     "travel"
   ],
   "contact": "hello@studio001.co.kr",
-  "llmsTxt": "https://studio001inc.github.io/studio001-agent-tools/llms.txt",
-  "agentSkillsIndex": "https://studio001inc.github.io/studio001-agent-tools/.well-known/agent-skills/index.json",
+  "llmsTxt": "https://studio001.dev/llms.txt",
+  "agentSkillsIndex": "https://studio001.dev/.well-known/agent-skills/index.json",
   "actors": [
     {
       "domain": "ecommerce",

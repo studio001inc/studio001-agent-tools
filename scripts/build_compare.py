@@ -525,6 +525,19 @@ def render_llms(data):
     return "\n".join(out) + "\n"
 
 
+def write_crawl_files(data):
+    """robots.txt and sitemap.xml at the custom-domain root (the github.io project path could not own them)."""
+    base = PAGES_URL.rstrip("/")
+    lastmod = data["fetched_at"][:10]
+    pages = [f"{base}/", f"{base}/diagnostic.html"]
+    urls = "".join(f"  <url><loc>{u}</loc><lastmod>{lastmod}</lastmod></url>\n" for u in pages)
+    (ROOT / "docs" / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n", encoding="utf-8")
+    (ROOT / "docs" / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Build Studio 001 GitHub Pages site, compare.json, README table and llms.txt.")
     ap.add_argument("--from-cache", action="store_true", help="Reuse existing docs/compare.json instead of fetching live Store API.")
@@ -548,6 +561,7 @@ def main():
     llms_body = render_llms(data)
     (ROOT / "llms.txt").write_text(llms_body, encoding="utf-8")
     (ROOT / "docs" / "llms.txt").write_text(llms_body, encoding="utf-8")
+    write_crawl_files(data)
     print("fetched_at", data["fetched_at"], "finished_at", data["finished_at"])
     for r in data["rows"]:
         print(f"{r['slug']}: status={r['status']} pos={r['our_search_position']} comps={[c['id'] for c in r['competitors']]}")

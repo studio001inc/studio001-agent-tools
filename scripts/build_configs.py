@@ -134,34 +134,38 @@ def main():
                       "description": "Create one in Apify Console > Settings > API & Integrations.",
                       "envVar": "APIFY_TOKEN", "sensitive": True}]})
 
-    write("server.json", {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "io.github.studio001inc/studio001-agent-tools",
-        "title": "Studio 001 Apify Agent Tools",
-        "description": f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B, YC, SEC, RAG.",
-        "version": VERSION,
-        "websiteUrl": PAGES_URL,
-        "icons": ICONS,
-        "repository": {"url": REPO_URL, "source": "github"},
-        "remotes": [{
-            "type": "streamable-http",
-            "url": URL,
-            "headers": [{
-                "name": "Authorization",
-                "description": "Apify API token (Bearer auth)",
-                "value": "Bearer {apify_token}",
-                "isRequired": True,
-                "isSecret": True,
-                "variables": {
-                    "apify_token": {
-                        "description": "Apify API token from Console > Settings > API & Integrations",
-                        "isRequired": True,
-                        "isSecret": True,
-                    }
-                },
+    # Two Official MCP Registry names share one body: io.github.* is published by the tag workflow
+    # (GitHub OIDC), dev.studio001/* by `mcp-publisher login dns --domain studio001.dev` by hand.
+    for rel, server_name in (("server.json", "io.github.studio001inc/studio001-agent-tools"),
+                             ("registry/dev.studio001/server.json", "dev.studio001/agent-tools")):
+        write(rel, {
+            "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+            "name": server_name,
+            "title": "Studio 001 Apify Agent Tools",
+            "description": f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B leads, ads, travel, RAG.",
+            "version": VERSION,
+            "websiteUrl": PAGES_URL,
+            "icons": ICONS,
+            "repository": {"url": REPO_URL, "source": "github"},
+            "remotes": [{
+                "type": "streamable-http",
+                "url": URL,
+                "headers": [{
+                    "name": "Authorization",
+                    "description": "Apify API token (Bearer auth)",
+                    "value": "Bearer {apify_token}",
+                    "isRequired": True,
+                    "isSecret": True,
+                    "variables": {
+                        "apify_token": {
+                            "description": "Apify API token from Console > Settings > API & Integrations",
+                            "isRequired": True,
+                            "isSecret": True,
+                        }
+                    },
+                }],
             }],
-        }],
-    })
+        })
 
     # Ensure GitHub Pages serves docs/.well-known/* dot-directories without Jekyll stripping them.
     nojekyll = ROOT / "docs" / ".nojekyll"
