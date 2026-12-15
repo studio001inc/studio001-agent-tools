@@ -185,7 +185,7 @@
         {
           "name": "studio001/coupang-product-detail-scraper",
           "status": "live",
-          "description": "Extract Coupang Korea product details (쿠팡 상세): Rocket Wow, seller, stock, unit price, breadcrumbs, options & specs ($5.80/1K Gold).",
+          "description": "Extract SKU-exact Coupang Korea details (쿠팡 상세) with #56 search datasetId chaining, price/seller/stock diffs, Rocket Wow, options & specs ($5.80/1K Gold).",
           "url": "https://apify.com/studio001/coupang-product-detail-scraper?fpr=fp2m8h"
         },
         {
@@ -377,7 +377,7 @@
         {
           "name": "studio001/google-hotels-multi-ota-monitor",
           "status": "live",
-          "description": "Compare hotel prices across Booking.com, Expedia, Agoda and official sites from Google Hotels.",
+          "description": "Audit Google Hotels OTA rate parity, direct-vs-OTA gaps, multi-date curves, watched-hotel datasetId re-checks and price-drop diffs.",
           "url": "https://apify.com/studio001/google-hotels-multi-ota-monitor?fpr=fp2m8h"
         },
         {
