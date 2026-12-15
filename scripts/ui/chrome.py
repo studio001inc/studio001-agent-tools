@@ -16,6 +16,9 @@ BRAND_MARK_SVG = (
     '</svg>'
 )
 
+# Naver Search Advisor ownership check for https://studio001.dev (HTML tag method).
+NAVER_SITE_VERIFICATION = "4ec6eb2ccfde6f5cd2716c0feb70323f040ea6ee"
+
 THEME_BOOT_SCRIPT = (
     '<script>(function(){try{var t=localStorage.getItem("s001_theme");'
     'if(t==="light")document.documentElement.setAttribute("data-theme","light");'
@@ -34,6 +37,7 @@ def render_head_meta(title, description, canonical):
         f'<meta name="description" content="{esc(description)}">',
         f'<link rel="canonical" href="{esc(canonical)}">',
         '<meta name="theme-color" content="#0B0E0D">',
+        f'<meta name="naver-site-verification" content="{NAVER_SITE_VERIFICATION}">',
         '<link rel="icon" href="./assets/studio001-favicon.svg" type="image/svg+xml">',
         '<link rel="icon" href="./favicon.ico" sizes="any">',
         '<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">',
