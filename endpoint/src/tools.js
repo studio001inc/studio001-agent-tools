@@ -10123,15 +10123,15 @@ export default [
   {
     "name": "studio001--b2b-email-finder-smtp-mx-verifier",
     "title": "studio001/b2b-email-finder-smtp-mx-verifier",
-    "description": "This tool calls the Actor \"studio001/b2b-email-finder-smtp-mx-verifier\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Bulk email verifier and B2B finder with dataset chaining, MX/SPF/DMARC and catch-all SMTP. No start fee; $0 for invalid, syntax-bad or unfound emails. $0.75/1K Free; $0.49/1K Gold.",
+    "description": "This tool calls the Actor \"studio001/b2b-email-finder-smtp-mx-verifier\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Validate emails by syntax, disposable domain and MX, SPF and DMARC records, chain any Apify dataset, harvest public contacts and suggest the likeliest corporate address for a name. Apify blocks port 25, so mailboxes are not SMTP-checked unless you add your own relay; unchecked results cost $0.",
     "inputSchema": {
-      "title": "B2B Email Finder & SMTP/MX Verifier Input",
+      "title": "Email Validator & B2B Email Finder Input",
       "type": "object",
       "properties": {
         "emailsToVerify": {
           "title": "Emails to Verify Directly",
           "type": "array",
-          "description": "Email addresses to check by syntax, MX, catch-all and SMTP. Comma/newline strings are also accepted.\nExample values: [\"security@stripe.com\"]",
+          "description": "Email addresses to check by syntax, disposable domain and MX, SPF and DMARC records. Comma/newline strings are also accepted.\nExample values: [\"security@stripe.com\"]",
           "maxItems": 5000,
           "example": [
             "security@stripe.com",
@@ -10139,7 +10139,7 @@ export default [
           ],
           "items": {
             "title": "Emails to Verify Directly",
-            "description": "Email addresses to check by syntax, MX, catch-all and SMTP. Comma/newline strings are also accepted.",
+            "description": "Email addresses to check by syntax, disposable domain and MX, SPF and DMARC records. Comma/newline strings are also accepted.",
             "type": "string"
           },
           "examples": [
@@ -10184,9 +10184,9 @@ export default [
           }
         },
         "leads": {
-          "title": "Leads to Find & Verify",
+          "title": "Leads to Find & Check",
           "type": "array",
-          "description": "Optional {firstName, lastName, domain} rows for ranked corporate pattern discovery. Stops on the first valid or catch-all match.",
+          "description": "Optional {firstName, lastName, domain} rows. Without an SMTP route the Actor returns the likeliest corporate address pattern, marked mx_valid_smtp_unchecked; with your own relay it stops on the first valid or catch-all match.",
           "maxItems": 5000,
           "default": [],
           "example": [
@@ -10197,8 +10197,8 @@ export default [
             }
           ],
           "items": {
-            "title": "Leads to Find & Verify",
-            "description": "Optional {firstName, lastName, domain} rows for ranked corporate pattern discovery. Stops on the first valid or catch-all match.",
+            "title": "Leads to Find & Check",
+            "description": "Optional {firstName, lastName, domain} rows. Without an SMTP route the Actor returns the likeliest corporate address pattern, marked mx_valid_smtp_unchecked; with your own relay it stops on the first valid or catch-all match.",
             "type": "object"
           }
         },
@@ -10254,7 +10254,7 @@ export default [
         "crawlPublicPages": {
           "title": "Harvest Public Contact Pages",
           "type": "boolean",
-          "description": "For domain audits, inspect public contact, legal and privacy pages and verify up to 3 discovered contacts per domain.\nExample values: true",
+          "description": "For domain audits, inspect public contact, legal and privacy pages and check up to 3 discovered contacts per domain.\nExample values: true",
           "default": true,
           "examples": [
             true
@@ -10274,7 +10274,7 @@ export default [
         "smtpMode": {
           "title": "SMTP Probe Mode",
           "type": "string",
-          "description": "auto selects the available route; mx_only skips SMTP and returns DNS intelligence. Advanced raw-JSON inputs smtpRelayUrl, smtpRelayToken, heloDomain and fromEmail remain supported.\nExample values: \"auto\"",
+          "description": "auto checks syntax, disposable domains and MX/SPF/DMARC and ends there (status mx_valid_smtp_unchecked); it adds an SMTP mailbox check only when you pass your own smtpRelayUrl in raw JSON. mx_only never runs SMTP. relay needs smtpRelayUrl. direct needs outbound port 25, which Apify Cloud blocks, so on Apify it ends at once with a smtp_route_unavailable row.\nExample values: \"auto\"",
           "enum": [
             "auto",
             "direct",
@@ -10283,9 +10283,9 @@ export default [
           ],
           "enumTitles": [
             "Auto (Recommended)",
-            "Direct TCP Port 25",
-            "Configured HTTP Relay",
-            "MX / DNS Only"
+            "Direct TCP port 25 (blocked on Apify Cloud)",
+            "Your own HTTP relay (needs smtpRelayUrl)",
+            "MX / DNS only"
           ],
           "default": "auto",
           "examples": [
@@ -10463,6 +10463,12 @@ export default [
                           ]
                         },
                         "hasDmarc": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "smtpChecked": {
                           "type": [
                             "boolean",
                             "null"
@@ -13574,30 +13580,58 @@ export default [
     "inputSchema": {
       "title": "Google Hotels Multi-OTA Monitor Input",
       "type": "object",
+      "required": [],
       "properties": {
         "queries": {
           "title": "Search Queries",
           "type": "array",
-          "description": "**REQUIRED** List of Google Hotels location or property queries (e.g., [\"hotels in Tokyo\", \"hotels in Paris\"]). Also accepts newline-separated strings or aliases (locations, searchQuery).\nExample values: [\"hotels in Tokyo\"]",
+          "description": "List of Google Hotels location or property queries (e.g., [\"hotels in Tokyo\", \"hotels in Paris\"]). Also accepts newline-separated strings or aliases (locations, searchQuery). Zero-config default runs immediately.\nExample values: [\"hotels in Tokyo\"]",
+          "default": [
+            "hotels in Tokyo"
+          ],
           "example": [
             "hotels in Tokyo",
             "hotels in Paris"
           ],
           "items": {
             "title": "Search Queries",
-            "description": "**REQUIRED** List of Google Hotels location or property queries (e.g., [\"hotels in Tokyo\", \"hotels in Paris\"]). Also accepts newline-separated strings or aliases (locations, searchQuery).",
+            "description": "List of Google Hotels location or property queries (e.g., [\"hotels in Tokyo\", \"hotels in Paris\"]). Also accepts newline-separated strings or aliases (locations, searchQuery). Zero-config default runs immediately.",
             "type": "string"
           },
           "examples": [
             "hotels in Tokyo"
-          ],
-          "minItems": 1
+          ]
         },
         "location": {
           "title": "Single Location Alias",
           "type": "string",
           "description": "Optional single city or destination string (automatically normalized to \"hotels in <location>\" if queries is omitted).",
           "example": "Kyoto"
+        },
+        "inputDatasetId": {
+          "title": "Watched Hotels Dataset ID (Chain Previous Run)",
+          "type": "string",
+          "description": "Optional Apify Dataset ID from an earlier Google Hotels run. Re-checks ONLY hotels with a valid entityKey directly across your new stay dates without re-scraping city pages. Grants READ access automatically. Alias: datasetId.",
+          "resourceType": "dataset",
+          "nullable": true,
+          "example": "a1b2c3d4e5f6g7h8i"
+        },
+        "datasetItems": {
+          "title": "Inline Watched Hotels (n8n / Make / API)",
+          "type": "array",
+          "description": "Optional JSON array of hotel objects containing entityKey (and optional name/query) to re-check directly without creating an intermediate dataset.",
+          "example": [
+            {
+              "entityKey": "ChgI...",
+              "name": "Hotel Gracery Shinjuku",
+              "query": "hotels in Tokyo"
+            }
+          ],
+          "items": {
+            "title": "Inline Watched Hotels (n8n / Make / API)",
+            "description": "Optional JSON array of hotel objects containing entityKey (and optional name/query) to re-check directly without creating an intermediate dataset.",
+            "type": "object"
+          }
         },
         "checkIn": {
           "title": "Check-in Date (YYYY-MM-DD)",
@@ -13612,6 +13646,22 @@ export default [
           "description": "Check-out date in ISO format YYYY-MM-DD (also accepts checkOutDate). Defaults to checkIn + 2 nights (preserving requested stay length when clamping).",
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
           "example": "2027-03-17"
+        },
+        "checkInOffsetsDays": {
+          "title": "Multi-Date Booking Horizon Offsets (Days)",
+          "type": "array",
+          "description": "Optional list of day offsets from checkIn (up to 12 values, 0-365, e.g. [0, 7, 14, 30]) to sweep forward ADR and rate-parity curves across multiple lead times in a single run while keeping stay length constant.",
+          "default": [],
+          "example": [
+            0,
+            7,
+            14
+          ],
+          "items": {
+            "title": "Multi-Date Booking Horizon Offsets (Days)",
+            "description": "Optional list of day offsets from checkIn (up to 12 values, 0-365, e.g. [0, 7, 14, 30]) to sweep forward ADR and rate-parity curves across multiple lead times in a single run while keeping stay length constant.",
+            "type": "object"
+          }
         },
         "adults": {
           "title": "Adults",
@@ -13669,7 +13719,7 @@ export default [
         "maxResultsPerQuery": {
           "title": "Max Hotels Per Query",
           "type": "integer",
-          "description": "Maximum number of unique hotels to collect per query (auto-paginates 20 results per RPC page up to 200).\nExample values: 20",
+          "description": "Maximum number of unique hotels to collect per query and stay date (auto-paginates 20 results per page up to 200).\nExample values: 20",
           "default": 20,
           "minimum": 1,
           "maximum": 200,
@@ -13708,9 +13758,15 @@ export default [
           }
         },
         "includeAllOtaOffers": {
-          "title": "Include Multi-OTA Price Breakdown",
+          "title": "Include Multi-OTA Price Breakdown & Parity Metrics",
           "type": "boolean",
-          "description": "When true, issues per-entity AtySUc lookups to extract full OTA rate matrices (Booking.com, Expedia, Agoda, Hotels.com, Trip.com, Official Site) with roomName, freeCancellation, and bookingUrl.",
+          "description": "When true, fetches per-hotel OTA rate matrices (Booking.com, Expedia, Agoda, Hotels.com, Trip.com, Official Site) and computes rateParityStatus, parityGapAmount, parityGapPct, and freeCancellationAvailable.",
+          "default": false
+        },
+        "freeCancellationOnly": {
+          "title": "Free Cancellation Offers Only",
+          "type": "boolean",
+          "description": "When true (with includeAllOtaOffers enabled or watched-hotel re-checks), returns only hotels offering at least one free-cancellation OTA rate.",
           "default": false
         },
         "maxOtaEntitiesPerQuery": {
@@ -13720,6 +13776,20 @@ export default [
           "default": 0,
           "minimum": 0,
           "maximum": 200
+        },
+        "previousDatasetId": {
+          "title": "Previous Snapshot Dataset ID",
+          "type": "string",
+          "description": "Optional Apify Dataset ID from a prior run (up to 10,000 rows). Matches by (entityKey, checkIn) first, then falls back to entityKey for rolling schedules. Adds priceChangeAmount, priceChangePct, isPriceDrop, lowestOtaChanged, and parityStatusChanged.",
+          "resourceType": "dataset",
+          "nullable": true,
+          "example": "x9y8z7w6v5u4t3s2r"
+        },
+        "onlyChanges": {
+          "title": "Output & Bill Only Changed / New Hotels",
+          "type": "boolean",
+          "description": "Requires previousDatasetId. Emits and bills only hotels that are new or changed in price, lowest OTA, parity status, or availability ($0 on unchanged hotels).",
+          "default": false
         },
         "proxyConfiguration": {
           "title": "Proxy Configuration",
@@ -13772,7 +13842,7 @@ export default [
         "maxTotalChargeUsd": {
           "title": "Max Total Charge (USD)",
           "type": "number",
-          "description": "Optional hard PPE spending cap for this run in USD. Stops pushing additional billable hotels once reached.",
+          "description": "Optional hard Pay-Per-Event spending cap in USD. A value of 0 permits no billable events ($0 charged on blocked or empty queries).",
           "unit": "USD",
           "minimum": 0,
           "example": 2
@@ -13785,9 +13855,6 @@ export default [
           "description": "Max seconds (0–45, default 30) to cap the wait for the Actor run to reach terminal state. For long-running Actors the response returns at the cap with the current run status; follow `nextStep` to poll via get-actor-run. Set to 0 to fire-and-forget."
         }
       },
-      "required": [
-        "queries"
-      ],
       "$id": "https://apify.com/mcp/studio001--google-hotels-multi-ota-monitor/schema.json"
     },
     "outputSchema": {
@@ -13887,6 +13954,12 @@ export default [
                       "type": "object",
                       "description": "JSON Schema for rows in the dataset at `storages.datasets.default.id`: the field names and types the Actor declares. It describes the row shape and is not part of the response, which does not include the rows either. Its top-level field names work in the `fields` selection of `get-dataset-items`.",
                       "properties": {
+                        "status": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
                         "name": {
                           "type": [
                             "string",
@@ -13905,6 +13978,12 @@ export default [
                             "null"
                           ]
                         },
+                        "cid": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
                         "checkIn": {
                           "type": [
                             "string",
@@ -13914,6 +13993,12 @@ export default [
                         "checkOut": {
                           "type": [
                             "string",
+                            "null"
+                          ]
+                        },
+                        "nights": {
+                          "type": [
+                            "integer",
                             "null"
                           ]
                         },
@@ -13941,7 +14026,193 @@ export default [
                             "null"
                           ]
                         },
+                        "dealLabel": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
                         "otaCount": {
+                          "type": [
+                            "integer",
+                            "null"
+                          ]
+                        },
+                        "otaOffers": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": "object"
+                          }
+                        },
+                        "officialSitePrice": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "officialSiteTotalPrice": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "officialSiteProvider": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "lowestOtaPrice": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "lowestOtaTotalPrice": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "lowestOtaProvider": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "rateParityStatus": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "parityGapAmount": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "parityGapPct": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "freeCancellationAvailable": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "cheapestFreeCancellationPrice": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "cheapestFreeCancellationOta": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "changeType": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "changedFields": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "previousValues": {
+                          "type": [
+                            "object",
+                            "null"
+                          ]
+                        },
+                        "previousLowestPrice": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "priceChangeAmount": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "priceChangePct": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "isPriceDrop": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "previousLowestOta": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "lowestOtaChanged": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "previousParityStatus": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "parityStatusChanged": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "baselineCheckIn": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "previousScrapedAt": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "baselineDatasetId": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "datasetId": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "unchangedSkipped": {
                           "type": [
                             "integer",
                             "null"
@@ -13965,6 +14236,18 @@ export default [
                             "null"
                           ]
                         },
+                        "checkInTime": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "checkOutTime": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
                         "availabilityStatus": {
                           "type": [
                             "string",
@@ -13972,6 +14255,33 @@ export default [
                           ]
                         },
                         "officialWebsite": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "categories": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "description": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "thumbnailUrl": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "googleHotelsUrl": {
                           "type": [
                             "string",
                             "null"
@@ -13986,6 +14296,18 @@ export default [
                         "longitude": {
                           "type": [
                             "number",
+                            "null"
+                          ]
+                        },
+                        "scrapedAt": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "error": {
+                          "type": [
+                            "string",
                             "null"
                           ]
                         }
@@ -22869,14 +23191,14 @@ export default [
     "description": "This tool calls the Actor \"studio001/coupang-product-detail-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Coupang Korea product detail scraper (쿠팡 상세) at 256MB RAM ($5.80/1K Gold, Platform costs included). Extracts salePrice, originalPrice, discountPct, unitPrice, Rocket Wow, seller, stock, rating, breadcrumbs, options, specs & images—$0 on blocks.",
     "inputSchema": {
       "title": "Coupang Product Detail Scraper (쿠팡 상세) Input",
-      "description": "Extract structured Coupang Korea (coupang.com) product details—KRW prices, discounts, unit prices, Rocket Wow/Delivery badges, seller, stock, ratings, category breadcrumbs, options/variants, specs & images—at 256 MB RAM with $0 charge on blocked or not-found URLs.",
+      "description": "Extract SKU-exact Coupang Korea (coupang.com) product details—KRW prices, discounts, unit prices, Rocket Wow/Delivery badges, seller, stock, ratings, category breadcrumbs, options, specs & images. Chain search datasets and track incremental price/stock/seller changes with $0 charge on blocked or invalid SKUs.",
       "type": "object",
       "required": [],
       "properties": {
         "productUrls": {
           "title": "Product URLs or Product IDs (상품 URL 또는 상품 ID)",
           "type": "array",
-          "description": "List of Coupang Korea product URLs (desktop, mobile, relative, or bare /products/<id>) or bare numeric product IDs. Also accepts 'urls', 'startUrls', or 'productIds' aliases via API/MCP.\nExample values: [\"https://www.coupang.com/vp/products/8515211110\"]",
+          "description": "List of Coupang Korea product URLs (desktop /vp/products/..., mobile /vm/products/..., bare /products/<id>) or bare numeric product IDs. Also accepts urls, startUrls, or productIds aliases. Zero-config default scrapes a live Coupang product immediately.\nExample values: [\"https://www.coupang.com/vp/products/8515211110\"]",
           "default": [
             "https://www.coupang.com/vp/products/8515211110"
           ],
@@ -22886,17 +23208,48 @@ export default [
           ],
           "items": {
             "title": "Product URLs or Product IDs (상품 URL 또는 상품 ID)",
-            "description": "List of Coupang Korea product URLs (desktop, mobile, relative, or bare /products/<id>) or bare numeric product IDs. Also accepts 'urls', 'startUrls', or 'productIds' aliases via API/MCP.",
+            "description": "List of Coupang Korea product URLs (desktop /vp/products/..., mobile /vm/products/..., bare /products/<id>) or bare numeric product IDs. Also accepts urls, startUrls, or productIds aliases. Zero-config default scrapes a live Coupang product immediately.",
             "type": "string"
           },
           "examples": [
             "https://www.coupang.com/vp/products/8515211110"
           ]
         },
+        "inputDatasetId": {
+          "title": "Input Dataset ID (Chain Coupang Search #56)",
+          "type": "string",
+          "description": "Optional Apify Dataset ID from Coupang Search Scraper (#56) or another Actor (up to 1,000 rows). Automatically extracts productUrl/url/productId and preserves itemId/vendorItemId for SKU-exact detail enrichment. Grants READ access automatically. Alias: datasetId.",
+          "resourceType": "dataset",
+          "nullable": true,
+          "example": "a1b2c3d4e5f6g7h8i"
+        },
+        "datasetUrlField": {
+          "title": "Dataset URL / Product ID Field",
+          "type": "string",
+          "description": "Optional custom field or dot path (e.g. product.url) inside inputDatasetId / datasetItems. Leave empty to auto-detect productUrl, canonicalUrl, url, and productId+itemId+vendorItemId.",
+          "example": "productUrl"
+        },
+        "datasetItems": {
+          "title": "Inline Dataset Rows (n8n / Make / API)",
+          "type": "array",
+          "description": "Optional JSON rows (e.g. from #56 Coupang Search output) supplied directly without creating an intermediate dataset.",
+          "example": [
+            {
+              "productId": "1473062788",
+              "itemId": "19169252950",
+              "vendorItemId": "80265071820"
+            }
+          ],
+          "items": {
+            "title": "Inline Dataset Rows (n8n / Make / API)",
+            "description": "Optional JSON rows (e.g. from #56 Coupang Search output) supplied directly without creating an intermediate dataset.",
+            "type": "object"
+          }
+        },
         "maxProducts": {
           "title": "Max Products to Scrape (최대 수집 상품 수)",
           "type": "integer",
-          "description": "Maximum number of deduplicated Coupang product detail pages to fetch and extract in this run (1 to 100).\nExample values: 10",
+          "description": "Maximum number of deduplicated Coupang SKU targets to fetch in this run (1 to 100). Multiple SKUs of the same productId share one page fetch.\nExample values: 10",
           "default": 10,
           "minimum": 1,
           "maximum": 100,
@@ -22905,10 +23258,24 @@ export default [
             10
           ]
         },
+        "previousDatasetId": {
+          "title": "Previous Snapshot Dataset ID (직전 비교 데이터셋 ID)",
+          "type": "string",
+          "description": "Optional Apify Dataset ID from a prior run (up to 10,000 rows). Matches by exact (productId, itemId, vendorItemId) and adds changeType, priceChangeAmount, priceChangePct, isPriceDrop, sellerChanged, rocketTypeChanged, and stockStatusChanged.",
+          "resourceType": "dataset",
+          "nullable": true,
+          "example": "x9y8z7w6v5u4t3s2r"
+        },
+        "onlyChanges": {
+          "title": "Output Only Changed / New SKUs (변동 상품만 출력)",
+          "type": "boolean",
+          "description": "Requires previousDatasetId. Filters dataset output to SKUs that are new or changed in price, seller, Rocket badge, stock, rating, or review count (live page verification is still billed per verified SKU fetched).",
+          "default": false
+        },
         "proxyConfiguration": {
           "title": "Proxy Configuration",
           "type": "object",
-          "description": "Apify Proxy settings. Keep Apify UNBLOCKER enabled on Apify Cloud for Akamai-safe product detail extraction with zero browser overhead.\nExample values: {\"useApifyProxy\":true,\"apifyProxyGroups\":[\"UNBLOCKER\"]}",
+          "description": "Apify Proxy settings. Keep Apify UNBLOCKER enabled on Apify Cloud for Akamai-safe product detail extraction. Conflicting country flags are auto-stripped at runtime.\nExample values: {\"useApifyProxy\":true,\"apifyProxyGroups\":[\"UNBLOCKER\"]}",
           "default": {
             "useApifyProxy": true,
             "apifyProxyGroups": [
@@ -22962,7 +23329,7 @@ export default [
         "maxTotalChargeUsd": {
           "title": "Max Total Charge (USD)",
           "type": "number",
-          "description": "Optional hard Pay-Per-Event spending cap in USD. Stops billing cleanly before crossing this ceiling ($0 charged on blocked or not-found URLs).",
+          "description": "Optional hard Pay-Per-Event spending cap in USD. A value of 0 permits no billable events ($0 charged on blocked or invalid SKUs).",
           "minimum": 0,
           "unit": "USD",
           "example": 0.5
@@ -23299,6 +23666,87 @@ export default [
                         "idempotency_key": {
                           "type": [
                             "string",
+                            "null"
+                          ]
+                        },
+                        "changeType": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "changedFields": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "previousValues": {
+                          "type": [
+                            "object",
+                            "null"
+                          ]
+                        },
+                        "previousScrapedAt": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "priceChangeAmount": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "priceChangePct": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "isPriceDrop": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "sellerChanged": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "rocketTypeChanged": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "stockStatusChanged": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "baselineDatasetId": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "datasetId": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "unchangedSkipped": {
+                          "type": [
+                            "integer",
                             "null"
                           ]
                         },
