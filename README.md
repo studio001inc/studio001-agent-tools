@@ -46,6 +46,7 @@ https://agent-tools.studio001.dev/mcp
 - `search-actors`, `fetch-actor-details`, `search-apify-docs` and `fetch-apify-docs` also run without a token. Every other tool runs on **your** Apify account: send your own token as `Authorization: Bearer <APIFY_TOKEN>`, and the endpoint relays it to `mcp.apify.com` for that call and stores nothing.
 - Want Apify OAuth sign-in instead of a token? Use the pinned URL above.
 - The endpoint is the small Cloudflare Worker in [`endpoint/`](./endpoint). `npm test` runs its checks, and `npm run sync-tools` refreshes the tool snapshot from `mcp.apify.com` with your `APIFY_TOKEN`.
+- [`endpoint/bin/stdio.mjs`](./endpoint/bin/stdio.mjs) serves the same handler over stdio for clients that launch a local process (`node endpoint/bin/stdio.mjs`, Node 20+, no dependencies). Glama's build checks use it. Listing tools and the four tools above need no token; set `APIFY_TOKEN` in its environment for the rest.
 
 ## Install
 
