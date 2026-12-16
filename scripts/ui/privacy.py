@@ -127,9 +127,11 @@ def render_privacy_html():
             f"you make available to it, rather than your whole account ({_a(APIFY_ACTOR_TERMS, 'Apify Actor terms')}).",
             "Our Actors use your input to collect the data you asked for from the websites and services each "
             "Actor is built for.",
-            "The email verification Actor (<code>b2b-email-finder-smtp-mx-verifier</code>) by default sends each "
-            "address you ask it to check to a relay server we run in the United States. The relay asks the "
-            "recipient's mail server whether the address exists.",
+            "The email verification Actor (<code>b2b-email-finder-smtp-mx-verifier</code>) checks each address's "
+            "syntax and its domain's DNS records (MX, SPF, DMARC). It looks up the domain, not the full address, "
+            "through Cloudflare's public DNS resolver, or Google Public DNS if that request fails. It does not ask "
+            "mail servers whether a mailbox exists, and we run no relay server for it. If you give it the address "
+            "of your own SMTP relay, it sends each address to that relay.",
             "The AI search visibility Actor (<code>ai-search-aeo-brand-monitor</code>) sends your queries to the "
             "search and AI answer services you choose, with Google as the default. For Perplexity, it can use "
             "OpenRouter with our API key when you do not provide your own key "
@@ -152,8 +154,8 @@ def render_privacy_html():
         "<b>Apify</b> runs the Actors, stores your runs in your Apify account, and handles billing "
         f"({_a(APIFY_PRIVACY, 'Apify privacy policy')}).",
         f"<b>Glama</b> serves the score badge in the footer ({_a(GLAMA_PRIVACY, 'Glama privacy policy')}).",
-        f"The DNS diagnostic uses {_a(CLOUDFLARE_DNS_PRIVACY, 'Cloudflare public DNS')}, "
-        f"{_a(GOOGLE_DNS_PRIVACY, 'Google Public DNS')}, and {_a(RDAP_ORG, 'rdap.org')}.",
+        f"The DNS diagnostic and the email verification Actor use {_a(CLOUDFLARE_DNS_PRIVACY, 'Cloudflare public DNS')} "
+        f"and {_a(GOOGLE_DNS_PRIVACY, 'Google Public DNS')}. The diagnostic also uses {_a(RDAP_ORG, 'rdap.org')}.",
     ]))
 
     contact_section = _section("contact", "Contact", (

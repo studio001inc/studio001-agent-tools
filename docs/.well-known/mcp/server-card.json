@@ -257,7 +257,7 @@
         {
           "name": "studio001/b2b-email-finder-smtp-mx-verifier",
           "status": "live",
-          "description": "Chain any Apify dataset to verify emails with MX, SMTP, SPF/DMARC and catch-all checks. No start fee.",
+          "description": "Check emails by syntax, disposable domain and MX/SPF/DMARC, chaining any Apify dataset. No SMTP mailbox check; unchecked results are not charged.",
           "url": "https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier?fpr=fp2m8h"
         },
         {

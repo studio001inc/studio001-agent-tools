@@ -21,7 +21,6 @@ def render_diagnostic_hero(data):
 
 
 def render_diagnostic_section(data, standalone=False):
-    email_price = live_price_snippet(data, "b2b-email-finder-smtp-mx-verifier", "$0.49", "$0.75")
     tech_price = live_price_snippet(data, "website-tech-stack-whois-profiler", "$2.00", "$3.00")
     section_cls = "page-section" if not standalone else "diag-standalone-sec"
     standalone_link = (
@@ -106,13 +105,13 @@ def render_diagnostic_section(data, standalone=False):
 
       <div class="diag-cta">
         <h3>Need checks a browser cannot execute?</h3>
-        <p>Browser DoH cannot run port-25 SMTP <code>RCPT TO</code> handshakes (mailbox-exists and catch-all checks), read CORS-blocked HTTP headers or <code>llms.txt</code>, inspect TLS certificates, or batch 10,000 domains. Run our pay-per-event Actors ($0 on errors):</p>
+        <p>Browser DoH cannot read CORS-blocked HTTP headers or <code>llms.txt</code>, inspect TLS certificates, chain a scraped lead list, or batch 10,000 domains. Run our pay-per-event Actors ($0 on errors):</p>
         <div class="diag-cta-grid">
           <div class="diag-cta-item">
             <div>
               <div class="diag-cta-slug">studio001/b2b-email-finder-smtp-mx-verifier</div>
-              <div class="diag-cta-price">{esc(email_price)} &middot; $0 on invalid</div>
-              <div class="diag-cta-desc">Port-25 SMTP verification, catch-all detection, corporate email pattern discovery, and bulk MX/SPF/DMARC.</div>
+              <div class="diag-cta-price">$0 for results without an SMTP check</div>
+              <div class="diag-cta-desc">Bulk syntax, disposable-domain and MX/SPF/DMARC checks, public contact harvesting and likeliest-pattern suggestions. No SMTP mailbox check.</div>
             </div>
             <div class="diag-cta-links">
               <a class="btn btn-primary btn-sm" href="{esc(store_url('b2b-email-finder-smtp-mx-verifier'))}">Apify Store</a>

@@ -52,7 +52,7 @@ ACTORS = [
      "job": "Google Trends interest over time, rising and breakout queries, and regional breakdown for keywords.",
      "query": "google trends", "must": ["trends"]},
     {"slug": "b2b-email-finder-smtp-mx-verifier", "group": "leads", "status": "live",
-     "job": "Chain any Apify dataset to verify emails with MX, SMTP, SPF/DMARC and catch-all checks. No start fee.",
+     "job": "Check emails by syntax, disposable domain and MX/SPF/DMARC, chaining any Apify dataset. No SMTP mailbox check; unchecked results are not charged.",
      "query": "email verifier", "must": ["email"]},
     {"slug": "ats-jobs-direct-api", "group": "leads", "status": "live",
      "job": "Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals.",
