@@ -11789,7 +11789,7 @@ export default [
   {
     "name": "studio001--instagram-reels-ai-transcript-hook-extractor",
     "title": "studio001/instagram-reels-ai-transcript-hook-extractor",
-    "description": "This tool calls the Actor \"studio001/instagram-reels-ai-transcript-hook-extractor\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Transcribe public Reels from URLs, creator handles, or datasetId. Includes hookType, speaking rate, language/model controls, optional SRT, timestamped text and RAG chunks. $5.00/1K Free; $3.80/1K Gold; $0 Reel fee on silent or failed items.",
+    "description": "This tool calls the Actor \"studio001/instagram-reels-ai-transcript-hook-extractor\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Transcribe public Reels from URLs, creator handles, or datasetId. Includes hookType, speaking rate, language/model controls, optional SRT, timestamped text and RAG chunks. $5.00/1K Free; $3.80/1K Gold; +$0.003 per started minute after 61 s; $0 Reel fee on silent or failed items.",
     "inputSchema": {
       "title": "Instagram Reels AI Transcript & Hook Extractor Input",
       "type": "object",
@@ -11957,7 +11957,7 @@ export default [
         "groqApiKey": {
           "title": "Groq API Key (Optional BYOK)",
           "type": "string",
-          "description": "Optional Groq API key for sub-second Whisper Large-v3-Turbo transcription. Leave blank to use the built-in local faster-whisper engine at $0 external API cost.",
+          "description": "Optional Groq API key for sub-second Whisper Large-v3-Turbo transcription. Reels your key transcribes are never charged extra audio minutes. Leave blank to use the built-in local faster-whisper engine at $0 external API cost.",
           "isSecret": true
         },
         "proxyConfiguration": {
@@ -12011,7 +12011,7 @@ export default [
         "maxTotalChargeUsd": {
           "title": "Max Total Charge (USD)",
           "type": "number",
-          "description": "Optional hard PPE spending cap for this run in USD. Stops charging and pushing additional speech Reels once reached.",
+          "description": "Optional hard PPE spending cap for this run in USD. A Reel is transcribed only when the rest of the cap covers its full price (Reel fee plus any extra audio minutes); a Reel that does not fit gets a $0 max_charge_reached row. Apify's own max cost per run is applied the same way.",
           "unit": "USD",
           "minimum": 0,
           "example": 1
@@ -12175,6 +12175,12 @@ export default [
                         "durationSeconds": {
                           "type": [
                             "number",
+                            "null"
+                          ]
+                        },
+                        "billedExtraMinutes": {
+                          "type": [
+                            "integer",
                             "null"
                           ]
                         },

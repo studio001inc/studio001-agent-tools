@@ -12,7 +12,8 @@ Method (also printed on the page):
     results (Store order) that are not ours and whose title/name/description mention every
     word in the actor's `must` list (drops unrelated search hits).
   * Main price = the actor's primary pay-per-event event, shown per 1,000 events for the
-    FREE-plan tier and the GOLD tier. Per-run-only pricing is shown as per run.
+    FREE-plan tier and the GOLD tier. Per-run-only pricing is shown as per run. Every other paid
+    event (extra minutes, detail add-ons) is listed after it as "also".
 """
 import argparse
 import datetime as dt
@@ -72,7 +73,7 @@ def _tier_prices(ev):
 def main_price(pi):
     """Return a normalised description of an actor's main price."""
     out = {"model": None, "event": None, "event_title": None, "free_per_1k": None, "gold_per_1k": None,
-           "tiered": False, "per_run": False, "start_fee": None, "monthly": None, "note": ""}
+           "tiered": False, "per_run": False, "start_fee": None, "monthly": None, "note": "", "extras": []}
     if not pi:
         out["note"] = "no pricing info"
         return out
@@ -96,6 +97,15 @@ def main_price(pi):
         ev = evs.get(key) or {}
         free, gold, tiered = _tier_prices(ev)
         out.update(event=key, event_title=ev.get("eventTitle") or key, tiered=tiered)
+        for other, other_ev in evs.items():
+            if other in ("apify-actor-start", key):
+                continue
+            o_free, o_gold, _ = _tier_prices(other_ev)
+            if o_free is None:
+                continue
+            out["extras"].append({"event": other, "title": other_ev.get("eventTitle") or other,
+                                  "free_per_1k": round(o_free * 1000, 4),
+                                  "gold_per_1k": None if o_gold is None else round(o_gold * 1000, 4)})
         if key == "apify-actor-start":
             out.update(per_run=True, free_per_1k=None, gold_per_1k=None)
             out["note"] = f"charged per run (${free:g} per run), not per item"
@@ -141,6 +151,17 @@ def price_label(p):
     if p["tiered"] and p["free_per_1k"] != p["gold_per_1k"]:
         return f"{money(p['free_per_1k'])} Free / {money(p['gold_per_1k'])} Gold per 1K"
     return f"{money(p['free_per_1k'])} per 1K (all tiers)"
+
+
+def extras_label(p):
+    """Every paid event besides the main one, e.g. "Extra audio minute $3.00 per 1K (all tiers)"."""
+    parts = []
+    for e in (p or {}).get("extras") or []:
+        free, gold = e["free_per_1k"], e["gold_per_1k"]
+        price = (f"{money(free)} Free / {money(gold)} Gold per 1K" if gold is not None and gold != free
+                 else f"{money(free)} per 1K (all tiers)")
+        parts.append(f"{e['title']} {price}")
+    return "; ".join(parts)
 
 
 # ---------- data collection -----------------------------------------------------------------
@@ -282,6 +303,9 @@ def _render_comparison_table(r):
         if mine.get("price") and mine["price"].get("event_title")
         else ""
     )
+    mine_extras = extras_label(mine.get("price"))
+    if mine_extras:
+        ev += f'<br><span class="muted">also {esc(mine_extras)}</span>'
     parts = [
         '<div class="table-scroll"><table class="cmp-table"><thead><tr>',
         "<th>Actor</th><th>Main price</th><th>30d users</th><th>Rating</th>",
@@ -303,6 +327,8 @@ def _render_comparison_table(r):
             else ""
         )
         note = f'<br><span class="muted">{esc(p["note"])}</span>' if p.get("note") else ""
+        if extras_label(p):
+            note += f'<br><span class="muted">also {esc(extras_label(p))}</span>'
         takes = (
             "<br>".join(f'<span class="{k}">{esc(t)}</span>' for k, t in verdict(mine, c))
             or '<span class="same">&mdash;</span>'
@@ -481,6 +507,8 @@ def readme_table(data):
             mine = r["ours"]
             price = price_label(mine["price"]) if mine.get("price") else mine.get("price_label")
             ev = f" (event: {mine['price']['event_title']})" if mine.get("price") and mine["price"].get("event_title") else ""
+            if extras_label(mine.get("price")):
+                ev += f"; also {extras_label(mine['price'])}"
             status = "Live" if r["status"] == "live" else "Launching"
             lines.append(f"| [`{NAMESPACE}/{a['slug']}`]({store_url(a['slug'])}) | {a['job']} | {price}{ev} | {status} |")
         lines.append("")
@@ -520,7 +548,8 @@ def render_llms(data):
             mine = r["ours"]
             price = price_label(mine["price"]) if mine.get("price") else mine.get("price_label")
             st = "" if r["status"] == "live" else " (launching)"
-            out.append(f"- [{NAMESPACE}/{a['slug']}]({store_url(a['slug'])}){st}: {a['job']} Price: {price}.")
+            also = f"; also {extras_label(mine.get('price'))}" if extras_label(mine.get("price")) else ""
+            out.append(f"- [{NAMESPACE}/{a['slug']}]({store_url(a['slug'])}){st}: {a['job']} Price: {price}{also}.")
         out.append("")
     out.append(f"Contact: {CONTACT}")
     return "\n".join(out) + "\n"
