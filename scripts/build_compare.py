@@ -305,7 +305,7 @@ def _render_comparison_table(r):
     )
     mine_extras = extras_label(mine.get("price"))
     if mine_extras:
-        ev += f'<br><span class="muted">also {esc(mine_extras)}</span>'
+        ev += f'<span class="muted also">also {esc(mine_extras)}</span>'
     parts = [
         '<div class="table-scroll"><table class="cmp-table"><thead><tr>',
         "<th>Actor</th><th>Main price</th><th>30d users</th><th>Rating</th>",
@@ -328,7 +328,7 @@ def _render_comparison_table(r):
         )
         note = f'<br><span class="muted">{esc(p["note"])}</span>' if p.get("note") else ""
         if extras_label(p):
-            note += f'<br><span class="muted">also {esc(extras_label(p))}</span>'
+            note += f'<span class="muted also">also {esc(extras_label(p))}</span>'
         takes = (
             "<br>".join(f'<span class="{k}">{esc(t)}</span>' for k, t in verdict(mine, c))
             or '<span class="same">&mdash;</span>'
