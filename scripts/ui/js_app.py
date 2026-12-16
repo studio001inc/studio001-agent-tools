@@ -4,10 +4,7 @@ import json
 from ui.js_diag import DIAG_JS
 from ui.samples import catalog_payload_for_js
 
-APP_JS_HEAD = r"""
-(function () {
-  "use strict";
-
+THEME_JS = r"""
   // ---------- Theme Toggle (Dark default, no cookies) ----------
   const root = document.documentElement;
   const themeBtn = document.getElementById("theme-toggle");
@@ -37,7 +34,12 @@ APP_JS_HEAD = r"""
       syncThemeUI();
     });
   }
+"""
 
+APP_JS_HEAD = r"""
+(function () {
+  "use strict";
+""" + THEME_JS + r"""
   // ---------- Utilities ----------
   function esc(s) {
     return String(s == null ? "" : s)

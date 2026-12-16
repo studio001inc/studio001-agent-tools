@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy | Studio 001</title>
+<meta name="description" content="How Studio 001 handles data on studio001.dev, its open MCP endpoints and its Apify Actors: no cookies, no stored tokens, Worker logs off.">
+<link rel="canonical" href="https://studio001.dev/privacy">
+<meta name="theme-color" content="#0B0E0D">
+<meta name="naver-site-verification" content="4ec6eb2ccfde6f5cd2716c0feb70323f040ea6ee">
+<link rel="icon" href="./assets/studio001-favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy | Studio 001">
+<meta property="og:description" content="How Studio 001 handles data on studio001.dev, its open MCP endpoints and its Apify Actors: no cookies, no stored tokens, Worker logs off.">
+<meta property="og:url" content="https://studio001.dev/privacy">
+<meta property="og:image" content="https://studio001.dev/assets/studio001-og-1280x640.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy Policy | Studio 001">
+<meta name="twitter:description" content="How Studio 001 handles data on studio001.dev, its open MCP endpoints and its Apify Actors: no cookies, no stored tokens, Worker logs off.">
+<meta name="twitter:image" content="https://studio001.dev/assets/studio001-og-1280x640.png">
+<script>(function(){try{var t=localStorage.getItem("s001_theme");if(t==="light")document.documentElement.setAttribute("data-theme","light");}catch(_){}})();</script>
+<style>
+:root{
+  --bg:#0B0E0D;
+  --surface:#131817;
+  --surface-2:#1B2220;
+  --text:#F2F4F3;
+  --text-muted:#98A5A0;
+  --placeholder:#8E9C97;
+  --accent:#4AC2A6;
+  --accent-ink:#071713;
+  --accent-hover:#63D1B7;
+  --accent-soft:#132A25;
+  --accent-soft-muted:#A8CEC4;
+  --accent-border:#24574B;
+  --border:#5C6D67;
+  --border-interactive:#5C6D67;
+  --hairline:#252E2B;
+  --good:#4AC2A6;
+  --good-bg:#102621;
+  --good-border:#24574B;
+  --warn:#E0B45C;
+  --warn-bg:#292111;
+  --warn-border:#634E23;
+  --bad:#F07167;
+  --bad-bg:#2B1514;
+  --bad-border:#6B2C28;
+  --code-bg:#070908;
+  --code-fg:#E6ECEA;
+  --mark-bg:#0B0E0D;
+  --mark-ring:#252E2B;
+  --mark-ink:#F2F4F3;
+  --sans:'IBM Plex Sans','Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono','JetBrains Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#F6F6F3;
+  --surface:#FFFFFF;
+  --surface-2:#ECEEEB;
+  --text:#111615;
+  --text-muted:#4A5753;
+  --placeholder:#54625D;
+  --accent:#1D6B5B;
+  --accent-ink:#FFFFFF;
+  --accent-hover:#155447;
+  --accent-soft:#E5F1EE;
+  --accent-soft-muted:#244E45;
+  --accent-border:#A3CFC4;
+  --border:#C8D0CD;
+  --border-interactive:#8B9893;
+  --hairline:#DCE2DF;
+  --good:#1D6B5B;
+  --good-bg:#E5F2EE;
+  --good-border:#A3CFC4;
+  --warn:#8A5A00;
+  --warn-bg:#FBF3E2;
+  --warn-border:#DFC080;
+  --bad:#B42318;
+  --bad-bg:#FCECEB;
+  --bad-border:#E8A5A0;
+  --code-bg:#101514;
+  --code-fg:#EBF0EE;
+  --mark-bg:#F6F6F3;
+  --mark-ring:#C8D0CD;
+  --mark-ink:#111615;
+  color-scheme:light;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--border) var(--bg)}
+body{
+  margin:0;
+  font:400 15px/1.6 var(--sans);
+  color:var(--text);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+::selection{background:var(--accent-soft);color:var(--text)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a{color:var(--accent);text-decoration:none;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent-hover);text-decoration:underline}
+code,pre{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero}
+code{
+  background:var(--surface-2);
+  color:var(--text);
+  padding:2px 6px;
+  border-radius:4px;
+  font-size:13px;
+  border:1px solid var(--hairline);
+}
+h1,h2,h3,h4{color:var(--text);text-wrap:balance;font-weight:600}
+p,li{text-wrap:pretty}
+p{margin:8px 0}
+ul{margin:8px 0 8px 20px;padding:0}
+input::placeholder,textarea::placeholder{color:var(--placeholder);opacity:1}
+.muted{color:var(--text-muted)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero}
+.hidden{display:none !important}
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+
+main{max-width:1180px;margin:0 auto;padding:24px 20px 80px}
+
+/* Sticky Topbar */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  background:var(--bg);
+  border-bottom:1px solid var(--hairline);
+}
+.topbar-in{
+  max-width:1180px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+.brand{
+  display:inline-flex;align-items:center;gap:10px;
+  color:var(--text);font-weight:700;font-size:15px;letter-spacing:-0.015em;
+  min-width:0;
+}
+.brand:hover{text-decoration:none;color:var(--text)}
+.brand-mark{display:block;flex:0 0 auto;border-radius:6px}
+.brand-word{display:inline-flex;align-items:baseline;gap:6px}
+.brand-name{font-weight:700;letter-spacing:-0.02em;color:var(--text)}
+.brand-num{
+  font-family:var(--mono);font-weight:600;color:var(--accent);
+  font-variant-numeric:tabular-nums slashed-zero;letter-spacing:0.02em;
+}
+.nav-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;min-width:0}
+.nav-links a{color:var(--text-muted);font-weight:500;padding:4px 0}
+.nav-links a:hover,.nav-links a.active{color:var(--text);text-decoration:none}
+.theme-btn{
+  border:1px solid var(--border-interactive);
+  background:var(--surface);color:var(--text);
+  border-radius:6px;padding:7px 12px;
+  font:500 13px/1.1 var(--mono);cursor:pointer;
+  font-variant-numeric:tabular-nums slashed-zero;
+}
+.theme-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Buttons & Badges */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:9px 14px;border-radius:6px;
+  border:1px solid var(--border-interactive);
+  background:var(--surface);color:var(--text);
+  font:600 13.5px/1.2 var(--sans);cursor:pointer;text-decoration:none;
+  white-space:nowrap;
+}
+.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:var(--accent-ink)}
+.btn-sm{padding:6px 11px;font-size:12.5px}
+.btn:disabled{opacity:.55;cursor:wait}
+
+.badge{
+  display:inline-flex;align-items:center;gap:5px;
+  font:600 12px/1.2 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  padding:4px 9px;border-radius:4px;
+  border:1px solid var(--hairline);
+  background:var(--surface-2);color:var(--text-muted);
+  white-space:nowrap;
+}
+.badge-good{background:var(--good-bg);border-color:var(--good-border);color:var(--good)}
+.badge-warn{background:var(--warn-bg);border-color:var(--warn-border);color:var(--warn)}
+.badge-bad{background:var(--bad-bg);border-color:var(--bad-border);color:var(--bad)}
+.badge-accent{background:var(--accent-soft);border-color:var(--accent-border);color:var(--accent)}
+
+/* Storefront Hero (Zero eyebrow pills) */
+.hero{padding:28px 0 12px}
+.hero h1{
+  font-size:clamp(26px,3.2vw,38px);
+  line-height:1.15;letter-spacing:-0.025em;
+  margin:0 0 14px;max-width:26ch;
+}
+.hero-sub{
+  color:var(--text-muted);font-size:16px;line-height:1.58;
+  max-width:62ch;margin:0 0 22px;
+}
+
+/* Live Proof Strip */
+.proof-strip{
+  display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;
+  padding:14px 0;
+  border-top:1px solid var(--hairline);
+  border-bottom:1px solid var(--hairline);
+  margin-bottom:20px;
+}
+.proof-item{display:inline-flex;align-items:baseline;gap:7px;font-size:13.5px;color:var(--text-muted)}
+.proof-val{
+  font:600 14px/1.2 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  color:var(--text);
+}
+.proof-val.accent{color:var(--accent)}
+
+/* Hero Copyable MCP URL Bar */
+.mcp-bar{
+  background:var(--surface);
+  border:1px solid var(--hairline);
+  border-radius:6px;
+  padding:16px 18px;
+  min-width:0;max-width:100%;
+}
+.mcp-bar-top{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;flex-wrap:wrap;margin-bottom:12px;
+}
+.mcp-bar-label{
+  font:600 13px/1.3 var(--mono);color:var(--text);
+  font-variant-numeric:tabular-nums slashed-zero;
+}
+.mode-switch{display:inline-flex;gap:6px;flex-wrap:wrap}
+.mode-btn{
+  border:1px solid var(--border-interactive);
+  background:var(--surface-2);color:var(--text-muted);
+  border-radius:4px;padding:6px 11px;
+  font:600 12.5px/1.2 var(--mono);cursor:pointer;
+  font-variant-numeric:tabular-nums slashed-zero;
+}
+.mode-btn.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.mcp-url-row{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;min-width:0}
+.mcp-url-input{
+  flex:1 1 240px;min-width:0;width:100%;max-width:100%;
+  padding:10px 12px;border-radius:6px;
+  border:1px solid var(--border-interactive);
+  background:var(--bg);color:var(--text);
+  font:400 13px/1.35 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  overflow-x:auto;
+}
+.mcp-bar-actions{
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  margin-top:12px;padding-top:12px;border-top:1px solid var(--hairline);
+  font-size:13.5px;
+}
+.mcp-bar-actions a{font-weight:500}
+
+/* Top-level Transparent Sections (NO nested cards) */
+.page-section{
+  margin-top:52px;padding-top:36px;
+  border-top:1px solid var(--hairline);
+  scroll-margin-top:72px;
+  min-width:0;
+}
+.section-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;margin-bottom:16px;
+}
+.section-head h2{
+  font-size:24px;line-height:1.25;letter-spacing:-0.02em;
+  margin:0 0 6px;
+}
+.section-lead{color:var(--text-muted);font-size:15px;max-width:65ch;margin:0}
+
+/* Catalog Controls & Transparency Note */
+.catalog-controls{display:flex;flex-direction:column;gap:12px;margin:20px 0 16px;min-width:0}
+.catalog-search-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-width:0}
+.search-input{
+  flex:1 1 260px;min-width:0;width:100%;
+  padding:10px 13px;border-radius:6px;
+  border:1px solid var(--border-interactive);
+  background:var(--surface);color:var(--text);
+  font:400 14px/1.3 var(--sans);
+}
+.filter-pills{display:flex;gap:6px;flex-wrap:wrap;align-items:center;min-width:0}
+.pill-btn{
+  border:1px solid var(--border-interactive);
+  background:var(--surface);color:var(--text-muted);
+  border-radius:6px;padding:6px 11px;
+  font:500 13px/1.2 var(--sans);cursor:pointer;
+  font-variant-numeric:tabular-nums slashed-zero;
+}
+.pill-btn:hover{border-color:var(--accent);color:var(--text)}
+.pill-btn.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.catalog-meta-row{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;flex-wrap:wrap;font-size:13px;color:var(--text-muted);
+}
+.catalog-meta-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+.audit-note{
+  padding:14px 16px;margin:0 0 18px;
+  background:var(--surface);border:1px solid var(--hairline);border-radius:6px;
+}
+.audit-note p{max-width:65ch;font-size:14px;margin:0 0 6px;color:var(--text-muted)}
+.audit-note p:last-child{margin-bottom:0}
+.audit-note b{color:var(--text)}
+.method-details{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--hairline)}
+.method-details summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--text)}
+.method-details ul{max-width:65ch;font-size:13.5px;color:var(--text-muted);margin-top:8px}
+.method-details li{margin:4px 0}
+
+/* 55-Actor High-Density Master Catalog + Collapsible Comparison */
+.catalog-head{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 114px 86px 86px 96px 96px 76px;
+  gap:16px;align-items:center;
+  padding:10px 14px;
+  border-top:1px solid var(--hairline);
+  border-bottom:1px solid var(--border);
+  font:600 12px/1.2 var(--mono);color:var(--text-muted);
+  text-transform:uppercase;letter-spacing:0.04em;
+}
+.catalog-head .col-r{text-align:right}
+.catalog-list{min-width:0}
+.catalog-row{
+  border-bottom:1px solid var(--hairline);
+  scroll-margin-top:72px;
+  transition:background-color 120ms ease-out;
+  min-width:0;
+}
+.catalog-row:hover{background:var(--surface)}
+.cat-main{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 114px 86px 86px 96px 96px 76px;
+  gap:16px;align-items:center;
+  padding:13px 14px;min-width:0;
+}
+.cat-col-actor{min-width:0}
+.cat-title-line{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;min-width:0}
+.cat-title{font-weight:600;font-size:15px;color:var(--text);text-wrap:balance}
+.cat-title:hover{color:var(--accent)}
+.cat-slug{
+  font:400 12.5px/1.3 var(--mono);color:var(--text-muted);
+  word-break:break-word;
+}
+.cat-job{
+  margin:4px 0 0;font-size:13.5px;line-height:1.45;
+  color:var(--text-muted);max-width:64ch;
+}
+.cat-col-num{
+  font:500 13.5px/1.2 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  text-align:right;color:var(--text);white-space:nowrap;
+}
+.cat-col-num.muted-num{color:var(--text-muted)}
+.cat-col-actions{display:flex;justify-content:flex-end}
+.cat-col-group,.cat-col-status{min-width:0}
+.cat-meta-strip{display:contents}
+.cat-mobile-lbl{display:none}
+
+.cmp-details{border-top:1px solid var(--hairline);min-width:0}
+.cmp-summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding:8px 14px;font-size:13px;color:var(--text-muted);
+}
+.cmp-summary::-webkit-details-marker{display:none}
+.cmp-summary:hover{color:var(--accent)}
+.cmp-toggle-txt{font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.cmp-caret{font-family:var(--mono);font-size:12px;color:var(--accent);display:inline-block}
+.cmp-details[open] .cmp-caret{transform:rotate(90deg)}
+.cmp-summary-meta{
+  font:400 12.5px/1.3 var(--mono);color:var(--text-muted);
+  font-variant-numeric:tabular-nums slashed-zero;
+}
+.cmp-body{padding:10px 14px 18px;background:var(--surface);min-width:0}
+.table-scroll{overflow-x:auto;max-width:100%;min-width:0;-webkit-overflow-scrolling:touch}
+table.cmp-table{
+  width:100%;border-collapse:collapse;font-size:13.5px;min-width:700px;
+  border-top:1px solid var(--hairline);
+}
+.cmp-table th,.cmp-table td{
+  border-bottom:1px solid var(--hairline);
+  padding:10px 12px;text-align:left;vertical-align:top;
+}
+.cmp-table th{
+  font:600 12px/1.2 var(--mono);color:var(--text-muted);
+  text-transform:uppercase;letter-spacing:0.04em;
+  background:var(--surface-2);
+}
+.cmp-table td.num-cell{
+  font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;white-space:nowrap;
+}
+.cmp-table td.desc-cell{max-width:42ch;line-height:1.45}
+.cmp-table tr.ours td{background:var(--accent-soft);color:var(--text)}
+.cmp-table tr.ours .muted{color:var(--accent-soft-muted)}
+.cmp-table tr.ours a{color:var(--accent)}
+.worse{color:var(--bad)}.better{color:var(--good)}.same{color:var(--text-muted)}
+
+/* Non-Nested 9-Tab MCP & API Builder */
+.builder-frame{
+  background:var(--surface);
+  border:1px solid var(--hairline);
+  border-radius:6px;
+  padding:20px;
+  display:grid;
+  grid-template-columns:minmax(270px,350px) minmax(0,1fr);
+  gap:24px;
+  align-items:start;
+  min-width:0;max-width:100%;
+}
+.builder-left{min-width:0;display:flex;flex-direction:column;gap:10px}
+.builder-right{
+  min-width:0;
+  border-left:1px solid var(--hairline);
+  padding-left:24px;
+  display:flex;flex-direction:column;gap:12px;
+}
+.picker-search{
+  width:100%;min-width:0;
+  padding:9px 12px;border-radius:6px;
+  border:1px solid var(--border-interactive);
+  background:var(--bg);color:var(--text);
+  font:400 13.5px/1.3 var(--sans);
+}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.preset-btn{
+  border:1px solid var(--border-interactive);
+  background:var(--surface-2);color:var(--text);
+  border-radius:4px;padding:5px 9px;
+  font:500 12.5px/1.2 var(--sans);cursor:pointer;
+}
+.preset-btn:hover{border-color:var(--accent);color:var(--accent)}
+.actor-list{
+  max-height:390px;overflow-y:auto;
+  border-top:1px solid var(--hairline);
+  border-bottom:1px solid var(--hairline);
+  padding:6px 0;
+  display:flex;flex-direction:column;gap:2px;
+  min-width:0;
+}
+.actor-group-lbl{
+  font:600 12px/1.2 var(--mono);text-transform:uppercase;letter-spacing:0.04em;
+  color:var(--text-muted);padding:10px 6px 4px;
+}
+.actor-row{
+  display:flex;align-items:flex-start;gap:8px;
+  padding:7px 8px;border-radius:4px;cursor:pointer;
+  font-size:13px;border:1px solid transparent;min-width:0;
+}
+.actor-row:hover{background:var(--surface-2)}
+.actor-row.primary{background:var(--accent-soft);border-color:var(--accent-border)}
+.actor-row.primary .actor-row-meta{color:var(--accent-soft-muted)}
+.actor-row input{margin-top:3px;cursor:pointer;accent-color:var(--accent);flex:0 0 auto}
+.actor-row-body{min-width:0;flex:1}
+.actor-row-slug{
+  font:600 12.5px/1.35 var(--mono);color:var(--text);
+  word-break:break-word;
+}
+.actor-row-meta{
+  font:400 12px/1.3 var(--mono);color:var(--text-muted);
+  font-variant-numeric:tabular-nums slashed-zero;
+}
+.budget-row{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:8px;flex-wrap:wrap;padding-top:4px;
+}
+.budget-text{font:500 12.5px/1.4 var(--mono);color:var(--text-muted);font-variant-numeric:tabular-nums slashed-zero}
+
+.builder-controls{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;flex-wrap:wrap;min-width:0;
+}
+.primary-wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0;flex:1 1 220px}
+.primary-lbl{font-size:13px;font-weight:600;color:var(--text-muted);white-space:nowrap}
+.primary-select{
+  min-width:0;max-width:100%;flex:1 1 180px;
+  padding:7px 28px 7px 10px;border-radius:6px;
+  border:1px solid var(--border-interactive);
+  background:var(--bg);color:var(--text);
+  font:500 13px/1.25 var(--mono);
+  text-overflow:ellipsis;
+}
+.toggle-lbl{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:13px;color:var(--text-muted);cursor:pointer;
+}
+.toggle-lbl input{accent-color:var(--accent)}
+
+.tab-bar{
+  display:flex;gap:6px;flex-wrap:wrap;
+  border-bottom:1px solid var(--hairline);
+  padding-bottom:12px;min-width:0;
+}
+.tab-btn{
+  border:1px solid var(--border-interactive);
+  background:var(--surface-2);color:var(--text-muted);
+  border-radius:4px;padding:7px 11px;
+  font:600 12.5px/1.2 var(--sans);cursor:pointer;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--text)}
+.tab-btn.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+
+.snippet-head{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;flex-wrap:wrap;font-size:13px;color:var(--text-muted);min-width:0;
+}
+.snippet-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.code-pre{
+  margin:0;padding:16px;border-radius:6px;
+  background:var(--code-bg);color:var(--code-fg);
+  overflow:auto;max-height:420px;max-width:100%;min-width:0;
+  font:400 13px/1.55 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  border:1px solid var(--hairline);
+}
+
+/* Flat Non-Nested DNS Diagnostic */
+.diag-frame{
+  background:var(--surface);
+  border:1px solid var(--hairline);
+  border-radius:6px;
+  padding:20px;
+  min-width:0;max-width:100%;
+}
+.diag-form{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px;min-width:0}
+.diag-input{
+  flex:1 1 260px;min-width:0;width:100%;
+  padding:10px 13px;border-radius:6px;
+  border:1px solid var(--border-interactive);
+  background:var(--bg);color:var(--text);
+  font:400 14px/1.3 var(--mono);
+}
+.example-row{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  font-size:13px;color:var(--text-muted);
+}
+.example-btn{
+  border:1px solid var(--border-interactive);
+  background:var(--surface-2);color:var(--text);
+  border-radius:4px;padding:5px 10px;
+  font:500 12.5px/1.2 var(--mono);cursor:pointer;
+}
+.example-btn:hover{border-color:var(--accent);color:var(--accent)}
+.diag-status{
+  font-size:13.5px;color:var(--text-muted);margin:12px 0 0;min-height:20px;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.diag-error{
+  margin-top:12px;padding:12px 14px;border-radius:6px;
+  background:var(--bad-bg);border:1px solid var(--bad-border);
+  color:var(--bad);font-size:13.5px;
+}
+.diag-out{margin-top:20px;padding-top:20px;border-top:1px solid var(--hairline);min-width:0}
+.diag-grid{
+  display:grid;
+  grid-template-columns:minmax(260px,340px) minmax(0,1fr);
+  gap:24px;align-items:start;min-width:0;
+}
+.diag-col-left{min-width:0}
+.diag-col-right{
+  min-width:0;
+  border-left:1px solid var(--hairline);
+  padding-left:24px;
+  display:flex;flex-direction:column;gap:20px;
+}
+.diag-block h3{
+  margin:0 0 10px;font:600 13px/1.2 var(--mono);
+  text-transform:uppercase;letter-spacing:0.04em;color:var(--text-muted);
+}
+.diag-block + .diag-block{padding-top:18px;border-top:1px solid var(--hairline)}
+
+/* Flat Monospace Score Block (replaces decorative circular ring) */
+.score-header{margin-bottom:14px}
+.score-line{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.score-num{
+  font:700 32px/1 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  color:var(--text);
+}
+.score-num.good{color:var(--good)}
+.score-num.warn{color:var(--warn)}
+.score-num.bad{color:var(--bad)}
+.score-den{
+  font:500 14px/1 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  color:var(--text-muted);
+}
+.score-bar-track{
+  height:5px;width:100%;background:var(--surface-2);
+  border-radius:2px;overflow:hidden;margin:8px 0 10px;
+}
+.score-bar-fill{height:100%;background:var(--accent);width:0;transition:width 180ms ease-out}
+.score-bar-fill.good{background:var(--good)}
+.score-bar-fill.warn{background:var(--warn)}
+.score-bar-fill.bad{background:var(--bad)}
+.score-grade{margin:0;font-size:15px;font-weight:600;color:var(--text)}
+.score-target{margin:4px 0 0;font:400 13px/1.4 var(--mono);color:var(--text-muted);word-break:break-word}
+
+.check-list{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--hairline)}
+.check-item{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:10px;
+  font-size:13.5px;padding:9px 0;border-bottom:1px solid var(--hairline);
+}
+.ci-left{display:flex;gap:8px;align-items:flex-start;min-width:0}
+.ci-mark{font:700 13px/1.3 var(--mono);flex:0 0 auto}
+.ci-mark.good{color:var(--good)}.ci-mark.warn{color:var(--warn)}.ci-mark.bad{color:var(--bad)}
+.ci-pts{
+  font:600 12.5px/1.3 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  color:var(--text-muted);white-space:nowrap;
+}
+.stack-wrap{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.stack-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:5px 10px;border-radius:4px;
+  border:1px solid var(--hairline);
+  background:var(--bg);font-size:13px;font-weight:500;color:var(--text);
+}
+.stack-cat{
+  font:600 12px/1.1 var(--mono);text-transform:uppercase;letter-spacing:0.03em;
+  color:var(--accent);
+}
+.stack-cat.mail{color:var(--good)}
+.stack-cat.send{color:var(--warn)}
+
+.kv-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px 16px;margin-top:8px;
+}
+.kv{padding:8px 0;border-bottom:1px solid var(--hairline);min-width:0}
+.kv-k{font:600 12px/1.2 var(--mono);color:var(--text-muted);text-transform:uppercase;letter-spacing:0.04em}
+.kv-v{
+  font:500 13.5px/1.35 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  margin-top:4px;word-break:break-word;color:var(--text);
+}
+.dns-block{display:flex;flex-direction:column;border-top:1px solid var(--hairline)}
+.rec-box{padding:10px 0;border-bottom:1px solid var(--hairline);font-size:13px}
+.rec-box summary{cursor:pointer;font-weight:600;color:var(--text)}
+.rec-list{
+  margin:8px 0 0;padding-left:18px;
+  font:400 12.5px/1.5 var(--mono);word-break:break-all;color:var(--text-muted);
+}
+.rec-list li{margin:3px 0}
+.rec-mono{margin:8px 0 0;font:400 12.5px/1.5 var(--mono);word-break:break-all;color:var(--text)}
+.rec-sub{margin:4px 0 0;font-size:12.5px;color:var(--text-muted)}
+.raw-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+
+.diag-cta{
+  margin-top:20px;padding-top:20px;border-top:1px solid var(--hairline);
+}
+.diag-cta h3{margin:0 0 8px;font-size:16px}
+.diag-cta p{max-width:65ch;font-size:14px;color:var(--text-muted);margin:0 0 14px}
+.diag-cta-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:16px;margin-bottom:14px;
+}
+.diag-cta-item{
+  padding:12px 0;border-top:1px solid var(--hairline);
+  display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-width:0;
+}
+.diag-cta-slug{font:600 13.5px/1.35 var(--mono);color:var(--text);word-break:break-word}
+.diag-cta-price{
+  font:600 13px/1.3 var(--mono);
+  font-variant-numeric:tabular-nums slashed-zero;
+  color:var(--good);margin-top:3px;
+}
+.diag-cta-desc{font-size:13.5px;color:var(--text-muted);margin-top:4px;max-width:54ch}
+.diag-cta-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+/* Footer */
+.footer{
+  margin-top:64px;padding-top:24px;
+  border-top:1px solid var(--hairline);
+  font-size:13.5px;color:var(--text-muted);
+}
+.footer-top{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;margin-bottom:12px;
+}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.footer-links a{color:var(--text-muted);font-weight:500}
+.footer-links a:hover{color:var(--accent)}
+.footer-vertical{
+  padding:10px 0;margin:8px 0;
+  border-top:1px solid var(--hairline);
+  border-bottom:1px solid var(--hairline);
+  font-size:13.5px;color:var(--text-muted);
+}
+.footer-vertical b{color:var(--text);font-weight:600}
+.footer-note{margin:10px 0 0;max-width:65ch;font-size:13px;color:var(--text-muted)}
+.glama-badge{display:block;border-radius:4px}
+
+/* Privacy Policy (long-form reading page) */
+.policy{max-width:72ch;margin:0 auto;padding:20px 0 0}
+.policy-head h1{
+  font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-0.025em;
+  margin:0 0 12px;
+}
+.policy-lead{font-size:17px;line-height:1.55;color:var(--text-muted);margin:0 0 10px}
+.policy-date{font:500 13px/1.4 var(--mono);color:var(--text-muted);margin:0}
+.policy-summary{
+  margin-top:28px;padding:16px 20px;
+  background:var(--surface);border:1px solid var(--hairline);border-radius:6px;
+}
+.policy-summary h2{font-size:18px;line-height:1.35;letter-spacing:-0.01em;margin:0 0 8px}
+.policy-summary ul{margin:0 0 0 20px}
+.policy-summary li{margin:5px 0;font-size:15px;line-height:1.6}
+.policy-section{margin-top:40px;padding-top:28px;border-top:1px solid var(--hairline);scroll-margin-top:72px}
+.policy-section h2{font-size:21px;line-height:1.3;letter-spacing:-0.015em;margin:0 0 10px}
+.policy-section p,.policy-section li{font-size:15.5px;line-height:1.7}
+.policy-section p{margin:10px 0}
+.policy-section ul{margin:10px 0 10px 22px}
+.policy-section li{margin:6px 0}
+.policy code{overflow-wrap:anywhere}
+
+/* Responsive Breakpoints */
+@media (max-width:960px){
+  .catalog-head{display:none}
+  .cat-main{
+    grid-template-columns:minmax(0,1fr);
+    gap:10px;padding:14px 12px;
+  }
+  .cat-meta-strip{
+    display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;
+    padding-top:4px;
+  }
+  .cat-col-num{text-align:left;display:inline-flex;gap:6px;align-items:baseline}
+  .cat-mobile-lbl{
+    display:inline;font:500 12px/1.2 var(--mono);color:var(--text-muted);
+  }
+  .cat-col-actions{justify-content:flex-start}
+  .builder-frame{grid-template-columns:minmax(0,1fr);padding:16px}
+  .builder-right{border-left:none;border-top:1px solid var(--hairline);padding-left:0;padding-top:20px}
+  .diag-grid{grid-template-columns:minmax(0,1fr)}
+  .diag-col-right{border-left:none;border-top:1px solid var(--hairline);padding-left:0;padding-top:20px}
+}
+@media (max-width:480px){
+  main{padding:18px 16px 64px}
+  .topbar-in{padding:10px 16px;gap:10px}
+  .nav-links{gap:10px 12px;font-size:13px}
+  .hero{padding:18px 0 8px}
+  .mcp-bar{padding:14px}
+  .diag-frame{padding:16px}
+  .cmp-body{padding:10px 10px 14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:0.01ms !important;animation-duration:0.01ms !important}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="./" aria-label="Studio 001 Home">
+      <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="28" height="28" fill="none" aria-hidden="true"><rect width="512" height="512" rx="96" fill="var(--mark-bg)" stroke="var(--mark-ring)" stroke-width="20"/><rect x="119" y="117" width="108" height="110" rx="28" stroke="var(--mark-ink)" stroke-width="30"/><line x1="138" y1="208" x2="208" y2="136" stroke="var(--mark-ink)" stroke-width="22" stroke-linecap="butt"/><rect x="285" y="117" width="108" height="110" rx="28" stroke="var(--mark-ink)" stroke-width="30"/><rect x="104" y="322" width="138" height="38" rx="7" fill="var(--accent)"/><path d="M290 314 L338 272 H376 V410 H336 V318 L302 346 Z" fill="var(--mark-ink)"/></svg>
+      <span class="brand-word"><span class="brand-name">STUDIO</span><span class="brand-num">001</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="./#compare" class="">Catalog</a>
+      <a href="./#mcp-builder">MCP Builder</a>
+      <a href="./diagnostic.html" class="">DNS Diagnostic</a>
+      <a href="https://apify.com/studio001?fpr=fp2m8h">Apify Store</a>
+      <a href="https://github.com/studio001inc/studio001-agent-tools">GitHub</a>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Switch color theme" aria-pressed="false">Light</button>
+    </nav>
+  </div>
+</header>
+<main>
+<article class="policy" aria-labelledby="policy-title">
+<header class="policy-head">
+<h1 id="policy-title">Privacy Policy</h1>
+<p class="policy-lead">How Studio 001 handles data on this website, on our open MCP endpoints, and in our Apify Actors.</p>
+<p class="policy-date">Effective <time datetime="2026-12-16">December 16, 2026</time></p>
+</header>
+<section class="policy-summary" aria-labelledby="summary-h">
+<h2 id="summary-h">In short</h2>
+<ul>
+<li>This website sets no cookies and runs no analytics or advertising scripts.</li>
+<li>Our MCP endpoints do not store your Apify token. They pass it to Apify only when you call a tool.</li>
+<li>Our endpoint code writes no logs, and Cloudflare Workers logging is off. Cloudflare still keeps its own sampled request records, including IP addresses, for at least 31 days.</li>
+<li>Actor runs happen in your own Apify account, under Apify's terms.</li>
+<li>We do not sell information about you or use it for advertising.</li>
+</ul>
+</section>
+<section class="policy-section" id="scope" aria-labelledby="scope-h">
+<h2 id="scope-h">What this policy covers</h2>
+<p>This policy covers what Studio 001 operates: the website at <code>studio001.dev</code>, the five open MCP endpoints below, and the Studio 001 Actors on Apify that you call through them.</p>
+<ul>
+<li><code>https://agent-tools.studio001.dev/mcp</code></li>
+<li><code>https://shopify-app-store-mcp.studio001.dev/mcp</code></li>
+<li><code>https://oliveyoung-kbeauty-mcp.studio001.dev/mcp</code></li>
+<li><code>https://tiktok-shop-us-mcp.studio001.dev/mcp</code></li>
+<li><code>https://coupang-korea-mcp.studio001.dev/mcp</code></li>
+</ul>
+</section>
+<section class="policy-section" id="website" aria-labelledby="website-h">
+<h2 id="website-h">The website</h2>
+<ul>
+<li>GitHub Pages hosts the site. GitHub says it logs and stores the IP address of every visitor to a GitHub Pages site for security purposes (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a>).</li>
+<li>The site sets no cookies and loads no analytics, advertising, or tracking scripts.</li>
+<li>If you switch between the light and dark themes, your choice is saved in your browser's local storage under <code>s001_theme</code>. It stays on your device.</li>
+<li>The footer shows a score badge image from <code>glama.ai</code>. When your browser loads it, Glama receives the usual request details, such as your IP address and browser type.</li>
+<li>The DNS diagnostic runs in your browser. When you run a check, your browser sends the domain to Cloudflare's public DNS resolver (<code>cloudflare-dns.com</code>), or to Google Public DNS (<code>dns.google</code>) if that request fails, and to <code>rdap.org</code> for registration data. If you enter an email address, only the part after the @ is sent. Nothing you enter is sent to Studio 001.</li>
+<li>The Copy Share Link button puts what you entered into the copied link. Anyone who opens that link sends it to GitHub Pages and runs the same check.</li>
+<li>The catalog search, the MCP config builder, and the copy buttons work inside your browser and send nothing.</li>
+</ul>
+</section>
+<section class="policy-section" id="endpoints" aria-labelledby="endpoints-h">
+<h2 id="endpoints-h">Open MCP endpoints</h2>
+<p>Each endpoint is a Cloudflare Worker, a small program that runs on Cloudflare's network.</p>
+<ul>
+<li>The Worker answers requests such as <code>initialize</code>, <code>ping</code> and <code>tools/list</code> by itself, from a tool list built into its code. Only <code>tools/call</code> requests go to Apify.</li>
+<li>A <code>tools/call</code> request is forwarded to Apify's hosted MCP server, <code>mcp.apify.com</code>, with its tool name and arguments, together with the Apify token from your <code>Authorization: Bearer</code> header if you sent one. Apify's reply is streamed back to you.</li>
+<li>The Worker does not store your token, your requests, or Apify's replies. It has no storage attached (no KV, D1, R2, Durable Objects, Queues, or Analytics Engine), and its code writes no logs.</li>
+<li>The endpoints hold no Studio 001 Apify token, so every Actor run uses your token and your account.</li>
+<li>Some tools run without a token. The agent-tools endpoint also offers Apify's general tools, such as <code>call-actor</code>, which can run Actors from other developers. Those runs follow Apify's terms and those developers' own policies.</li>
+</ul>
+</section>
+<section class="policy-section" id="logs" aria-labelledby="logs-h">
+<h2 id="logs-h">Logs</h2>
+<ul>
+<li>For all five endpoints, Workers Logs, traces, Logpush, and tail consumers are turned off, and no log export is set up.</li>
+<li>Cloudflare keeps its own records of requests that pass through its network. Its dashboard shows us sampled records of requests to the endpoints with the time, host, path, method, status code, IP address, country, and user agent. Cloudflare says these records are kept for at least 31 days (<a href="https://developers.cloudflare.com/observability/logs/datasets/#sampled-analytics-datasets">Cloudflare documentation</a>).</li>
+<li>When we troubleshoot an endpoint, we may watch a live stream of its requests with Cloudflare's tail tool. From it we keep only the time, HTTP method, URL, status code and outcome, user agent, processing time, error count, and whether an Authorization header was present. We do not keep header values, tokens, IP addresses, or request bodies.</li>
+</ul>
+</section>
+<section class="policy-section" id="actors" aria-labelledby="actors-h">
+<h2 id="actors-h">Apify and our Actors</h2>
+<ul>
+<li>Apify runs our Actors and bills you for them. A run happens in your own Apify account. Its input, results, and log are stored there under Apify's terms and <a href="https://docs.apify.com/legal/privacy-policy">privacy policy</a>.</li>
+<li>Every Studio 001 Actor offered through these endpoints uses Apify's limited permissions. Apify's Actor terms describe this as access to the Actor's own storage, the data it generates, and resources you make available to it, rather than your whole account (<a href="https://docs.apify.com/legal/actor-terms-and-conditions">Apify Actor terms</a>).</li>
+<li>Our Actors use your input to collect the data you asked for from the websites and services each Actor is built for.</li>
+<li>The email verification Actor (<code>b2b-email-finder-smtp-mx-verifier</code>) by default sends each address you ask it to check to a relay server we run in the United States. The relay asks the recipient's mail server whether the address exists.</li>
+<li>The AI search visibility Actor (<code>ai-search-aeo-brand-monitor</code>) sends your queries to the search and AI answer services you choose, with Google as the default. For Perplexity, it can use OpenRouter with our API key when you do not provide your own key (<a href="https://openrouter.ai/privacy">OpenRouter privacy policy</a>).</li>
+<li>If you give an Actor your own API key for another service, the Actor sends that service the data it needs for the job, using your key.</li>
+</ul>
+<p>What Apify shows us: according to Apify's documentation, Actor developers see metrics aggregated across all runs, such as revenue, costs, user counts, and run success rates (<a href="https://docs.apify.com/actors/monetize#actor-analytics">Actor analytics</a>). A developer can also see a run's input, log, and output when the user shares that run, for example by turning on “Share run data with developers” in Apify settings or by including a run link in an issue report (<a href="https://docs.apify.com/account/collaboration/general-resource-access#automatically-sharing-runs-with-public-actor-creators">run sharing</a>).</p>
+</section>
+<section class="policy-section" id="providers" aria-labelledby="providers-h">
+<h2 id="providers-h">Service providers</h2>
+<ul>
+<li><b>Cloudflare</b> runs the five endpoints and provides DNS for <code>studio001.dev</code>. To deliver traffic and protect it from abuse, Cloudflare processes connection data such as IP addresses (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>).</li>
+<li><b>GitHub</b> hosts the website on GitHub Pages (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>).</li>
+<li><b>Apify</b> runs the Actors, stores your runs in your Apify account, and handles billing (<a href="https://docs.apify.com/legal/privacy-policy">Apify privacy policy</a>).</li>
+<li><b>Glama</b> serves the score badge in the footer (<a href="https://glama.ai/policies/privacy-policy">Glama privacy policy</a>).</li>
+<li>The DNS diagnostic uses <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare public DNS</a>, <a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS</a>, and <a href="https://about.rdap.org/">rdap.org</a>.</li>
+</ul>
+</section>
+<section class="policy-section" id="contact" aria-labelledby="contact-h">
+<h2 id="contact-h">Contact</h2>
+<p>Questions or requests about this policy: <a href="mailto:studio001.kr@gmail.com">studio001.kr@gmail.com</a>. For data that Apify, Cloudflare, GitHub, or Glama hold, you can also contact them directly.</p>
+</section>
+<section class="policy-section" id="changes" aria-labelledby="changes-h">
+<h2 id="changes-h">Changes</h2>
+<p>If our practices change, we will update this page and its effective date.</p>
+</section>
+</article>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-links">
+      <a href="./">Storefront &amp; Price Comparison</a>
+      <a href="https://apify.com/studio001?fpr=fp2m8h">apify.com/studio001</a>
+      <a href="https://github.com/studio001inc/studio001-agent-tools">studio001-agent-tools</a>
+      <a href="https://github.com/studio001inc/studio001-apify-clients">studio001-apify-clients</a>
+      <a href="https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools">Glama Connector</a>
+      <a href="https://glama.ai/mcp/servers/studio001inc/studio001-agent-tools">Glama Server</a>
+      <a href="https://serverdex.io/server/io-github-studio001inc-studio001-agent-tools">Serverdex</a>
+      <a href="https://studio001.co.kr">studio001.co.kr</a>
+      <a href="mailto:studio001.kr@gmail.com">studio001.kr@gmail.com</a>
+      <a href="./privacy">Privacy Policy</a>
+    </div>
+    <a href="https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools" aria-label="Studio 001 Apify Agent Tools on Glama">
+      <img class="glama-badge" src="https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools/badges/score.svg" width="110" height="20" alt="Studio 001 MCP Server score on Glama" loading="lazy">
+    </a>
+  </div>
+  <div class="footer-vertical">
+    <b>Vertical Product:</b> <a href="https://elsinore.app">Elsinore</a> &mdash; TikTok Shop US competitive store monitoring, by STUDIO 001.
+  </div>
+  <p class="footer-note">Spotted an outdated figure? Open an issue in <a href="https://github.com/studio001inc/studio001-agent-tools">studio001-agent-tools</a>. Zero cookies, zero tracking, zero analytics. Diagnostic queries run directly in your browser via public DNS-over-HTTPS and IANA RDAP.</p>
+</footer>
+</main>
+<script>(function () {
+  "use strict";
+
+  // ---------- Theme Toggle (Dark default, no cookies) ----------
+  const root = document.documentElement;
+  const themeBtn = document.getElementById("theme-toggle");
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+  function isLight() {
+    return root.getAttribute("data-theme") === "light";
+  }
+  function syncThemeUI() {
+    const light = isLight();
+    if (themeBtn) {
+      themeBtn.textContent = light ? "Dark" : "Light";
+      themeBtn.setAttribute("aria-pressed", light ? "true" : "false");
+    }
+    if (themeMeta) themeMeta.setAttribute("content", light ? "#F6F6F3" : "#0B0E0D");
+  }
+  syncThemeUI();
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
+      if (isLight()) {
+        root.removeAttribute("data-theme");
+        try { localStorage.setItem("s001_theme", "dark"); } catch (_) {}
+      } else {
+        root.setAttribute("data-theme", "light");
+        try { localStorage.setItem("s001_theme", "light"); } catch (_) {}
+      }
+      syncThemeUI();
+    });
+  }
+})();</script>
+</body></html>

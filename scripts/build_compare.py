@@ -1,4 +1,4 @@
-"""Build the Studio 001 GitHub Pages site (docs/index.html + docs/diagnostic.html), its data
+"""Build the Studio 001 GitHub Pages site (docs/index.html, docs/diagnostic.html, docs/privacy.html), its data
 snapshot (docs/compare.json), the actor table in README.md and llms.txt, all from LIVE
 anonymous Apify Store API data.
 
@@ -28,9 +28,10 @@ import urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from catalog import (ACTORS, CONTACT, GROUPS, NAMESPACE, PAGES_URL, REPO_URL,  # noqa: E402
                      STORE_BASE, STORE_PROFILE_URL, mcp_url, store_url)
+from ui.privacy import EFFECTIVE_ISO as PRIVACY_EFFECTIVE  # noqa: E402
 from tools_ui import (GLAMA_CONNECTOR_URL, GLAMA_SERVER_URL, GROUP_SHORT_LABELS,  # noqa: E402
                       render_diagnostic_section, render_footer, render_head_meta,
-                      render_mcp_builder, render_site_header,
+                      render_mcp_builder, render_privacy_html, render_site_header,
                       render_standalone_diagnostic_html, render_storefront_hero,
                       render_tools_script)
 
@@ -529,8 +530,8 @@ def write_crawl_files(data):
     """robots.txt and sitemap.xml at the custom-domain root (the github.io project path could not own them)."""
     base = PAGES_URL.rstrip("/")
     lastmod = data["fetched_at"][:10]
-    pages = [f"{base}/", f"{base}/diagnostic.html"]
-    urls = "".join(f"  <url><loc>{u}</loc><lastmod>{lastmod}</lastmod></url>\n" for u in pages)
+    pages = [(f"{base}/", lastmod), (f"{base}/diagnostic.html", lastmod), (f"{base}/privacy", PRIVACY_EFFECTIVE)]
+    urls = "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in pages)
     (ROOT / "docs" / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n", encoding="utf-8")
@@ -556,6 +557,7 @@ def main():
         compare_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (ROOT / "docs" / "index.html").write_text(render_html(data), encoding="utf-8")
     (ROOT / "docs" / "diagnostic.html").write_text(render_standalone_diagnostic_html(data), encoding="utf-8")
+    (ROOT / "docs" / "privacy.html").write_text(render_privacy_html(), encoding="utf-8")
     (ROOT / "docs" / ".nojekyll").write_text("", encoding="utf-8")
     replace_block(ROOT / "README.md", "<!-- ACTOR-TABLE:START -->", "<!-- ACTOR-TABLE:END -->", readme_table(data))
     llms_body = render_llms(data)

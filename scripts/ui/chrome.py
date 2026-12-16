@@ -59,9 +59,12 @@ def render_head_meta(title, description, canonical):
 
 
 def render_site_header(active_page="index"):
+    """active_page: "index", "diagnostic" or "privacy" (the privacy page has no catalog or builder)."""
+    is_home = active_page == "index"
     is_diag = active_page == "diagnostic"
-    catalog_href = "#compare" if not is_diag else "./#compare"
-    diag_href = "./diagnostic.html" if not is_diag else "#diagnostic"
+    catalog_href = "#compare" if is_home else "./#compare"
+    builder_href = "./#mcp-builder" if active_page == "privacy" else "#mcp-builder"
+    diag_href = "#diagnostic" if is_diag else "./diagnostic.html"
     return f"""<header class="topbar">
   <div class="topbar-in">
     <a class="brand" href="./" aria-label="Studio 001 Home">
@@ -69,8 +72,8 @@ def render_site_header(active_page="index"):
       <span class="brand-word"><span class="brand-name">STUDIO</span><span class="brand-num">001</span></span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="{catalog_href}" class="{'active' if not is_diag else ''}">Catalog</a>
-      <a href="#mcp-builder">MCP Builder</a>
+      <a href="{catalog_href}" class="{'active' if is_home else ''}">Catalog</a>
+      <a href="{builder_href}">MCP Builder</a>
       <a href="{diag_href}" class="{'active' if is_diag else ''}">DNS Diagnostic</a>
       <a href="{esc(STORE_PROFILE_URL)}">Apify Store</a>
       <a href="{esc(REPO_URL)}">GitHub</a>
@@ -153,6 +156,7 @@ def render_footer(standalone=False):
       <a href="{esc(SERVERDEX_URL)}">Serverdex</a>
       <a href="{esc(STUDIO_KR_URL)}">studio001.co.kr</a>
       <a href="mailto:{esc(CONTACT)}">{esc(CONTACT)}</a>
+      <a href="./privacy">Privacy Policy</a>
     </div>
     <a href="{esc(GLAMA_CONNECTOR_URL)}" aria-label="Studio 001 Apify Agent Tools on Glama">
       <img class="glama-badge" src="{esc(GLAMA_BADGE_URL)}" width="110" height="20" alt="Studio 001 MCP Server score on Glama" loading="lazy">

@@ -1,5 +1,6 @@
-"""Repo self-check: every JSON file parses, the README pins exactly the catalog URL, and every
-link in README.md, llms.txt, SETUP-style docs, skills and docs/index.html answers HTTP 200.
+"""Repo self-check: every JSON file parses, the README pins exactly the catalog URL, every page links the
+privacy policy, and every link in README.md, llms.txt, SETUP-style docs, skills and docs/*.html answers HTTP 200
+(links to studio001.dev itself must exist in docs/).
 
 Run: python scripts/check.py            (exit code 1 on any failure)
 Links to Actors whose catalog status is "launching" are reported as WARN, not failures.
@@ -14,7 +15,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from catalog import ACTORS, mcp_url, store_url  # noqa: E402
+from catalog import ACTORS, PAGES_URL, mcp_url, store_url  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (studio001-agent-tools link check)"}
@@ -22,6 +23,8 @@ LAUNCHING = {store_url(a["slug"]) for a in ACTORS if a["status"] == "launching"}
 SKIP_HOSTS = ("mcp.apify.com",)  # API endpoints, not pages (need auth)
 # Search-engine ownership files (Naver Search Advisor, Google) are one-line tokens, not storefront pages.
 OWNERSHIP_FILE = re.compile(r"^(naver[0-9a-f]{32}|google[0-9a-f]{16})\.html$")
+# Pages that carry the catalog, the MCP builder and the DNS diagnostic. Every page links ./privacy in its footer.
+STOREFRONT_PAGES = ("index.html", "diagnostic.html")
 
 
 class Hrefs(html.parser.HTMLParser):
@@ -35,6 +38,14 @@ class Hrefs(html.parser.HTMLParser):
                 self.links.append(v)
             elif tag == "img" and k == "src" and v:
                 self.links.append(v)
+
+
+def local_target(base, link):
+    """Resolve a relative link; an extensionless page link resolves to x.html, as GitHub Pages serves /x."""
+    target = (base / link.split("#")[0].split("?")[0]).resolve()
+    if not target.exists() and not target.suffix:
+        return target.with_suffix(".html")
+    return target
 
 
 def md_links(text):
@@ -107,34 +118,44 @@ def main():
         body = token_file.read_text(encoding="utf-8").strip()
         if token_file.name not in body or "<" in body:
             failures.append(f"{token_file.relative_to(ROOT)} is not a bare ownership token file")
-    for req_name in ("index.html", "diagnostic.html"):
+    for req_name in STOREFRONT_PAGES + ("privacy.html",):
         if not (ROOT / "docs" / req_name).exists():
             failures.append(f"docs/{req_name} missing")
     live_expected = sum(1 for a in ACTORS if a["status"] == "live")
     for page in html_pages:
         raw_html = page.read_text(encoding="utf-8")
-        for needle in ('id="diagnostic"', 'id="mcp-builder"', glama_url):
-            if needle not in raw_html:
-                failures.append(f"{page.relative_to(ROOT)} missing {needle}")
-        m = re.search(r'<script id="s001-catalog" type="application/json">(.*?)</script>', raw_html, re.S)
-        if not m:
-            failures.append(f"{page.relative_to(ROOT)} missing embedded s001-catalog JSON")
-        else:
-            try:
-                cat_data = json.loads(m.group(1))
-                n_live = len(cat_data.get("actors") or [])
-                if n_live < live_expected:
-                    failures.append(f"{page.relative_to(ROOT)} catalog has {n_live} live actors, expected >= {live_expected}")
-            except Exception as e:
-                failures.append(f"{page.relative_to(ROOT)} invalid s001-catalog JSON: {e}")
+        if 'href="./privacy"' not in raw_html:
+            failures.append(f"{page.relative_to(ROOT)} footer lacks the ./privacy link")
+        if page.name in STOREFRONT_PAGES:
+            for needle in ('id="diagnostic"', 'id="mcp-builder"', glama_url):
+                if needle not in raw_html:
+                    failures.append(f"{page.relative_to(ROOT)} missing {needle}")
+            m = re.search(r'<script id="s001-catalog" type="application/json">(.*?)</script>', raw_html, re.S)
+            if not m:
+                failures.append(f"{page.relative_to(ROOT)} missing embedded s001-catalog JSON")
+            else:
+                try:
+                    cat_data = json.loads(m.group(1))
+                    n_live = len(cat_data.get("actors") or [])
+                    if n_live < live_expected:
+                        failures.append(f"{page.relative_to(ROOT)} catalog has {n_live} live actors, expected >= {live_expected}")
+                except Exception as e:
+                    failures.append(f"{page.relative_to(ROOT)} invalid s001-catalog JSON: {e}")
         hp = Hrefs()
         hp.feed(raw_html)
         for link in hp.links:
             links.setdefault(link, set()).add((page, page.parent))
 
-    remote = []
+    # Our own pages are checked against docs/, which is what the next Pages deploy serves; the live root
+    # stays in the remote check so a broken custom domain still fails.
+    remote = [PAGES_URL]
     for link, refs in links.items():
         if link.startswith("mailto:") or link.startswith("#"):
+            continue
+        if link.startswith(PAGES_URL):
+            for src, _base in refs:
+                if not local_target(ROOT / "docs", link[len(PAGES_URL):] or "./").exists():
+                    failures.append(f"LOCAL {src.relative_to(ROOT)} -> {link} not in docs/")
             continue
         if link.startswith("http"):
             if any(h in link for h in SKIP_HOSTS):
@@ -142,8 +163,7 @@ def main():
             remote.append(link)
         else:
             for src, base in refs:
-                target = (base / link.split("#")[0]).resolve()
-                if not target.exists():
+                if not local_target(base, link).exists():
                     failures.append(f"LOCAL {src.relative_to(ROOT)} -> {link} missing")
     with ThreadPoolExecutor(8) as ex:
         results = dict(zip(remote, ex.map(status, remote)))
