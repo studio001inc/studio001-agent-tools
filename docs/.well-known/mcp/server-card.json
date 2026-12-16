@@ -125,7 +125,7 @@
         {
           "name": "studio001/tiktok-shop-best-sellers-scraper",
           "status": "live",
-          "description": "Rank TikTok Shop US best sellers per category or keyword, with estimated GMV, discount and a sales-velocity tier.",
+          "description": "Track TikTok Shop US best sellers across 28 categories with estimated GMV, brand_name, FBT badges, datasetId chaining and previousDatasetId rank/sales velocity diffs ($1.80/1K Gold).",
           "url": "https://apify.com/studio001/tiktok-shop-best-sellers-scraper?fpr=fp2m8h"
         },
         {
@@ -203,7 +203,7 @@
         {
           "name": "studio001/musinsa-reviews-scraper",
           "status": "live",
-          "description": "Extract Musinsa Korea product reviews (무신사 리뷰) with star ratings, height/weight/gender, fit surveys, purchased size options & photos ($0 proxy).",
+          "description": "Extract Musinsa Korea product reviews (무신사 리뷰) with structured sizeFit/color/thickness surveys, height/weight, #43 datasetId chaining & previousDatasetId/sinceDate incremental sync ($0.99/1K Free, $0.70/1K Gold).",
           "url": "https://apify.com/studio001/musinsa-reviews-scraper?fpr=fp2m8h"
         }
       ]

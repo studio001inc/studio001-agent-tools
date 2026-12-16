@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-16T10:35:56Z",
-  "finished_at": "2026-12-16T10:37:19Z",
+  "fetched_at": "2026-12-16T15:08:30Z",
+  "finished_at": "2026-12-16T15:09:57Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:35:58Z",
+      "fetched_at": "2026-12-16T15:08:34Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -91,7 +91,7 @@
           "title": "TikTok Shop Scraper API — Products, Reviews, GMV | $2/1k",
           "url": "https://apify.com/pro100chok/tiktok-shop-scraper-usage",
           "description": "Scrape TikTok Shop in 6 markets (US, SG, MY, TH, VN, PH): keyword search, categories, full product details with variants, reviews one-per-row, store analytics with GMV estimates and creator profiles. Local prices and currencies. No login, no API key, no proxy setup. Clean JSON, CSV and Excel export.",
-          "users30d": 411,
+          "users30d": 412,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -135,20 +135,20 @@
     {
       "slug": "tiktok-shop-best-sellers-scraper",
       "group": "ecommerce",
-      "job": "Rank TikTok Shop US best sellers per category or keyword, with estimated GMV, discount and a sales-velocity tier.",
+      "job": "Track TikTok Shop US best sellers across 28 categories with estimated GMV, brand_name, FBT badges, datasetId chaining and previousDatasetId rank/sales velocity diffs ($1.80/1K Gold).",
       "query": "tiktok shop best sellers",
       "must": [
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:00Z",
+      "fetched_at": "2026-12-16T15:08:36Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
         "title": "TikTok Shop Top Products Scraper · $1.80/1K · Best Sellers",
         "url": "https://apify.com/studio001/tiktok-shop-best-sellers-scraper",
-        "description": "TikTok Shop Top Products & Best Sellers Scraper across 28 US categories ranked by sold_count, estimated GMV & velocity tier — 256MB zero-browser SSR HTTP/2 ($1.80/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST ready.",
-        "users30d": 0,
+        "description": "Track TikTok Shop US Top Products & Best Sellers across 28 categories with estimated GMV, FBT/shipping badges, brand_name, datasetId chaining & previousDatasetId rank/sales velocity diffing ($1.80/1K Gold, Platform costs included, $0 on unchanged/blocks).",
+        "users30d": 1,
         "rating": 0,
         "reviews": 0,
         "price": {
@@ -263,7 +263,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:02Z",
+      "fetched_at": "2026-12-16T15:08:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -417,7 +417,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:04Z",
+      "fetched_at": "2026-12-16T15:08:40Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -526,7 +526,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:05Z",
+      "fetched_at": "2026-12-16T15:08:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -675,7 +675,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:07Z",
+      "fetched_at": "2026-12-16T15:08:44Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -810,7 +810,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:09Z",
+      "fetched_at": "2026-12-16T15:08:46Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -945,7 +945,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:11Z",
+      "fetched_at": "2026-12-16T15:08:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -1092,7 +1092,7 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:13Z",
+      "fetched_at": "2026-12-16T15:08:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -1221,7 +1221,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:15Z",
+      "fetched_at": "2026-12-16T15:08:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -1323,7 +1323,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:17Z",
+      "fetched_at": "2026-12-16T15:08:53Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1432,7 +1432,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:19Z",
+      "fetched_at": "2026-12-16T15:08:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1555,7 +1555,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:21Z",
+      "fetched_at": "2026-12-16T15:08:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1633,7 +1633,7 @@
           "title": "Instagram Reel Scraper",
           "url": "https://apify.com/apify/instagram-reel-scraper",
           "description": "Scrape or download Instagram reels. Just add Instagram profile or reel URL, and get caption, timestamp, transcript, hashtags, mentions, tagged users, comments, likes, shares, views, duration, and downloaded video. Export scraped data, schedule via API, and integrate with other tools or AI workflows.",
-          "users30d": 34288,
+          "users30d": 34314,
           "rating": 4.393739564499952,
           "reviews": 102,
           "price": {
@@ -1722,7 +1722,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:23Z",
+      "fetched_at": "2026-12-16T15:08:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1787,7 +1787,7 @@
           "title": "Fast YouTube Channel Scraper",
           "url": "https://apify.com/streamers/youtube-channel-scraper",
           "description": "This alternative YouTube Data API has no limits or quotas. Use it to scrape one or multiple YouTube channels: channel info, URL, total number of subscribers, videos and views, creation date. Try it and get basic video data. You can download extracted data in JSON, CSV, and Excel.",
-          "users30d": 4752,
+          "users30d": 4748,
           "rating": 4.614645649508613,
           "reviews": 45,
           "price": {
@@ -1837,7 +1837,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:25Z",
+      "fetched_at": "2026-12-16T15:09:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1960,7 +1960,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:27Z",
+      "fetched_at": "2026-12-16T15:09:03Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -2102,7 +2102,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:29Z",
+      "fetched_at": "2026-12-16T15:09:05Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -2231,7 +2231,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:31Z",
+      "fetched_at": "2026-12-16T15:09:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -2365,7 +2365,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:33Z",
+      "fetched_at": "2026-12-16T15:09:08Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -2499,7 +2499,7 @@
         "chrome"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:35Z",
+      "fetched_at": "2026-12-16T15:09:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -2627,7 +2627,7 @@
         "workday"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:37Z",
+      "fetched_at": "2026-12-16T15:09:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
@@ -2729,7 +2729,7 @@
         "remote"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:39Z",
+      "fetched_at": "2026-12-16T15:09:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
@@ -2845,7 +2845,7 @@
         "app store"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:41Z",
+      "fetched_at": "2026-12-16T15:09:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
@@ -2986,7 +2986,7 @@
         "patent"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:43Z",
+      "fetched_at": "2026-12-16T15:09:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-patents-claims-intel-api",
@@ -3102,7 +3102,7 @@
         "keyword"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:45Z",
+      "fetched_at": "2026-12-16T15:09:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/keyword-autocomplete-multiengine-api",
@@ -3249,7 +3249,7 @@
         "play"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:47Z",
+      "fetched_at": "2026-12-16T15:09:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-play-apps-reviews-intel-api",
@@ -3358,7 +3358,7 @@
         "saramin"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:49Z",
+      "fetched_at": "2026-12-16T15:09:25Z",
       "our_search_position": 9,
       "ours": {
         "id": "studio001/saramin-wanted-korea-jobs-api",
@@ -3467,7 +3467,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:51Z",
+      "fetched_at": "2026-12-16T15:09:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/musinsa-kr-fashion-ranking-api",
@@ -3576,7 +3576,7 @@
         "korea"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:53Z",
+      "fetched_at": "2026-12-16T15:09:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/dart-korea-filings-intel-api",
@@ -3722,7 +3722,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:54Z",
+      "fetched_at": "2026-12-16T15:09:31Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-llms-txt-sitemap-ai-audit-api",
@@ -3837,7 +3837,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:36:58Z",
+      "fetched_at": "2026-12-16T15:09:33Z",
       "our_search_position": 6,
       "ours": {
         "id": "studio001/coupang-search-scraper",
@@ -3952,7 +3952,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:00Z",
+      "fetched_at": "2026-12-16T15:09:35Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-product-detail-scraper",
@@ -4073,7 +4073,7 @@
         "oliveyoung"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:02Z",
+      "fetched_at": "2026-12-16T15:09:37Z",
       "our_search_position": 8,
       "ours": {
         "id": "studio001/oliveyoung-reviews-scraper",
@@ -4175,7 +4175,7 @@
         "shopify"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:04Z",
+      "fetched_at": "2026-12-16T15:09:40Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-store-products-scraper",
@@ -4230,28 +4230,6 @@
           }
         },
         {
-          "id": "bovi/shopify-products-scraper",
-          "title": "Shopify Products Scraper — No Auth | $0.9/1K",
-          "url": "https://apify.com/bovi/shopify-products-scraper",
-          "description": "Collect public Shopify product or variant records from a store's /products.json catalog. Get title, price, SKU, availability, and images. Run with store URLs and no Shopify login or API key. Pricing: $0.90 per 1,000 results on Free, plus Actor Start.",
-          "users30d": 11,
-          "rating": 0,
-          "reviews": 0,
-          "price": {
-            "model": "PAY_PER_EVENT",
-            "event": "apify-default-dataset-item",
-            "event_title": "Product",
-            "free_per_1k": 0.9,
-            "gold_per_1k": 0.873,
-            "tiered": true,
-            "per_run": false,
-            "start_fee": 5e-05,
-            "monthly": null,
-            "note": "",
-            "extras": []
-          }
-        },
-        {
           "id": "clearpath/shop-by-shopify-product-scraper",
           "title": "Shopify Product Search - All Stores, Any Keyword",
           "url": "https://apify.com/clearpath/shop-by-shopify-product-scraper",
@@ -4279,6 +4257,28 @@
               }
             ]
           }
+        },
+        {
+          "id": "bovi/shopify-products-scraper",
+          "title": "Shopify Products Scraper — No Auth | $0.9/1K",
+          "url": "https://apify.com/bovi/shopify-products-scraper",
+          "description": "Collect public Shopify product or variant records from a store's /products.json catalog. Get title, price, SKU, availability, and images. Run with store URLs and no Shopify login or API key. Pricing: $0.90 per 1,000 results on Free, plus Actor Start.",
+          "users30d": 11,
+          "rating": 0,
+          "reviews": 0,
+          "price": {
+            "model": "PAY_PER_EVENT",
+            "event": "apify-default-dataset-item",
+            "event_title": "Product",
+            "free_per_1k": 0.9,
+            "gold_per_1k": 0.873,
+            "tiered": true,
+            "per_run": false,
+            "start_fee": 5e-05,
+            "monthly": null,
+            "note": "",
+            "extras": []
+          }
         }
       ]
     },
@@ -4291,7 +4291,7 @@
         "trustpilot"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:06Z",
+      "fetched_at": "2026-12-16T15:09:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/trustpilot-reviews-scraper",
@@ -4425,7 +4425,7 @@
         "flights"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:08Z",
+      "fetched_at": "2026-12-16T15:09:44Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-flights-scraper",
@@ -4546,7 +4546,7 @@
         "zillow"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:10Z",
+      "fetched_at": "2026-12-16T15:09:46Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/zillow-search-scraper",
@@ -4648,7 +4648,7 @@
         "booking"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:12Z",
+      "fetched_at": "2026-12-16T15:09:48Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/booking-reviews-scraper",
@@ -4764,7 +4764,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:14Z",
+      "fetched_at": "2026-12-16T15:09:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-reviews-scraper",
@@ -4867,19 +4867,19 @@
     {
       "slug": "musinsa-reviews-scraper",
       "group": "ecommerce",
-      "job": "Extract Musinsa Korea product reviews (무신사 리뷰) with star ratings, height/weight/gender, fit surveys, purchased size options & photos ($0 proxy).",
+      "job": "Extract Musinsa Korea product reviews (무신사 리뷰) with structured sizeFit/color/thickness surveys, height/weight, #43 datasetId chaining & previousDatasetId/sinceDate incremental sync ($0.99/1K Free, $0.70/1K Gold).",
       "query": "musinsa reviews",
       "must": [
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:16Z",
+      "fetched_at": "2026-12-16T15:09:53Z",
       "our_search_position": 2,
       "ours": {
         "id": "studio001/musinsa-reviews-scraper",
         "title": "Musinsa Reviews Scraper (무신사 리뷰) · $0.99/1K",
         "url": "https://apify.com/studio001/musinsa-reviews-scraper",
-        "description": "Zero-browser, $0-proxy Musinsa Korea product reviews scraper (무신사 상품 후기·체형·사이즈): paginated K-fashion ratings, height/weight/fit metadata, purchased options, review photos & keyword/ranking lookup ($0.99 Free / $0.70 Gold, Platform costs included).",
+        "description": "Extract Musinsa Korea product reviews (무신사 상품 후기·체형·사이즈): ratings, structured sizeFit/color/thickness surveys, height/weight, datasetId chaining from #43 Ranking & incremental previousDatasetId/sinceDate sync ($0.99 Free / $0.70 Gold, Platform costs included).",
         "users30d": 1,
         "rating": 0,
         "reviews": 0,
@@ -4931,7 +4931,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-16T10:37:18Z",
+      "fetched_at": "2026-12-16T15:09:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-search-scraper",
