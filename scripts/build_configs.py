@@ -18,11 +18,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "studio001-apify"
 URL = mcp_url()
 LEAN_URL = mcp_url(lean=True)
-VERSION = "2.0.8"
+VERSION = "2.0.9"
 ASSETS_BASE = PAGES_URL.rstrip("/") + "/assets"
 PUBLIC_CONTACT = "hello@studio001.co.kr"
+REGISTRY_NAME = "dev.studio001/agent-tools"
 DESC = (f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, "
-        "Y Combinator startups, SEC EDGAR filings & Form 4, website tech stack/WHOIS, Substack RAG, "
+        "Google Hotels & Flights, Zillow, Trustpilot reviews, website tech stack/WHOIS, Substack RAG, "
         "Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, "
         "YouTube/Instagram transcripts, Korean e-commerce. Needs an Apify API token.")
 
@@ -142,7 +143,7 @@ def main():
     title = "Studio 001 Apify Agent Tools"
     short_desc = f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B leads, ads, travel, RAG."
     for rel, server_name in (("server.json", "io.github.studio001inc/studio001-agent-tools"),
-                             ("registry/dev.studio001/server.json", "dev.studio001/agent-tools")):
+                             ("registry/dev.studio001/server.json", REGISTRY_NAME)):
         write(rel, {
             "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
             "name": server_name,
@@ -176,7 +177,7 @@ def main():
 
     connector = {
         "name": "studio001-agent-tools",
-        "registryName": "dev.studio001/agent-tools",
+        "registryName": REGISTRY_NAME,
         "title": title,
         "version": VERSION,
         "description": short_desc,
@@ -221,7 +222,7 @@ def main():
     ]
 
     write("docs/.well-known/mcp/server-card.json", {
-        "name": "io.github.studio001inc/studio001-agent-tools",
+        "name": REGISTRY_NAME,
         "title": "Studio 001 Apify Agent Tools",
         "version": VERSION,
         "description": DESC,
@@ -307,7 +308,7 @@ def main():
         "skills": skills_entries,
         "catalog": {
             "name": "Studio 001 Apify Agent Tools",
-            "serverName": "io.github.studio001inc/studio001-agent-tools",
+            "serverName": REGISTRY_NAME,
             "version": VERSION,
             "toolCount": len(ACTORS),
             "liveToolCount": live_count,

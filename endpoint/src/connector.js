@@ -4,7 +4,7 @@ export const CONNECTOR = {
   name: "studio001-agent-tools",
   registryName: "dev.studio001/agent-tools",
   title: "Studio 001 Apify Agent Tools",
-  version: "2.0.8",
+  version: "2.0.9",
   description: "41 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B leads, ads, travel, RAG.",
   website: "https://studio001.dev/",
   repository: "https://github.com/studio001inc/studio001-agent-tools",

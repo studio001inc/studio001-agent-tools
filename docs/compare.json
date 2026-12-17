@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-17T15:38:17Z",
-  "finished_at": "2026-12-17T15:39:51Z",
+  "fetched_at": "2026-12-17T18:27:29Z",
+  "finished_at": "2026-12-17T18:28:53Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:21Z",
+      "fetched_at": "2026-12-17T18:27:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -113,7 +113,7 @@
           "title": "Tiktok Shop Search Scraper ✅",
           "url": "https://apify.com/pratikdani/tiktok-shop-search-scraper",
           "description": "This actor scrapes TikTok Shop search results for detailed product data, including titles, prices, sellers, ratings, descriptions, and media URLs. It's designed for market research, competitor analysis, trend spotting, and e-commerce strategy optimization.",
-          "users30d": 386,
+          "users30d": 388,
           "rating": 3.3673660829093226,
           "reviews": 4,
           "price": {
@@ -141,7 +141,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:23Z",
+      "fetched_at": "2026-12-17T18:27:34Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -212,7 +212,7 @@
           "title": "Tiktok Shop Search Scraper ✅",
           "url": "https://apify.com/pratikdani/tiktok-shop-search-scraper",
           "description": "This actor scrapes TikTok Shop search results for detailed product data, including titles, prices, sellers, ratings, descriptions, and media URLs. It's designed for market research, competitor analysis, trend spotting, and e-commerce strategy optimization.",
-          "users30d": 386,
+          "users30d": 388,
           "rating": 3.3673660829093226,
           "reviews": 4,
           "price": {
@@ -263,7 +263,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:25Z",
+      "fetched_at": "2026-12-17T18:27:36Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -417,7 +417,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:27Z",
+      "fetched_at": "2026-12-17T18:27:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -447,7 +447,7 @@
           "title": "Oliveyoung Scraper — Rankings, Search, Ingredients [💰 $4/1K]",
           "url": "https://apify.com/cocomoon/oliveyoung-scraper",
           "description": "Olive Young (oliveyoung.co.kr), Korea's #1 beauty retailer: official best-seller rankings (top 100 by category, period, gender, age), keyword search in its own popularity order, and full ingredient lists in Korean + English INCI. Prices, discounts, ratings, review counts and barcodes as clean JSON.",
-          "users30d": 55,
+          "users30d": 57,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -526,7 +526,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:29Z",
+      "fetched_at": "2026-12-17T18:27:40Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -563,7 +563,7 @@
           "title": "Coupang Search Scraper (쿠팡) - Products, Prices & Specs",
           "url": "https://apify.com/zen-studio/coupang-search-scraper",
           "description": "Scrape Coupang (쿠팡) products by keyword: prices, ratings, options, seller, delivery, specs, and certifications. Export thousands to JSON, CSV, or Excel. Korean or English keywords, no login needed. Each product includes the IDs to pull its reviews.",
-          "users30d": 85,
+          "users30d": 87,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -675,7 +675,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:32Z",
+      "fetched_at": "2026-12-17T18:27:42Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -810,7 +810,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:34Z",
+      "fetched_at": "2026-12-17T18:27:44Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -945,7 +945,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:36Z",
+      "fetched_at": "2026-12-17T18:27:46Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -1092,7 +1092,7 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:38Z",
+      "fetched_at": "2026-12-17T18:27:48Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -1221,7 +1221,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:39Z",
+      "fetched_at": "2026-12-17T18:27:50Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -1273,7 +1273,7 @@
           "title": "Email Verifier & Validator | Bulk Email Verification",
           "url": "https://apify.com/michael.g/email-verifier-validator",
           "description": "Bulk email verifier and email validator for email list verification. Verify email addresses, detect invalid emails, check deliverability, and clean email lists to reduce bounce rates.",
-          "users30d": 356,
+          "users30d": 354,
           "rating": 4.742435439441535,
           "reviews": 37,
           "price": {
@@ -1295,7 +1295,7 @@
           "title": "Email Verifier & Validator | 0.85$/1k - Bulk Email No API",
           "url": "https://apify.com/blessiticus/email-verifier-pro",
           "description": "Bulk email verifier & validator with live SMTP checks. Clean scraped lists from Google Maps, Apollo, or LinkedIn. Catch-all, disposable & syntax detection ($0.85/1k). No API key required.",
-          "users30d": 475,
+          "users30d": 469,
           "rating": 4.203877601582833,
           "reviews": 26,
           "price": {
@@ -1323,7 +1323,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:41Z",
+      "fetched_at": "2026-12-17T18:27:52Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1432,7 +1432,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:44Z",
+      "fetched_at": "2026-12-17T18:27:54Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1469,7 +1469,7 @@
           "title": "YouTube Transcript & Subtitles Scraper API",
           "url": "https://apify.com/johnvc/youtubetranscripts",
           "description": "Scrape YouTube transcripts, subtitles, and captions in bulk, the cheapest pay-per-video YouTube transcript API on Apify. Callable from any MCP client (Claude, Cursor, ChatGPT). Supports YouTube videos, Shorts, and every URL format.",
-          "users30d": 8608,
+          "users30d": 8649,
           "rating": 4.812037981277059,
           "reviews": 12,
           "price": {
@@ -1526,8 +1526,8 @@
           "title": "Youtube Transcript Scraper - $0.7 per 1k",
           "url": "https://apify.com/supreme_coder/youtube-transcript-scraper",
           "description": "Scrape youtube videos and transcripts in bulk from channels, youtube search, playlists, etc. Provides videos details and transcript in different formats",
-          "users30d": 2437,
-          "rating": 5,
+          "users30d": 2461,
+          "rating": 5.000000000000001,
           "reviews": 2,
           "price": {
             "model": "PAY_PER_EVENT",
@@ -1555,7 +1555,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:46Z",
+      "fetched_at": "2026-12-17T18:27:56Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1633,7 +1633,7 @@
           "title": "Instagram Reel Scraper",
           "url": "https://apify.com/apify/instagram-reel-scraper",
           "description": "Scrape or download Instagram reels. Just add Instagram profile or reel URL, and get caption, timestamp, transcript, hashtags, mentions, tagged users, comments, likes, shares, views, duration, and downloaded video. Export scraped data, schedule via API, and integrate with other tools or AI workflows.",
-          "users30d": 34668,
+          "users30d": 34700,
           "rating": 4.596148585065302,
           "reviews": 103,
           "price": {
@@ -1680,7 +1680,7 @@
           "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
           "url": "https://apify.com/tubetext/instagram-reels-transcript",
           "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
-          "users30d": 2326,
+          "users30d": 2322,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1722,7 +1722,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:48Z",
+      "fetched_at": "2026-12-17T18:27:58Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1837,7 +1837,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:50Z",
+      "fetched_at": "2026-12-17T18:28:00Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1960,7 +1960,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:51Z",
+      "fetched_at": "2026-12-17T18:28:02Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -1997,8 +1997,8 @@
           "title": "Google Hotels Scraper",
           "url": "https://apify.com/zerobreak/google-hotels-scraper",
           "description": "Google Hotels scraper that collects hotel listings, prices, ratings, amenities, and per-vendor booking sources for any destination and date range, so you can monitor accommodation prices and build travel comparison tools.",
-          "users30d": 537,
-          "rating": 5.000000000000001,
+          "users30d": 539,
+          "rating": 5,
           "reviews": 7,
           "price": {
             "model": "PAY_PER_EVENT",
@@ -2102,7 +2102,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:54Z",
+      "fetched_at": "2026-12-17T18:28:04Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -2218,7 +2218,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:57Z",
+      "fetched_at": "2026-12-17T18:28:06Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -2352,7 +2352,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:38:59Z",
+      "fetched_at": "2026-12-17T18:28:08Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -2486,7 +2486,7 @@
         "chrome"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:00Z",
+      "fetched_at": "2026-12-17T18:28:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -2614,7 +2614,7 @@
         "workday"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:03Z",
+      "fetched_at": "2026-12-17T18:28:12Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
@@ -2716,7 +2716,7 @@
         "remote"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:06Z",
+      "fetched_at": "2026-12-17T18:28:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
@@ -2832,7 +2832,7 @@
         "app store"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:08Z",
+      "fetched_at": "2026-12-17T18:28:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
@@ -2922,36 +2922,42 @@
           }
         },
         {
-          "id": "wulfcare/app-store-scraper",
-          "title": "App Store Scraper: Reviews, App Details, Search & Charts",
-          "url": "https://apify.com/wulfcare/app-store-scraper",
-          "description": "Scrape Apple App Store reviews with no 500 cap (any country, newest/helpful/critical sort, star and date filters, developer replies), full app details with rating histogram, version history and App Privacy labels, search results, top charts, developer apps and similar apps.",
-          "users30d": 358,
-          "rating": 0,
-          "reviews": 0,
+          "id": "johnvc/apple-app-store-reviews-api",
+          "title": "Apple App Store Reviews API | iOS & macOS JSON",
+          "url": "https://apify.com/johnvc/apple-app-store-reviews-api",
+          "description": "Apple App Store Reviews API. Fetch iOS and macOS app reviews on demand as structured JSON: ratings, titles, text, dates, versions, author, and helpfulness across 50+ country stores. Sort by most recent, most helpful, favorable, or critical. Built for ASO, sentiment, and AI agent workflows.",
+          "users30d": 67,
+          "rating": 5,
+          "reviews": 6,
           "price": {
             "model": "PAY_PER_EVENT",
             "event": "review",
             "event_title": "Review",
-            "free_per_1k": 0.1,
-            "gold_per_1k": 0.1,
-            "tiered": false,
+            "free_per_1k": 0.9,
+            "gold_per_1k": 0.6,
+            "tiered": true,
             "per_run": false,
-            "start_fee": null,
+            "start_fee": 5e-05,
             "monthly": null,
             "note": "",
             "extras": [
               {
-                "event": "app-details",
-                "title": "App details",
-                "free_per_1k": 0.5,
-                "gold_per_1k": 0.5
+                "event": "apify-default-dataset-item",
+                "title": "Dataset item stored",
+                "free_per_1k": 0.01,
+                "gold_per_1k": 0.01
               },
               {
-                "event": "app-list-item",
-                "title": "App in a list",
-                "free_per_1k": 0.2,
-                "gold_per_1k": 0.2
+                "event": "setup",
+                "title": "Setup",
+                "free_per_1k": 17.5,
+                "gold_per_1k": 17.5
+              },
+              {
+                "event": "rating-sorted-review",
+                "title": "Rating-sorted review",
+                "free_per_1k": 1.44,
+                "gold_per_1k": 1.25
               }
             ]
           }
@@ -2967,7 +2973,7 @@
         "patent"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:10Z",
+      "fetched_at": "2026-12-17T18:28:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-patents-claims-intel-api",
@@ -3083,7 +3089,7 @@
         "keyword"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:12Z",
+      "fetched_at": "2026-12-17T18:28:20Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/keyword-autocomplete-multiengine-api",
@@ -3191,32 +3197,25 @@
           }
         },
         {
-          "id": "selleraim.com/xiaohongshu-pro-scraper",
-          "title": "小红书 API | Xiaohongshu (XHS / RedNote) Pro Scraper",
-          "url": "https://apify.com/selleraim.com/xiaohongshu-pro-scraper",
-          "description": "小红书 / Xiaohongshu / XHS / RedNote data API. Seven modes: keyword search, note details, comments, creator profile, topic feed, hot list, keyword suggestions. Returns likes, collects, comments, hashtags, images, location, time. No cookies or login. For SEO, market research, KOL discovery, AI datasets.",
-          "users30d": 90,
-          "rating": 5,
-          "reviews": 1,
+          "id": "afanasenko/pinterest-scraper",
+          "title": "Pinterest Scraper — Pins & Boards by Pinterest Keyword Search",
+          "url": "https://apify.com/afanasenko/pinterest-scraper",
+          "description": "Pinterest scraper for Pinterest search and image search by keyword — Pinterest pins, Pinterest video pins, Pinterest board pins, creator profiles, keyword suggestions, search autocomplete, Pinterest Trends scraper: Pinterest keywords, SEO keyword research. Pin: outbound link, creator, image sizes.",
+          "users30d": 88,
+          "rating": 0,
+          "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
-            "event": "bulk-result",
-            "event_title": "Search / list result",
-            "free_per_1k": 3.99,
-            "gold_per_1k": 3.99,
-            "tiered": false,
+            "event": "RESULT_SCRAPED",
+            "event_title": "Result",
+            "free_per_1k": 3.5,
+            "gold_per_1k": 2.0,
+            "tiered": true,
             "per_run": false,
             "start_fee": null,
             "monthly": null,
             "note": "",
-            "extras": [
-              {
-                "event": "detail-result",
-                "title": "Full note detail",
-                "free_per_1k": 20.0,
-                "gold_per_1k": 20.0
-              }
-            ]
+            "extras": []
           }
         }
       ]
@@ -3230,7 +3229,7 @@
         "play"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:15Z",
+      "fetched_at": "2026-12-17T18:28:22Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-play-apps-reviews-intel-api",
@@ -3339,7 +3338,7 @@
         "saramin"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:18Z",
+      "fetched_at": "2026-12-17T18:28:25Z",
       "our_search_position": 9,
       "ours": {
         "id": "studio001/saramin-wanted-korea-jobs-api",
@@ -3448,7 +3447,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:20Z",
+      "fetched_at": "2026-12-17T18:28:27Z",
       "our_search_position": 10,
       "ours": {
         "id": "studio001/musinsa-kr-fashion-ranking-api",
@@ -3557,7 +3556,7 @@
         "korea"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:22Z",
+      "fetched_at": "2026-12-17T18:28:28Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/dart-korea-filings-intel-api",
@@ -3609,7 +3608,7 @@
           "title": "Coupang Search Scraper (쿠팡) - Products, Prices & Specs",
           "url": "https://apify.com/zen-studio/coupang-search-scraper",
           "description": "Scrape Coupang (쿠팡) products by keyword: prices, ratings, options, seller, delivery, specs, and certifications. Export thousands to JSON, CSV, or Excel. Korean or English keywords, no login needed. Each product includes the IDs to pull its reviews.",
-          "users30d": 85,
+          "users30d": 87,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -3703,7 +3702,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:24Z",
+      "fetched_at": "2026-12-17T18:28:30Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-llms-txt-sitemap-ai-audit-api",
@@ -3768,7 +3767,7 @@
           "title": "SEO Audit + AI Crawler Check: SEO, GEO & AEO Score",
           "url": "https://apify.com/fayoussef/seo-geo-aeo-audit",
           "description": "SEO audit and AI crawler checker in one run. See what GPTBot, ClaudeBot and PerplexityBot really receive, check robots.txt and llms.txt, validate schema, hreflang and broken links, and get 0-100 SEO, GEO and AEO scores per page with a fix list and HTML report. No API keys.",
-          "users30d": 34,
+          "users30d": 35,
           "rating": 5,
           "reviews": 1,
           "price": {
@@ -3818,7 +3817,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:27Z",
+      "fetched_at": "2026-12-17T18:28:32Z",
       "our_search_position": 6,
       "ours": {
         "id": "studio001/coupang-search-scraper",
@@ -3848,7 +3847,7 @@
           "title": "Coupang Search Scraper (쿠팡) - Products, Prices & Specs",
           "url": "https://apify.com/zen-studio/coupang-search-scraper",
           "description": "Scrape Coupang (쿠팡) products by keyword: prices, ratings, options, seller, delivery, specs, and certifications. Export thousands to JSON, CSV, or Excel. Korean or English keywords, no login needed. Each product includes the IDs to pull its reviews.",
-          "users30d": 85,
+          "users30d": 87,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -3905,7 +3904,7 @@
           "title": "Coupang Scraper — Products, Prices, Ratings by Keyword",
           "url": "https://apify.com/memo23/coupang-scraper",
           "description": "Structured Coupang (쿠팡) product data for pricing, research or AI agents. Any Korean or English keyword or search URL returns name, KRW price, discount %, rating, review count, Rocket badge, rank, image and URL, about 60 products per search. Ready out of the box, JSON or CSV.",
-          "users30d": 20,
+          "users30d": 19,
           "rating": 5,
           "reviews": 2,
           "price": {
@@ -3933,7 +3932,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:29Z",
+      "fetched_at": "2026-12-17T18:28:33Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-product-detail-scraper",
@@ -4054,7 +4053,7 @@
         "oliveyoung"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:31Z",
+      "fetched_at": "2026-12-17T18:28:35Z",
       "our_search_position": 8,
       "ours": {
         "id": "studio001/oliveyoung-reviews-scraper",
@@ -4156,7 +4155,7 @@
         "shopify"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:34Z",
+      "fetched_at": "2026-12-17T18:28:38Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-store-products-scraper",
@@ -4272,7 +4271,7 @@
         "trustpilot"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:35Z",
+      "fetched_at": "2026-12-17T18:28:39Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/trustpilot-reviews-scraper",
@@ -4406,7 +4405,7 @@
         "flights"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:38Z",
+      "fetched_at": "2026-12-17T18:28:41Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-flights-scraper",
@@ -4521,13 +4520,13 @@
     {
       "slug": "zillow-search-scraper",
       "group": "leads",
-      "job": "Scrape Zillow US real estate listings (for sale, for rent, recently sold) with price, Zestimate, beds, baths, sqft & lat/lng at 256MB RAM.",
+      "job": "Scrape Zillow US real estate listings (for sale, for rent, recently sold) with price, Zestimate, beds, baths, sqft & lat/lng.",
       "query": "zillow search",
       "must": [
         "zillow"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:41Z",
+      "fetched_at": "2026-12-17T18:28:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/zillow-search-scraper",
@@ -4629,7 +4628,7 @@
         "booking"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:43Z",
+      "fetched_at": "2026-12-17T18:28:45Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/booking-reviews-scraper",
@@ -4745,7 +4744,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:45Z",
+      "fetched_at": "2026-12-17T18:28:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-reviews-scraper",
@@ -4854,7 +4853,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:47Z",
+      "fetched_at": "2026-12-17T18:28:49Z",
       "our_search_position": 2,
       "ours": {
         "id": "studio001/musinsa-reviews-scraper",
@@ -4912,7 +4911,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T15:39:49Z",
+      "fetched_at": "2026-12-17T18:28:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-search-scraper",

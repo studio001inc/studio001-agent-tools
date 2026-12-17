@@ -17,7 +17,7 @@ GROUPS = [
     ("ecommerce", "Find winning e-commerce products and audit sellers"),
     ("competitive", "Watch competitors: ads, traffic, AI-search presence, demand"),
     ("leads", "Build and verify B2B lead lists"),
-    ("finance", "Track SEC filings, insider trades and financial disclosures"),
+    ("finance", "Track company filings and financial disclosures"),
     ("content", "Turn video, newsletters and social posts into text for AI and RAG"),
     ("travel", "Monitor hotel prices across booking sites"),
 ]
@@ -133,7 +133,7 @@ ACTORS = [
      "job": "Extract real-time Google Flights fares, airlines, flight numbers, stops, layovers, durations, CO2 emissions & booking tokens at $0 proxy cost.",
      "query": "google flights", "must": ["flights"]},
     {"slug": "zillow-search-scraper", "group": "leads", "status": "live",
-     "job": "Scrape Zillow US real estate listings (for sale, for rent, recently sold) with price, Zestimate, beds, baths, sqft & lat/lng at 256MB RAM.",
+     "job": "Scrape Zillow US real estate listings (for sale, for rent, recently sold) with price, Zestimate, beds, baths, sqft & lat/lng.",
      "query": "zillow search", "must": ["zillow"]},
     {"slug": "booking-reviews-scraper", "group": "travel", "status": "live",
      "job": "Extract verified Booking.com hotel reviews with pros/cons text, 1-10 guest scores, room type, stay dates & hotel replies (zero add-ons).",

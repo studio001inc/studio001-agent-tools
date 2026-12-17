@@ -233,11 +233,11 @@ APP_JS_TAIL = r"""
   const sendToBuilderBtn = document.getElementById("send-to-builder");
 
   const PRESETS = {
-    b2b: ["b2b-email-finder-smtp-mx-verifier", "website-tech-stack-whois-profiler", "ycombinator-companies-founders-api", "ats-jobs-direct-api"],
+    b2b: ["b2b-email-finder-smtp-mx-verifier", "website-tech-stack-whois-profiler", "ats-jobs-direct-api"],
     ecom: ["tiktok-shop-products-sellers-api", "tiktok-shop-best-sellers-scraper", "tiktok-shop-seller-store-scraper", "shopify-app-store-intel-api"],
-    rag: ["youtube-transcript-chapters-pro-api", "substack-newsletters-rag-api", "pubmed-arxiv-research-rag-api", "crossref-scholarly-citations-api"],
-    finance: ["sec-edgar-filings-insider-api", "polymarket-markets-orderbook-intel-api", "defillama-tvl-yields-intel-api", "dexscreener-pairs-tokens-intel-api", "dart-korea-filings-intel-api"],
-    devsec: ["github-trending-repos-intel-api", "npm-pypi-package-health-intel-api", "crates-io-rust-packages-intel-api", "docker-hub-images-tags-intel-api", "website-llms-txt-sitemap-ai-audit-api"],
+    rag: ["youtube-transcript-chapters-pro-api", "substack-newsletters-rag-api"],
+    finance: ["dart-korea-filings-intel-api"],
+    devsec: ["website-llms-txt-sitemap-ai-audit-api"],
     korea: ["oliveyoung-global-kr-beauty-api", "coupang-search-detail-pro-api", "musinsa-kr-fashion-ranking-api", "naver-blog-cafe-pro-scraper", "saramin-wanted-korea-jobs-api", "dart-korea-filings-intel-api"],
   };
 

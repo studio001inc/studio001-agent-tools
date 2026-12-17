@@ -19,12 +19,12 @@ def render_mcp_builder(data):
 
   <div class="builder-frame">
     <div class="builder-left">
-      <input id="actor-filter" class="picker-search" type="search" placeholder="Filter {total_count} Actors (e.g. email, tiktok, sec, dart, crates)..." aria-label="Filter Actors in MCP Builder">
+      <input id="actor-filter" class="picker-search" type="search" placeholder="Filter {total_count} Actors (e.g. email, tiktok, coupang, dart, zillow)..." aria-label="Filter Actors in MCP Builder">
       <div class="preset-row" aria-label="Domain presets">
         <button type="button" class="preset-btn" data-preset="b2b">B2B Leads</button>
         <button type="button" class="preset-btn" data-preset="ecom">E-Commerce</button>
         <button type="button" class="preset-btn" data-preset="rag">AI / RAG</button>
-        <button type="button" class="preset-btn" data-preset="finance">Finance &amp; SEC</button>
+        <button type="button" class="preset-btn" data-preset="finance">Finance &amp; Filings</button>
         <button type="button" class="preset-btn" data-preset="devsec">Dev &amp; Security</button>
         <button type="button" class="preset-btn" data-preset="korea">Korea Market</button>
         <button type="button" class="preset-btn" data-preset="all">All Live ({live_count})</button>

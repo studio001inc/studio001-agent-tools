@@ -111,11 +111,11 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/remote-jobs-multi-board-api`](https://apify.com/studio001/remote-jobs-multi-board-api?fpr=fp2m8h) | Aggregate deduplicated remote jobs across RemoteOK, We Work Remotely, Himalayas and Jobicy with normalized USD salaries. | $1.80 Free / $1.20 Gold per 1K (event: Remote job posting extracted) | Live |
 | [`studio001/saramin-wanted-korea-jobs-api`](https://apify.com/studio001/saramin-wanted-korea-jobs-api?fpr=fp2m8h) | Extract South Korea tech, startup, and enterprise job postings from Wanted Korea REST v4 JSON and Saramin SSR search. | $2.00 Free / $1.20 Gold per 1K (event: Korean job posting extracted) | Live |
 | [`studio001/trustpilot-reviews-scraper`](https://apify.com/studio001/trustpilot-reviews-scraper?fpr=fp2m8h) | Extract Trustpilot company reviews, verified badges, owner replies, dates & TrustScore in clean JSON with zero add-on fees. | $0.99 Free / $0.79 Gold per 1K (event: Trustpilot review extracted) | Live |
-| [`studio001/zillow-search-scraper`](https://apify.com/studio001/zillow-search-scraper?fpr=fp2m8h) | Scrape Zillow US real estate listings (for sale, for rent, recently sold) with price, Zestimate, beds, baths, sqft & lat/lng at 256MB RAM. | $1.40 Free / $0.95 Gold per 1K (event: Zillow listing scraped) | Live |
+| [`studio001/zillow-search-scraper`](https://apify.com/studio001/zillow-search-scraper?fpr=fp2m8h) | Scrape Zillow US real estate listings (for sale, for rent, recently sold) with price, Zestimate, beds, baths, sqft & lat/lng. | $1.40 Free / $0.95 Gold per 1K (event: Zillow listing scraped) | Live |
 | [`studio001/naver-place-reviews-scraper`](https://apify.com/studio001/naver-place-reviews-scraper?fpr=fp2m8h) | Extract cursor-paginated Naver Place & Naver Map visitor reviews (네이버 플레이스 리뷰) with ratings, voted keywords, visit counts, photos & owner replies. | $0.99 Free / $0.70 Gold per 1K (event: Naver Place review extracted) | Live |
 | [`studio001/naver-place-search-scraper`](https://apify.com/studio001/naver-place-search-scraper?fpr=fp2m8h) | Extract Naver Map & Naver Place business listings (네이버 지도·플레이스) with addresses, phones, GPS, ratings, visitor & blog reviews & booking links. | $0.79 Free / $0.59 Gold per 1K (event: Naver Place listing scraped) | Live |
 
-### Track SEC filings, insider trades and financial disclosures
+### Track company filings and financial disclosures
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
@@ -140,7 +140,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/google-flights-scraper`](https://apify.com/studio001/google-flights-scraper?fpr=fp2m8h) | Extract real-time Google Flights fares, airlines, flight numbers, stops, layovers, durations, CO2 emissions & booking tokens at $0 proxy cost. | $0.99 Free / $0.70 Gold per 1K (event: Google Flights itinerary scraped) | Live |
 | [`studio001/booking-reviews-scraper`](https://apify.com/studio001/booking-reviews-scraper?fpr=fp2m8h) | Extract verified Booking.com hotel reviews with pros/cons text, 1-10 guest scores, room type, stay dates & hotel replies (zero add-ons). | $1.40 Free / $0.95 Gold per 1K (event: Booking.com review extracted) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-17T15:38:17Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-17T18:27:29Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Glama MCP Directory

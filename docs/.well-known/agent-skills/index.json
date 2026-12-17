@@ -18,8 +18,8 @@
   ],
   "catalog": {
     "name": "Studio 001 Apify Agent Tools",
-    "serverName": "io.github.studio001inc/studio001-agent-tools",
-    "version": "2.0.8",
+    "serverName": "dev.studio001/agent-tools",
+    "version": "2.0.9",
     "toolCount": 41,
     "liveToolCount": 41,
     "llmsTxt": "https://studio001.dev/llms.txt",
@@ -49,7 +49,7 @@
       },
       {
         "id": "finance",
-        "label": "Track SEC filings, insider trades and financial disclosures",
+        "label": "Track company filings and financial disclosures",
         "actorCount": 1
       },
       {
