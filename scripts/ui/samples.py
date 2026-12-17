@@ -18,7 +18,7 @@ SERVERDEX_URL = "https://serverdex.io/server/io-github-studio001inc-studio001-ag
 SERVERDEX_BADGE_URL = f"{SERVERDEX_URL}/report-badge.svg"
 STUDIO_KR_URL = "https://studio001.co.kr"
 ELSINORE_URL = "https://elsinore.app"
-OG_IMAGE_URL = PAGES_URL.rstrip("/") + "/assets/studio001-og-1280x640.png"
+OG_IMAGE_URL = PAGES_URL.rstrip("/") + "/assets/studio001-og-1280x640.png?v=20261218"
 
 GROUP_SHORT_LABELS = {
     "ecommerce": "E-Commerce",
