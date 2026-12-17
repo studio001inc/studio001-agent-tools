@@ -28,7 +28,6 @@ APIFY_RUN_SHARING = ("https://docs.apify.com/account/collaboration/general-resou
                      "#automatically-sharing-runs-with-public-actor-creators")
 GLAMA_PRIVACY = "https://glama.ai/policies/privacy-policy"
 OPENROUTER_PRIVACY = "https://openrouter.ai/privacy"
-OPENDART_TERMS = "https://opendart.fss.or.kr/intro/terms.do"
 
 
 def _a(href, text):
@@ -137,11 +136,6 @@ def render_privacy_html():
             "search and AI answer services you choose, with Google as the default. For Perplexity, it can use "
             "OpenRouter with our API key when you do not provide your own key "
             f"({_a(OPENROUTER_PRIVACY, 'OpenRouter privacy policy')}).",
-            "The Korean DART filings Actor (<code>dart-korea-filings-intel-api</code>) gets filing lists from the "
-            "OpenDART API run by Korea's Financial Supervisory Service, using our API key when you do not provide "
-            f"your own key ({_a(OPENDART_TERMS, 'OpenDART terms')}). It matches company names to DART company codes "
-            "inside the run, so OpenDART receives those codes and date ranges, not the names or title keywords you "
-            "entered.",
             "If you give an Actor your own API key for another service, the Actor sends that service the data it "
             "needs for the job, using your key.",
         ]),

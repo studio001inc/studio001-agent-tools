@@ -146,7 +146,7 @@ def render_standalone_diagnostic_html(data, render_script_fn):
     title = "Free Instant DNS, B2B Email &amp; Tech-Stack Diagnostic · Studio 001"
     desc = (
         "Zero-login browser DNS/MX/SPF/DMARC, SaaS tech-stack, and IANA RDAP domain age diagnostic "
-        "plus interactive 9-client Apify MCP and Standby REST config builder."
+        "plus interactive 9-client Apify MCP and REST API config builder."
     )
     return "\n".join([
         render_head_meta(title, desc, canonical),

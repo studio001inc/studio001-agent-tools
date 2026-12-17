@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.studio001/agent-tools",
   "title": "Studio 001 Apify Agent Tools",
-  "description": "41 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B leads, ads, travel, RAG.",
-  "version": "2.0.9",
+  "description": "40 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B leads, ads, travel, RAG.",
+  "version": "2.0.10",
   "websiteUrl": "https://studio001.dev/",
   "icons": [
     {

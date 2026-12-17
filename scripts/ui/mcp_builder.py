@@ -1,4 +1,4 @@
-"""Non-nested 9-tab interactive Apify MCP & Standby REST Quick-Config Builder."""
+"""Non-nested 9-tab interactive Apify MCP & REST API Quick-Config Builder."""
 from catalog import STORE_PROFILE_URL
 from ui.samples import esc
 
@@ -12,19 +12,18 @@ def render_mcp_builder(data):
   <div class="section-head">
     <div>
       <h2 id="builder-heading">Interactive MCP &amp; API Config Builder</h2>
-      <p class="section-lead">Pin a focused Actor subset for your agent context window and copy ready-to-paste configs for nine MCP clients, Standby REST, Python, or n8n.</p>
+      <p class="section-lead">Pin a focused Actor subset for your agent context window and copy ready-to-paste configs for nine MCP clients, the Apify REST API (cURL), Python, or n8n.</p>
     </div>
     <span class="badge badge-accent">{total_count} Schemas Verified</span>
   </div>
 
   <div class="builder-frame">
     <div class="builder-left">
-      <input id="actor-filter" class="picker-search" type="search" placeholder="Filter {total_count} Actors (e.g. email, tiktok, coupang, dart, zillow)..." aria-label="Filter Actors in MCP Builder">
+      <input id="actor-filter" class="picker-search" type="search" placeholder="Filter {total_count} Actors (e.g. email, tiktok, coupang, naver, zillow)..." aria-label="Filter Actors in MCP Builder">
       <div class="preset-row" aria-label="Domain presets">
         <button type="button" class="preset-btn" data-preset="b2b">B2B Leads</button>
         <button type="button" class="preset-btn" data-preset="ecom">E-Commerce</button>
         <button type="button" class="preset-btn" data-preset="rag">AI / RAG</button>
-        <button type="button" class="preset-btn" data-preset="finance">Finance &amp; Filings</button>
         <button type="button" class="preset-btn" data-preset="devsec">Dev &amp; Security</button>
         <button type="button" class="preset-btn" data-preset="korea">Korea Market</button>
         <button type="button" class="preset-btn" data-preset="all">All Live ({live_count})</button>
@@ -56,7 +55,7 @@ def render_mcp_builder(data):
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="vscode">VS Code</button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="windsurf">Windsurf</button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="gemini">Gemini CLI</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="curl">Standby cURL</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="curl">cURL</button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="python">Python</button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="n8n">n8n</button>
       </div>

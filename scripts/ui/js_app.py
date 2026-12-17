@@ -236,9 +236,8 @@ APP_JS_TAIL = r"""
     b2b: ["b2b-email-finder-smtp-mx-verifier", "website-tech-stack-whois-profiler", "ats-jobs-direct-api"],
     ecom: ["tiktok-shop-products-sellers-api", "tiktok-shop-best-sellers-scraper", "tiktok-shop-seller-store-scraper", "shopify-app-store-intel-api"],
     rag: ["youtube-transcript-chapters-pro-api", "substack-newsletters-rag-api"],
-    finance: ["dart-korea-filings-intel-api"],
     devsec: ["website-llms-txt-sitemap-ai-audit-api"],
-    korea: ["oliveyoung-global-kr-beauty-api", "coupang-search-detail-pro-api", "musinsa-kr-fashion-ranking-api", "naver-blog-cafe-pro-scraper", "saramin-wanted-korea-jobs-api", "dart-korea-filings-intel-api"],
+    korea: ["oliveyoung-global-kr-beauty-api", "coupang-search-detail-pro-api", "musinsa-kr-fashion-ranking-api", "naver-blog-cafe-pro-scraper", "saramin-wanted-korea-jobs-api"],
   };
 
   let selected = new Set(PRESETS.b2b.filter(function (s) { return !!bySlug[s]; }));
@@ -335,7 +334,6 @@ APP_JS_TAIL = r"""
     if (!actor) return { caption: "", code: "", storeUrl: "https://apify.com/studio001?fpr=fp2m8h" };
     const url = buildMcpUrl();
     const selCount = selected.size || 1;
-    const standbyUrl = "https://" + catalog.namespace + "--" + actor.slug + ".apify.actor/api/run";
     const syncApiUrl = "https://api.apify.com/v2/acts/" + catalog.namespace + "~" + actor.slug + "/run-sync-get-dataset-items";
     const payload = getSamplePayload(actor.slug);
     const payloadJson = JSON.stringify(payload, null, 2);
@@ -395,27 +393,23 @@ APP_JS_TAIL = r"""
     }
     if (activeTab === "curl") {
       return {
-        caption: "Standby REST /api/run for " + actor.id + " (" + actor.price + ").",
+        caption: "Apify API run-sync call for " + actor.id + " (" + actor.price + "). Waits for the run, up to 300 s, and returns its dataset items.",
         storeUrl: actor.url,
         code:
-          "# Real-time Standby REST (/api/run)\n" +
-          'curl -sS -X POST "' + standbyUrl + '" \\\n' +
+          "# Run the Actor and get its dataset items in one call (Apify API v2)\n" +
+          'curl -sS -X POST "' + syncApiUrl + '" \\\n' +
           '  -H "Authorization: Bearer $APIFY_TOKEN" \\\n' +
           '  -H "Content-Type: application/json" \\\n' +
-          "  -d '" + payloadJson.replace(/'/g, "'\\''") + "'\n\n" +
-          "# Alternative: Apify v2 sync dataset items\n" +
-          '# curl -sS -X POST "' + syncApiUrl + '?token=$APIFY_TOKEN" \\\n' +
-          '#   -H "Content-Type: application/json" \\\n' +
-          "#   -d '" + JSON.stringify(payload).replace(/'/g, "'\\''") + "'",
+          "  -d '" + payloadJson.replace(/'/g, "'\\''") + "'",
       };
     }
     if (activeTab === "python") {
       return {
-        caption: "Zero-dependency Python 3 Standby REST client for " + actor.id + ".",
+        caption: "Zero-dependency Python 3 client for " + actor.id + " (Apify API run-sync, returns dataset items).",
         storeUrl: actor.url,
         code:
           "import json, os, urllib.request\n\n" +
-          'URL = "' + standbyUrl + '"\n' +
+          'URL = "' + syncApiUrl + '"\n' +
           'TOKEN = os.environ["APIFY_TOKEN"]\n' +
           "PAYLOAD = " + toPy(payload, 0) + "\n\n" +
           "req = urllib.request.Request(\n" +
@@ -424,34 +418,36 @@ APP_JS_TAIL = r"""
           '    headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"},\n' +
           '    method="POST",\n' +
           ")\n" +
-          "with urllib.request.urlopen(req, timeout=90) as resp:\n" +
+          "with urllib.request.urlopen(req, timeout=310) as resp:\n" +
           '    print(json.dumps(json.loads(resp.read().decode("utf-8")), indent=2))',
       };
     }
-    const n8nNode = {
-      name: "Studio 001 - " + actor.slug,
-      type: "n8n-nodes-base.httpRequest",
-      typeVersion: 4.2,
-      parameters: {
-        method: "POST",
-        url: standbyUrl,
-        sendHeaders: true,
-        headerParameters: {
-          parameters: [
-            { name: "Authorization", value: "=Bearer {{ $env.APIFY_TOKEN }}" },
-            { name: "Content-Type", value: "application/json" },
-          ],
+    const n8nWorkflow = {
+      nodes: [
+        {
+          parameters: {
+            method: "POST",
+            url: syncApiUrl,
+            authentication: "genericCredentialType",
+            genericAuthType: "httpHeaderAuth",
+            sendBody: true,
+            specifyBody: "json",
+            jsonBody: payloadJson,
+            options: { timeout: 310000 },
+          },
+          name: "Studio 001 - " + actor.slug,
+          type: "n8n-nodes-base.httpRequest",
+          typeVersion: 4.2,
+          position: [0, 0],
         },
-        sendBody: true,
-        specifyBody: "json",
-        jsonBody: payloadJson,
-        options: { timeout: 90000 },
-      },
+      ],
+      connections: {},
     };
     return {
-      caption: "Importable n8n HTTP Request v4.2 node for " + actor.id + ".",
+      caption: "Paste into an n8n canvas: HTTP Request node for " + actor.id + " on the Apify API run-sync endpoint. " +
+        "Pick a Header Auth credential with name Authorization and value Bearer <your Apify token>.",
       storeUrl: actor.url,
-      code: JSON.stringify(n8nNode, null, 2),
+      code: JSON.stringify(n8nWorkflow, null, 2),
     };
   }
 

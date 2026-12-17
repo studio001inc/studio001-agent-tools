@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-17T18:27:29Z",
-  "finished_at": "2026-12-17T18:28:53Z",
+  "fetched_at": "2026-12-17T20:59:09Z",
+  "finished_at": "2026-12-17T21:00:29Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:32Z",
+      "fetched_at": "2026-12-17T20:59:13Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -141,7 +141,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:34Z",
+      "fetched_at": "2026-12-17T20:59:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -263,7 +263,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:36Z",
+      "fetched_at": "2026-12-17T20:59:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -417,7 +417,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:38Z",
+      "fetched_at": "2026-12-17T20:59:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -526,7 +526,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:40Z",
+      "fetched_at": "2026-12-17T20:59:20Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -675,7 +675,7 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:42Z",
+      "fetched_at": "2026-12-17T20:59:22Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
@@ -810,7 +810,7 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:44Z",
+      "fetched_at": "2026-12-17T20:59:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
@@ -945,7 +945,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:46Z",
+      "fetched_at": "2026-12-17T20:59:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
@@ -1092,7 +1092,7 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:48Z",
+      "fetched_at": "2026-12-17T20:59:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
@@ -1221,7 +1221,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:50Z",
+      "fetched_at": "2026-12-17T20:59:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -1323,7 +1323,7 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:52Z",
+      "fetched_at": "2026-12-17T20:59:31Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
@@ -1432,7 +1432,7 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:54Z",
+      "fetched_at": "2026-12-17T20:59:33Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
@@ -1555,7 +1555,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:56Z",
+      "fetched_at": "2026-12-17T20:59:35Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1680,7 +1680,7 @@
           "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
           "url": "https://apify.com/tubetext/instagram-reels-transcript",
           "description": "Turn public Instagram Reels into a content research library. Get transcripts, opening lines and optional on-screen text from Reel or profile links. Export to a spreadsheet to compare creators and collect ideas for your next video.",
-          "users30d": 2322,
+          "users30d": 2323,
           "rating": 0,
           "reviews": 0,
           "price": {
@@ -1722,7 +1722,7 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:27:58Z",
+      "fetched_at": "2026-12-17T20:59:37Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
@@ -1837,7 +1837,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:00Z",
+      "fetched_at": "2026-12-17T20:59:39Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
@@ -1960,7 +1960,7 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:02Z",
+      "fetched_at": "2026-12-17T20:59:41Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
@@ -2102,7 +2102,7 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:04Z",
+      "fetched_at": "2026-12-17T20:59:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
@@ -2218,7 +2218,7 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:06Z",
+      "fetched_at": "2026-12-17T20:59:45Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
@@ -2352,7 +2352,7 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:08Z",
+      "fetched_at": "2026-12-17T20:59:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
@@ -2486,7 +2486,7 @@
         "chrome"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:10Z",
+      "fetched_at": "2026-12-17T20:59:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
@@ -2614,7 +2614,7 @@
         "workday"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:12Z",
+      "fetched_at": "2026-12-17T20:59:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
@@ -2716,7 +2716,7 @@
         "remote"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:14Z",
+      "fetched_at": "2026-12-17T20:59:53Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
@@ -2832,7 +2832,7 @@
         "app store"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:16Z",
+      "fetched_at": "2026-12-17T20:59:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
@@ -2973,7 +2973,7 @@
         "patent"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:18Z",
+      "fetched_at": "2026-12-17T20:59:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-patents-claims-intel-api",
@@ -3089,7 +3089,7 @@
         "keyword"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:20Z",
+      "fetched_at": "2026-12-17T20:59:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/keyword-autocomplete-multiengine-api",
@@ -3229,7 +3229,7 @@
         "play"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:22Z",
+      "fetched_at": "2026-12-17T21:00:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-play-apps-reviews-intel-api",
@@ -3338,7 +3338,7 @@
         "saramin"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:25Z",
+      "fetched_at": "2026-12-17T21:00:03Z",
       "our_search_position": 9,
       "ours": {
         "id": "studio001/saramin-wanted-korea-jobs-api",
@@ -3447,7 +3447,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:27Z",
+      "fetched_at": "2026-12-17T21:00:05Z",
       "our_search_position": 10,
       "ours": {
         "id": "studio001/musinsa-kr-fashion-ranking-api",
@@ -3548,152 +3548,6 @@
       ]
     },
     {
-      "slug": "dart-korea-filings-intel-api",
-      "group": "finance",
-      "job": "Search official Korean FSS DART corporate disclosures across KOSPI, KOSDAQ and KONEX with rcpNo, XBRL flags and zero API keys.",
-      "query": "dart korea",
-      "must": [
-        "korea"
-      ],
-      "status": "live",
-      "fetched_at": "2026-12-17T18:28:28Z",
-      "our_search_position": null,
-      "ours": {
-        "id": "studio001/dart-korea-filings-intel-api",
-        "title": "KRX & DART Korea Corporate Filings API",
-        "url": "https://apify.com/studio001/dart-korea-filings-intel-api",
-        "description": "Zero-browser, zero-API-key, $0-proxy Korean FSS DART public disclosure search & filing extractor (KOSPI/KOSDAQ/KONEX rcpNo, company, report title, submitter, date & viewer URL) at 256MB RAM with Standby /mcp.",
-        "users30d": 0,
-        "rating": 0,
-        "reviews": 0,
-        "price": {
-          "model": "PAY_PER_EVENT",
-          "event": "filing-extracted",
-          "event_title": "DART corporate filing extracted",
-          "free_per_1k": 2.2,
-          "gold_per_1k": 1.5,
-          "tiered": true,
-          "per_run": false,
-          "start_fee": 5e-05,
-          "monthly": null,
-          "note": "",
-          "extras": []
-        }
-      },
-      "competitors": [
-        {
-          "id": "huggable_quote/naver-place-reviews-scraper",
-          "title": "Naver Place Reviews + Blog — Korean Review Scraper",
-          "url": "https://apify.com/huggable_quote/naver-place-reviews-scraper",
-          "description": "Extract visitor reviews, ratings, keywords and visit details from Naver Place, plus blog reviews — with deepBlogSearch, also blog posts beyond Naver's ~100-per-place cap, found by place name. Place URL, ID or keyword input. From the #1 Naver data provider on Apify.",
-          "users30d": 45,
-          "rating": 0,
-          "reviews": 0,
-          "price": {
-            "model": "PAY_PER_EVENT",
-            "event": "apify-default-dataset-item",
-            "event_title": "result",
-            "free_per_1k": 1.0,
-            "gold_per_1k": 1.0,
-            "tiered": false,
-            "per_run": false,
-            "start_fee": 5e-05,
-            "monthly": null,
-            "note": "",
-            "extras": []
-          }
-        },
-        {
-          "id": "zen-studio/coupang-search-scraper",
-          "title": "Coupang Search Scraper (쿠팡) - Products, Prices & Specs",
-          "url": "https://apify.com/zen-studio/coupang-search-scraper",
-          "description": "Scrape Coupang (쿠팡) products by keyword: prices, ratings, options, seller, delivery, specs, and certifications. Export thousands to JSON, CSV, or Excel. Korean or English keywords, no login needed. Each product includes the IDs to pull its reviews.",
-          "users30d": 87,
-          "rating": 0,
-          "reviews": 0,
-          "price": {
-            "model": "PAY_PER_EVENT",
-            "event": "product-scraped",
-            "event_title": "Product",
-            "free_per_1k": 4.99,
-            "gold_per_1k": 3.99,
-            "tiered": true,
-            "per_run": false,
-            "start_fee": 0.005,
-            "monthly": null,
-            "note": "plus $0.005 per run (start fee)",
-            "extras": [
-              {
-                "event": "product-detail",
-                "title": "Product essentials",
-                "free_per_1k": 2.99,
-                "gold_per_1k": 2.99
-              },
-              {
-                "event": "apify-default-dataset-item",
-                "title": "Dataset Item",
-                "free_per_1k": 0.01,
-                "gold_per_1k": 0.01
-              }
-            ]
-          }
-        },
-        {
-          "id": "zen-studio/naver-place-scraper",
-          "title": "Naver Map & Place Scraper 네이버 지도·플레이스 - Korean Business Data",
-          "url": "https://apify.com/zen-studio/naver-place-scraper",
-          "description": "네이버 지도·플레이스 수집: 주소, 전화번호, 영업시간, 메뉴와 가격, 평점, 리뷰, 사진까지. 검색어 하나로 300곳, 지역 전체를 훑으면 그 이상. Scrape Naver Map and Naver Place for Korean local business data: addresses, phone, opening hours, menus with prices, ratings, reviews and photos.",
-          "users30d": 30,
-          "rating": 0,
-          "reviews": 0,
-          "price": {
-            "model": "PAY_PER_EVENT",
-            "event": "place",
-            "event_title": "Place",
-            "free_per_1k": 3.99,
-            "gold_per_1k": 3.99,
-            "tiered": true,
-            "per_run": false,
-            "start_fee": 0.005,
-            "monthly": null,
-            "note": "plus $0.005 per run (start fee)",
-            "extras": [
-              {
-                "event": "place-detail",
-                "title": "Place detail",
-                "free_per_1k": 1.99,
-                "gold_per_1k": 1.99
-              },
-              {
-                "event": "review",
-                "title": "Review or blog post",
-                "free_per_1k": 0.99,
-                "gold_per_1k": 0.99
-              },
-              {
-                "event": "photo",
-                "title": "Photo",
-                "free_per_1k": 0.1,
-                "gold_per_1k": 0.1
-              },
-              {
-                "event": "booking-item",
-                "title": "Bookable services",
-                "free_per_1k": 1.99,
-                "gold_per_1k": 1.99
-              },
-              {
-                "event": "apify-default-dataset-item",
-                "title": "Result",
-                "free_per_1k": 0.01,
-                "gold_per_1k": 0.01
-              }
-            ]
-          }
-        }
-      ]
-    },
-    {
       "slug": "website-llms-txt-sitemap-ai-audit-api",
       "group": "competitive",
       "job": "Audit /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot) and XML sitemaps cleanly.",
@@ -3702,7 +3556,7 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:30Z",
+      "fetched_at": "2026-12-17T21:00:06Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-llms-txt-sitemap-ai-audit-api",
@@ -3817,7 +3671,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:32Z",
+      "fetched_at": "2026-12-17T21:00:08Z",
       "our_search_position": 6,
       "ours": {
         "id": "studio001/coupang-search-scraper",
@@ -3932,7 +3786,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:33Z",
+      "fetched_at": "2026-12-17T21:00:10Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-product-detail-scraper",
@@ -4053,7 +3907,7 @@
         "oliveyoung"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:35Z",
+      "fetched_at": "2026-12-17T21:00:12Z",
       "our_search_position": 8,
       "ours": {
         "id": "studio001/oliveyoung-reviews-scraper",
@@ -4155,7 +4009,7 @@
         "shopify"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:38Z",
+      "fetched_at": "2026-12-17T21:00:14Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-store-products-scraper",
@@ -4271,7 +4125,7 @@
         "trustpilot"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:39Z",
+      "fetched_at": "2026-12-17T21:00:16Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/trustpilot-reviews-scraper",
@@ -4405,7 +4259,7 @@
         "flights"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:41Z",
+      "fetched_at": "2026-12-17T21:00:18Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-flights-scraper",
@@ -4526,7 +4380,7 @@
         "zillow"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:43Z",
+      "fetched_at": "2026-12-17T21:00:20Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/zillow-search-scraper",
@@ -4628,7 +4482,7 @@
         "booking"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:45Z",
+      "fetched_at": "2026-12-17T21:00:22Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/booking-reviews-scraper",
@@ -4744,7 +4598,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:47Z",
+      "fetched_at": "2026-12-17T21:00:24Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-reviews-scraper",
@@ -4853,7 +4707,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:49Z",
+      "fetched_at": "2026-12-17T21:00:26Z",
       "our_search_position": 2,
       "ours": {
         "id": "studio001/musinsa-reviews-scraper",
@@ -4911,7 +4765,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T18:28:51Z",
+      "fetched_at": "2026-12-17T21:00:28Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-search-scraper",

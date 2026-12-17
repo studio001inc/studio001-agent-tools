@@ -17,7 +17,6 @@ GROUPS = [
     ("ecommerce", "Find winning e-commerce products and audit sellers"),
     ("competitive", "Watch competitors: ads, traffic, AI-search presence, demand"),
     ("leads", "Build and verify B2B lead lists"),
-    ("finance", "Track company filings and financial disclosures"),
     ("content", "Turn video, newsletters and social posts into text for AI and RAG"),
     ("travel", "Monitor hotel prices across booking sites"),
 ]
@@ -108,9 +107,6 @@ ACTORS = [
     {"slug": "musinsa-kr-fashion-ranking-api", "group": "ecommerce", "status": "live",
      "job": "Pull live Musinsa Korea fashion apparel, sneakers and K-Beauty rankings with KRW prices, discounts and live shopper viewer counts.",
      "query": "musinsa", "must": ["musinsa"]},
-    {"slug": "dart-korea-filings-intel-api", "group": "finance", "status": "live",
-     "job": "Search official Korean FSS DART corporate disclosures across KOSPI, KOSDAQ and KONEX with rcpNo, XBRL flags and zero API keys.",
-     "query": "dart korea", "must": ["korea"]},
     {"slug": "website-llms-txt-sitemap-ai-audit-api", "group": "competitive", "status": "live",
      "job": "Audit /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot) and XML sitemaps cleanly.",
      "query": "llms.txt", "must": ["ai"]},

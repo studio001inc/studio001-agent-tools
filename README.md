@@ -3,8 +3,8 @@
 [![Studio 001 Apify Agent Tools on Glama](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools)
 [![Studio 001 Apify Agent Tools — Serverdex Report Card A](https://serverdex.io/server/io-github-studio001inc-studio001-agent-tools/report-badge.svg)](https://serverdex.io/server/io-github-studio001inc-studio001-agent-tools?utm_source=report-badge)
 
-One MCP server URL that pins all 41 commercial Studio 001 pure-RUN Actors on Apify into a single tool list, so an AI agent
-can call them directly without browsing a store. Covers Korea commerce & local search (Coupang Search & Detail, Olive Young Products & Reviews, Musinsa Rankings & Fit Reviews, Naver Place Search/Reviews & Blog/Cafe, Saramin/Wanted Jobs, DART Disclosures) and global high-demand commercial workflows (Instagram Reels Transcripts & 3s Hooks, Bulk B2B Email Finder/Verifier, TikTok Shop US Products/Best Sellers/Storefronts, Google Hotels/Flights/Ads/Trends/Patents, Shopify Stores & App Store, Trustpilot, Zillow, Booking.com, YouTube Transcripts & Channels, Similarweb, AI Search AEO, ATS Jobs, App Store & Google Play Reviews, Substack RAG, and Website Tech Stack/llms.txt Audits).
+One MCP server URL that pins all 40 commercial Studio 001 pure-RUN Actors on Apify into a single tool list, so an AI agent
+can call them directly without browsing a store. Covers Korea commerce & local search (Coupang Search & Detail, Olive Young Products & Reviews, Musinsa Rankings & Fit Reviews, Naver Place Search/Reviews & Blog/Cafe, Saramin/Wanted Jobs) and global high-demand commercial workflows (Instagram Reels Transcripts & 3s Hooks, Bulk B2B Email Finder/Verifier, TikTok Shop US Products/Best Sellers/Storefronts, Google Hotels/Flights/Ads/Trends/Patents, Shopify Stores & App Store, Trustpilot, Zillow, Booking.com, YouTube Transcripts & Channels, Similarweb, AI Search AEO, ATS Jobs, App Store & Google Play Reviews, Substack RAG, and Website Tech Stack/llms.txt Audits).
 
 Every Actor is pay-per-event on Apify: you pay per delivered item at the price shown on its Store page,
 and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and current prices live at
@@ -12,7 +12,7 @@ and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and cur
 
 - **Free instant DNS / B2B email diagnostic (zero login):** [run live in your browser](https://studio001.dev/diagnostic.html)
   (100% client-side MX, SPF, DMARC, DNS-inferred SaaS tech stack and IANA RDAP age check — no signup, no cookies).
-- **Interactive MCP & API config builder:** [build Claude/Cursor MCP, Standby cURL, Python & n8n configs](https://studio001.dev/#mcp-builder)
+- **Interactive MCP & API config builder:** [build Claude/Cursor MCP, cURL, Python & n8n configs](https://studio001.dev/#mcp-builder)
 - **Honest comparison page:** [how each Actor compares with the top 3 Apify Store alternatives](https://studio001.dev/#compare)
   (live prices, 30-day users, ratings, including where competitors are cheaper or more established).
 - **MCP Directory listings:** [Glama Connector](https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools) · [Glama Server](https://glama.ai/mcp/servers/studio001inc/studio001-agent-tools) · [Serverdex (Grade A)](https://serverdex.io/server/io-github-studio001inc-studio001-agent-tools)
@@ -22,7 +22,7 @@ and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and cur
 ## The pinned URL
 
 ```
-https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/substack-newsletters-rag-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/google-play-apps-reviews-intel-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/dart-korea-filings-intel-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/naver-place-search-scraper
+https://mcp.apify.com/?tools=actors,docs,tasks,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper,studio001/oliveyoung-global-kr-beauty-api,studio001/coupang-search-detail-pro-api,studio001/google-ads-transparency-direct-rpc,studio001/similarweb-traffic-channel-intel-api,studio001/ai-search-aeo-brand-monitor,studio001/google-trends-keyword-intel-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/ats-jobs-direct-api,studio001/youtube-transcript-chapters-pro-api,studio001/instagram-reels-ai-transcript-hook-extractor,studio001/youtube-channel-search-pro-api,studio001/naver-blog-cafe-pro-scraper,studio001/google-hotels-multi-ota-monitor,studio001/shopify-app-store-intel-api,studio001/website-tech-stack-whois-profiler,studio001/substack-newsletters-rag-api,studio001/chrome-web-store-extensions-intel-api,studio001/enterprise-ats-workday-smartrecruiters-api,studio001/remote-jobs-multi-board-api,studio001/apple-app-store-apps-reviews-api,studio001/google-patents-claims-intel-api,studio001/keyword-autocomplete-multiengine-api,studio001/google-play-apps-reviews-intel-api,studio001/saramin-wanted-korea-jobs-api,studio001/musinsa-kr-fashion-ranking-api,studio001/website-llms-txt-sitemap-ai-audit-api,studio001/coupang-search-scraper,studio001/coupang-product-detail-scraper,studio001/oliveyoung-reviews-scraper,studio001/shopify-store-products-scraper,studio001/trustpilot-reviews-scraper,studio001/google-flights-scraper,studio001/zillow-search-scraper,studio001/booking-reviews-scraper,studio001/naver-place-reviews-scraper,studio001/musinsa-reviews-scraper,studio001/naver-place-search-scraper
 ```
 
 Streamable HTTP. Authenticate with `Authorization: Bearer <your Apify API token>`, or let your client
@@ -115,12 +115,6 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/naver-place-reviews-scraper`](https://apify.com/studio001/naver-place-reviews-scraper?fpr=fp2m8h) | Extract cursor-paginated Naver Place & Naver Map visitor reviews (네이버 플레이스 리뷰) with ratings, voted keywords, visit counts, photos & owner replies. | $0.99 Free / $0.70 Gold per 1K (event: Naver Place review extracted) | Live |
 | [`studio001/naver-place-search-scraper`](https://apify.com/studio001/naver-place-search-scraper?fpr=fp2m8h) | Extract Naver Map & Naver Place business listings (네이버 지도·플레이스) with addresses, phones, GPS, ratings, visitor & blog reviews & booking links. | $0.79 Free / $0.59 Gold per 1K (event: Naver Place listing scraped) | Live |
 
-### Track company filings and financial disclosures
-
-| Actor | What it does | Main price (Free / Gold tier) | Status |
-|---|---|---|---|
-| [`studio001/dart-korea-filings-intel-api`](https://apify.com/studio001/dart-korea-filings-intel-api?fpr=fp2m8h) | Search official Korean FSS DART corporate disclosures across KOSPI, KOSDAQ and KONEX with rcpNo, XBRL flags and zero API keys. | $2.20 Free / $1.50 Gold per 1K (event: DART corporate filing extracted) | Live |
-
 ### Turn video, newsletters and social posts into text for AI and RAG
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
@@ -140,7 +134,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/google-flights-scraper`](https://apify.com/studio001/google-flights-scraper?fpr=fp2m8h) | Extract real-time Google Flights fares, airlines, flight numbers, stops, layovers, durations, CO2 emissions & booking tokens at $0 proxy cost. | $0.99 Free / $0.70 Gold per 1K (event: Google Flights itinerary scraped) | Live |
 | [`studio001/booking-reviews-scraper`](https://apify.com/studio001/booking-reviews-scraper?fpr=fp2m8h) | Extract verified Booking.com hotel reviews with pros/cons text, 1-10 guest scores, room type, stay dates & hotel replies (zero add-ons). | $1.40 Free / $0.95 Gold per 1K (event: Booking.com review extracted) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-17T18:27:29Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-17T20:59:09Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Glama MCP Directory

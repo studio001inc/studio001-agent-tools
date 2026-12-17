@@ -534,7 +534,7 @@ def render_llms(data):
            f"Lean MCP URL (no Store search, docs or tasks): {mcp_url(lean=True)}", "",
            "## Docs & Free Browser Tools", "",
            f"- [Free Instant DNS/MX/SPF/DMARC & Tech-Stack Diagnostic (zero login)]({PAGES_URL}#diagnostic): live client-side browser diagnostic via DoH + RDAP",
-           f"- [Interactive MCP & API Quick-Config Builder]({PAGES_URL}#mcp-builder): generate Claude/Cursor MCP, Standby cURL, Python and n8n configs",
+           f"- [Interactive MCP & API Quick-Config Builder]({PAGES_URL}#mcp-builder): generate Claude/Cursor MCP, cURL, Python and n8n configs",
            f"- [README]({REPO_URL}#readme): install for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Gemini CLI",
            f"- [Honest comparison vs top Apify Store alternatives]({PAGES_URL}#compare): live prices, 30-day users, ratings",
            f"- [Glama MCP Connector Listing]({GLAMA_CONNECTOR_URL})",
