@@ -25,13 +25,13 @@ GROUPS = [
 # status: "live" (public in the Apify Store) or "launching" (scheduled, not public yet).
 ACTORS = [
     {"slug": "tiktok-shop-products-sellers-api", "group": "ecommerce", "status": "live",
-     "job": "Pull TikTok Shop US products by category, keyword, store or product URL, with SKUs, sold counts, ratings, reviews and seller metrics.",
+     "job": "Pull TikTok Shop US products by category, keyword, store or product URL with SKU stock, star split, delivery days and seller quality, plus datasetId chaining and previousDatasetId price/stock/rank change tracking ($2.40/1K Gold).",
      "query": "tiktok shop", "must": ["tiktok shop", "product"]},
     {"slug": "tiktok-shop-best-sellers-scraper", "group": "ecommerce", "status": "live",
      "job": "Track TikTok Shop US best sellers across 28 categories with estimated GMV, brand_name, FBT badges, datasetId chaining and previousDatasetId rank/sales velocity diffs ($1.80/1K Gold).",
      "query": "tiktok shop best sellers", "must": ["tiktok shop"]},
     {"slug": "tiktok-shop-seller-store-scraper", "group": "ecommerce", "status": "live",
-     "job": "Audit a TikTok Shop seller storefront: shop sold count, followers, rating and the full product catalog.",
+     "job": "Audit TikTok Shop US seller stores: shop sales, followers, rating, official badge, feedback and reply rates, and the top 50 best sellers with store rank, plus seller-ID chaining and previousDatasetId change tracking ($1.80/1K Gold).",
      "query": "tiktok shop seller", "must": ["tiktok shop", "product"]},
     {"slug": "oliveyoung-global-kr-beauty-api", "group": "ecommerce", "status": "live",
      "job": "Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings.",
