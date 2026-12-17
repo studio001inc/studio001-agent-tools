@@ -1,5 +1,7 @@
 """Client-side live DNS-over-HTTPS (Cloudflare + Google failover) and IANA RDAP diagnostic JS."""
 
+import re
+
 DIAG_JS = r"""
   // ---------- Live DNS-over-HTTPS + RDAP Diagnostic ----------
   const FREE_DOMAINS = new Set([
@@ -559,3 +561,7 @@ DIAG_JS = r"""
     });
   }
 """
+
+_RULES_START = DIAG_JS.index("const STACK_RULES = [")
+# The diagnostic page shows this as its signature count, so the number follows the rule list.
+STACK_RULE_COUNT = len(re.findall(r'\{\s*name:\s*"', DIAG_JS[_RULES_START:DIAG_JS.index("];", _RULES_START)]))

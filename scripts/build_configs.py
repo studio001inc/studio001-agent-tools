@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "studio001-apify"
 URL = mcp_url()
 LEAN_URL = mcp_url(lean=True)
-VERSION = "2.0.10"
+VERSION = "2.0.11"
 ASSETS_BASE = PAGES_URL.rstrip("/") + "/assets"
 PUBLIC_CONTACT = "hello@studio001.co.kr"
 REGISTRY_NAME = "dev.studio001/agent-tools"

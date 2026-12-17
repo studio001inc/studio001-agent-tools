@@ -1,6 +1,7 @@
 """Client-side zero-login DNS/MX/SPF/DMARC/SaaS Stack + RDAP diagnostic section and standalone page."""
 from catalog import PAGES_URL, store_url
 from ui.chrome import render_footer, render_head_meta, render_site_header
+from ui.js_diag import STACK_RULE_COUNT
 from ui.mcp_builder import render_mcp_builder
 from ui.samples import (GLAMA_CONNECTOR_URL, N8N_EMAIL_TEMPLATE_URL, N8N_TECHSTACK_TEMPLATE_URL,
                         N8N_TEMPLATES_URL, esc, live_price_snippet)
@@ -13,7 +14,7 @@ def render_diagnostic_hero(data):
   <p class="hero-sub">Inspect live MX, SPF, DMARC, DNS-inferred cloud stack, and IANA RDAP domain age directly from your browser with zero login and zero cookies.</p>
   <div class="proof-strip" aria-label="Diagnostic capabilities">
     <span class="proof-item"><span class="proof-val accent">DoH + RDAP</span> Direct Browser</span>
-    <span class="proof-item"><span class="proof-val">60+</span> Stack Signatures</span>
+    <span class="proof-item"><span class="proof-val">{STACK_RULE_COUNT}</span> Stack Signatures</span>
     <span class="proof-item"><span class="proof-val">{live_count}</span> Paired Apify APIs</span>
     <span class="proof-item"><span class="proof-val">0</span> Cookies</span>
   </div>
@@ -26,7 +27,7 @@ def render_diagnostic_section(data, standalone=False):
     standalone_link = (
         '<a class="btn btn-sm" href="./diagnostic.html">Open Standalone Page</a>'
         if not standalone
-        else '<a class="btn btn-sm" href="./#compare">Browse 55-Actor Catalog</a>'
+        else '<a class="btn btn-sm" href="./#compare">Browse Actor Catalog</a>'
     )
 
     return f"""<section id="diagnostic" class="{section_cls}" aria-labelledby="diag-heading">
@@ -146,7 +147,7 @@ def render_standalone_diagnostic_html(data, render_script_fn):
     title = "Free Instant DNS, B2B Email &amp; Tech-Stack Diagnostic · Studio 001"
     desc = (
         "Zero-login browser DNS/MX/SPF/DMARC, SaaS tech-stack, and IANA RDAP domain age diagnostic "
-        "plus interactive 9-client Apify MCP and REST API config builder."
+        "plus an interactive Apify MCP and REST API config builder."
     )
     return "\n".join([
         render_head_meta(title, desc, canonical),

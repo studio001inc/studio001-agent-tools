@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-17T20:59:09Z",
-  "finished_at": "2026-12-17T21:00:29Z",
+  "fetched_at": "2026-12-17T22:18:16Z",
+  "finished_at": "2026-12-17T22:19:36Z",
   "source": "https://api.apify.com/v2/store",
   "rows": [
     {
@@ -13,7 +13,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:13Z",
+      "fetched_at": "2026-12-17T22:18:19Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-products-sellers-api",
@@ -141,7 +141,7 @@
         "tiktok shop"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:14Z",
+      "fetched_at": "2026-12-17T22:18:20Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-best-sellers-scraper",
@@ -263,7 +263,7 @@
         "product"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:16Z",
+      "fetched_at": "2026-12-17T22:18:22Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/tiktok-shop-seller-store-scraper",
@@ -417,7 +417,7 @@
         "olive"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:18Z",
+      "fetched_at": "2026-12-17T22:18:24Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/oliveyoung-global-kr-beauty-api",
@@ -526,7 +526,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:20Z",
+      "fetched_at": "2026-12-17T22:18:26Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-search-detail-pro-api",
@@ -675,13 +675,13 @@
         "ads"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:22Z",
+      "fetched_at": "2026-12-17T22:18:28Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-ads-transparency-direct-rpc",
         "title": "Google Ads Transparency Scraper · $0.70/1K · Direct RPC",
         "url": "https://apify.com/studio001/google-ads-transparency-direct-rpc",
-        "description": "Google Ads Transparency Center Scraper for competitor Search, Display & YouTube ad swipe files by domain or brand — 256MB HTTP/2 direct RPC (16x lighter than 4GB browsers, $0.70/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST.",
+        "description": "Google Ads Transparency Center Scraper for competitor Search, Display & YouTube ad swipe files by domain or brand. Direct RPC, no browser ($0.70/1K Gold, $0 proxy markup, $0 on blocks). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -810,13 +810,13 @@
         "similarweb"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:23Z",
+      "fetched_at": "2026-12-17T22:18:30Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/similarweb-traffic-channel-intel-api",
         "title": "Similarweb Traffic & Channel Intel API — No Login ($9/1K)",
         "url": "https://apify.com/studio001/similarweb-traffic-channel-intel-api",
-        "description": "No-login Similarweb traffic, visits, ranks, search split, keywords, countries, competitors & firmographics ($9.00/1K Gold, 256MB RAM). Callable via native MCP (/mcp) or real-time Standby REST API with zero account pools. $0 on failures.",
+        "description": "No-login Similarweb traffic, visits, ranks, search split, keywords, countries, competitors & firmographics ($9.00/1K Gold). No account pools, $0 on failures. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -945,13 +945,13 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:25Z",
+      "fetched_at": "2026-12-17T22:18:32Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ai-search-aeo-brand-monitor",
         "title": "Brand AI Citation & AEO Audit — AIO & Perplexity ($15-$18/1K)",
         "url": "https://apify.com/studio001/ai-search-aeo-brand-monitor",
-        "description": "Audit brand mentions, citation URLs, Share-of-Voice & weekly diffs across Google AI Overviews ($18/1K Gold), Perplexity, ChatGPT & Gemini ($15/1K BYOK) — built for AEO/SEO teams & Clay GTM. 256MB zero-browser HTTP ($0 on blocks), Standby /mcp & REST.",
+        "description": "Audit brand mentions, citation URLs, Share-of-Voice & weekly diffs across Google AI Overviews ($18/1K Gold), Perplexity, ChatGPT & Gemini ($15/1K BYOK) for AEO/SEO teams & Clay GTM. Zero-browser HTTP ($0 on blocks). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1092,13 +1092,13 @@
         "trends"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:27Z",
+      "fetched_at": "2026-12-17T22:18:34Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-trends-keyword-intel-api",
         "title": "Breakout Demand & Keyword Radar — Google Trends ($2.50/1K)",
         "url": "https://apify.com/studio001/google-trends-keyword-intel-api",
-        "description": "Spot breakout search demand & rising keywords early via Google Trends — timeseries growth deltas, regional geo maps, breakout queries, daily RSS & autocomplete for SEO, DTC & quant teams. 256MB HTTP/TLS zero-browser ($2.50/1K Gold, $0 on blocks), Standby /mcp & REST.",
+        "description": "Spot breakout search demand & rising keywords early via Google Trends: timeseries growth deltas, regional geo maps, breakout queries, daily RSS & autocomplete for SEO, DTC & quant teams. Zero-browser HTTP ($2.50/1K Gold, $0 on blocks). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1221,7 +1221,7 @@
         "email"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:29Z",
+      "fetched_at": "2026-12-17T22:18:35Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/b2b-email-finder-smtp-mx-verifier",
@@ -1323,13 +1323,13 @@
         "greenhouse"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:31Z",
+      "fetched_at": "2026-12-17T22:18:37Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/ats-jobs-direct-api",
         "title": "Greenhouse, Lever & Ashby Jobs Scraper · $1.20/1K · ATS",
         "url": "https://apify.com/studio001/ats-jobs-direct-api",
-        "description": "No-login, $0-proxy Greenhouse, Lever & Ashby ATS Jobs Scraper ($1.20/1K Gold, 256MB RAM) querying official JSON job boards. Supports updatedSinceHours incremental crons, remote/keyword filters, salary parsing & native Standby /mcp.",
+        "description": "No-login, $0-proxy Greenhouse, Lever & Ashby ATS Jobs Scraper ($1.20/1K Gold) querying official JSON job boards. Supports updatedSinceHours incremental crons, remote/keyword filters & salary parsing. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1432,13 +1432,13 @@
         "transcript"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:33Z",
+      "fetched_at": "2026-12-17T22:18:39Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-transcript-chapters-pro-api",
         "title": "YouTube-to-RAG Markdown & Chapters Transcript API ($1.20/1K)",
         "url": "https://apify.com/studio001/youtube-transcript-chapters-pro-api",
-        "description": "Turn YouTube videos into chapter-aligned RAG Markdown, SRT/VTT & LLM token stats — built for AI knowledge bases, vector pipelines & research agents. 256MB 4-tier Innertube + Whisper fallback ($1.20/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
+        "description": "Turn YouTube videos into chapter-aligned RAG Markdown, SRT/VTT & LLM token stats for AI knowledge bases, vector pipelines & research agents. 4-tier Innertube + Whisper fallback ($1.20/1K Gold, $0 proxy markup, $0 on errors). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1555,7 +1555,7 @@
         "transcri"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:35Z",
+      "fetched_at": "2026-12-17T22:18:41Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/instagram-reels-ai-transcript-hook-extractor",
@@ -1722,13 +1722,13 @@
         "channel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:37Z",
+      "fetched_at": "2026-12-17T22:18:43Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/youtube-channel-search-pro-api",
         "title": "Creator Outreach & Shortlist — YouTube Channels ($1.50/1K)",
         "url": "https://apify.com/studio001/youtube-channel-search-pro-api",
-        "description": "Build YouTube creator outreach & sponsorship shortlists (@handle, exact subscriber/video counts, RSS feeds) without YouTube Data API v3's 100-search/day cap. 256MB direct Innertube HTTP ($1.50/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
+        "description": "Build YouTube creator outreach & sponsorship shortlists (@handle, exact subscriber/video counts, RSS feeds) without YouTube Data API v3's 100-search/day cap. Direct Innertube HTTP ($1.50/1K Gold, $0 proxy markup, $0 on errors). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1837,13 +1837,13 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:39Z",
+      "fetched_at": "2026-12-17T22:18:45Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-blog-cafe-pro-scraper",
         "title": "Naver Blog & Cafe Scraper (네이버 블로그·카페) · $1.40/1K",
         "url": "https://apify.com/studio001/naver-blog-cafe-pro-scraper",
-        "description": "Zero-browser Naver Blog & Cafe Scraper (네이버 블로그·카페 크롤러, $1.40/1K Gold, 256MB RAM). Extracts SmartEditor blog posts, tags, Cafe views/comments & Hangul-normalized RAG Markdown with $0 on locked posts—Standby /mcp & REST ready.",
+        "description": "Zero-browser Naver Blog & Cafe Scraper (네이버 블로그 카페 크롤러, $1.40/1K Gold). Extracts SmartEditor blog posts, tags, Cafe views/comments & Hangul-normalized RAG Markdown with $0 on locked posts. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -1960,13 +1960,13 @@
         "hotel"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:41Z",
+      "fetched_at": "2026-12-17T22:18:47Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-hotels-multi-ota-monitor",
         "title": "Google Hotels Scraper · $2.00/1K · Multi-OTA Rate Parity",
         "url": "https://apify.com/studio001/google-hotels-multi-ota-monitor",
-        "description": "Google Hotels Scraper for nightly & multi-OTA rate parity across Booking.com, Expedia, Agoda & Official Sites — 256MB direct AtySUc RPC ($2.00/1K Gold, $0 proxy markup, $0 on blocks). Zero-Config, Standby /mcp & REST ready.",
+        "description": "Google Hotels rate-parity scraper across Booking.com, Expedia, Agoda & Official Sites. Computes OTA undercutting gaps, multi-date booking curves, dataset re-checks & incremental price-drop diffs ($2.00/1K Gold, Platform costs included, $0 on blocks).",
         "users30d": 2,
         "rating": 0,
         "reviews": 0,
@@ -2102,13 +2102,13 @@
         "app"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:43Z",
+      "fetched_at": "2026-12-17T22:18:49Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-app-store-intel-api",
         "title": "Shopify App Store Scraper · $0.99/1K · Reviews & Pricing",
         "url": "https://apify.com/studio001/shopify-app-store-intel-api",
-        "description": "Scrape Shopify App Store rankings, structured pricing plans, Built for Shopify badges & merchant reviews — built for SaaS founders, PMs & AI agents. 256MB zero-browser SSR HTTP ($0.99/1K Free, $0.75/1K Gold, $0 proxy markup, $0 on 404/WAF blocks), Standby /mcp & REST ready.",
+        "description": "Scrape Shopify App Store rankings, structured pricing plans, Built for Shopify badges & merchant reviews for SaaS founders, PMs & AI agents. Zero-browser SSR HTTP ($0.99/1K Free, $0.75/1K Gold, $0 proxy markup, $0 on 404/WAF blocks). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -2186,24 +2186,24 @@
           }
         },
         {
-          "id": "scrapewise/shopify-app-store-stats",
-          "title": "Shopify App Store Scraper - Reviews, Ratings, Pricing",
-          "url": "https://apify.com/scrapewise/shopify-app-store-stats",
-          "description": "Scrape Shopify App Store apps by keyword, category or URL: rank, rating, every pricing plan, developer, launch date. Review texts, newest first, with the developer's reply. No login.",
-          "users30d": 11,
-          "rating": 0,
-          "reviews": 0,
+          "id": "applora/shopify-appstore-scraper",
+          "title": "Shopify AppStore Scraper",
+          "url": "https://apify.com/applora/shopify-appstore-scraper",
+          "description": "A powerful Apify Actor designed to extract comprehensive data from the Shopify App Store. This scraper can discover all available apps, collect detailed application information, and extract user reviews from any Shopify app, making it perfect for market research, and competitor analysis.",
+          "users30d": 36,
+          "rating": 4.074901315546903,
+          "reviews": 5,
           "price": {
             "model": "PAY_PER_EVENT",
-            "event": "resultado-entregue",
-            "event_title": "App delivered",
-            "free_per_1k": 2.0,
-            "gold_per_1k": 1.7,
+            "event": "results",
+            "event_title": "Results",
+            "free_per_1k": 5.0,
+            "gold_per_1k": 2.9,
             "tiered": true,
             "per_run": false,
-            "start_fee": 0.005,
+            "start_fee": 1e-05,
             "monthly": null,
-            "note": "plus $0.005 per run (start fee)",
+            "note": "",
             "extras": []
           }
         }
@@ -2218,13 +2218,13 @@
         "tech"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:45Z",
+      "fetched_at": "2026-12-17T22:18:51Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-tech-stack-whois-profiler",
         "title": "B2B Tech Stack, WHOIS & AI-Readiness Enricher ($2.00/1K)",
         "url": "https://apify.com/studio001/website-tech-stack-whois-profiler",
-        "description": "Enrich B2B lead lists with 65+ live website tech stack fingerprints, MX/SPF/DMARC email auth, IANA RDAP WHOIS age, TLS & /llms.txt AI-readiness — built for Clay, RevOps & security teams. 256MB zero-browser HTTP ($2.00/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
+        "description": "Enrich B2B lead lists with 65+ live website tech stack fingerprints, MX/SPF/DMARC email auth, IANA RDAP WHOIS age, TLS & /llms.txt AI-readiness for Clay, RevOps & security teams. Zero-browser HTTP ($2.00/1K Gold, $0 proxy markup, $0 on errors). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -2352,13 +2352,13 @@
         "substack"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:47Z",
+      "fetched_at": "2026-12-17T22:18:53Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/substack-newsletters-rag-api",
         "title": "Substack Newsletter Scraper · $0.50/1K · Clean RAG Markdown",
         "url": "https://apify.com/studio001/substack-newsletters-rag-api",
-        "description": "Zero-browser, $0-proxy Substack Newsletter Scraper (256MB RAM, No Cookies) pulling archives & full posts from *.substack.com and custom domains into clean RAG Markdown, plain text, authors, tags & engagement ($0.50/1K Free, $0.40/1K Gold, $0 on errors). Standby /mcp & REST.",
+        "description": "Zero-browser, $0-proxy Substack Newsletter Scraper (No Cookies) pulling archives & full posts from *.substack.com and custom domains into clean RAG Markdown, plain text, authors, tags & engagement ($0.50/1K Free, $0.40/1K Gold, $0 on errors). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -2486,13 +2486,13 @@
         "chrome"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:49Z",
+      "fetched_at": "2026-12-17T22:18:55Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/chrome-web-store-extensions-intel-api",
         "title": "Chrome Web Store Extensions Intel API ($1.50/1K)",
         "url": "https://apify.com/studio001/chrome-web-store-extensions-intel-api",
-        "description": "Zero-browser, $0-proxy Chrome Web Store API ($1.50/1K Gold, 256MB RAM) extracting search rankings, category catalogs, user counts, ratings, versions, manifest permissions, developer contacts & Featured badges via HTTP + Standby MCP.",
+        "description": "Zero-browser, $0-proxy Chrome Web Store API ($1.50/1K Gold) extracting search rankings, category catalogs, user counts, ratings, versions, manifest permissions, developer contacts & Featured badges via HTTP. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -2614,13 +2614,13 @@
         "workday"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:51Z",
+      "fetched_at": "2026-12-17T22:18:57Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/enterprise-ats-workday-smartrecruiters-api",
         "title": "Enterprise ATS Jobs API (Workday, SmartRecruiters & Workable)",
         "url": "https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api",
-        "description": "No-login, $0-proxy enterprise ATS job board API ($1.20/1K Gold, 256MB RAM) querying official JSON endpoints for Workday CXS, SmartRecruiters & Workable v3. Supports shorthand & full career URLs (auto-strips locales), incremental crons, remote/keyword filters & Standby REST /mcp.",
+        "description": "No-login, $0-proxy enterprise ATS job board API ($1.20/1K Gold) querying official JSON endpoints for Workday CXS, SmartRecruiters & Workable v3. Supports shorthand & full career URLs (auto-strips locales), incremental crons & remote/keyword filters. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -2716,13 +2716,13 @@
         "remote"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:53Z",
+      "fetched_at": "2026-12-17T22:18:59Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/remote-jobs-multi-board-api",
         "title": "Remote Jobs Multi-Board API (RemoteOK, WWR, Himalayas, Jobicy)",
         "url": "https://apify.com/studio001/remote-jobs-multi-board-api",
-        "description": "Zero-browser, $0-proxy multi-board remote jobs API ($1.20/1K Gold, 256MB RAM) aggregating RemoteOK, We Work Remotely RSS, Himalayas & Jobicy with cross-board deduplication, USD salary normalization, incremental freshness filters, resilient per-board fault isolation & Standby REST /mcp.",
+        "description": "Zero-browser, $0-proxy multi-board remote jobs API ($1.20/1K Gold) aggregating RemoteOK, We Work Remotely RSS, Himalayas & Jobicy with cross-board deduplication, USD salary normalization, incremental freshness filters & per-board fault isolation. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -2832,13 +2832,13 @@
         "app store"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:55Z",
+      "fetched_at": "2026-12-17T22:19:01Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/apple-app-store-apps-reviews-api",
         "title": "Apple App Store Apps & Reviews Intel API ($1.50/1K)",
         "url": "https://apify.com/studio001/apple-app-store-apps-reviews-api",
-        "description": "Zero-browser, $0-proxy Apple App Store API ($1.50/1K Gold, 256MB RAM) extracting iOS/macOS app search rankings, bundle/ID metadata, pricing, ratings, versions & live paginated customer reviews via official iTunes Search & RSS JSON APIs + Standby MCP.",
+        "description": "Zero-browser, $0-proxy Apple App Store API ($1.50/1K Gold) extracting iOS/macOS app search rankings, bundle/ID metadata, pricing, ratings, versions & live paginated customer reviews via official iTunes Search & RSS JSON APIs. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -2922,42 +2922,36 @@
           }
         },
         {
-          "id": "johnvc/apple-app-store-reviews-api",
-          "title": "Apple App Store Reviews API | iOS & macOS JSON",
-          "url": "https://apify.com/johnvc/apple-app-store-reviews-api",
-          "description": "Apple App Store Reviews API. Fetch iOS and macOS app reviews on demand as structured JSON: ratings, titles, text, dates, versions, author, and helpfulness across 50+ country stores. Sort by most recent, most helpful, favorable, or critical. Built for ASO, sentiment, and AI agent workflows.",
-          "users30d": 67,
-          "rating": 5,
-          "reviews": 6,
+          "id": "wulfcare/app-store-scraper",
+          "title": "App Store Scraper: Reviews, App Details, Search & Charts",
+          "url": "https://apify.com/wulfcare/app-store-scraper",
+          "description": "Scrape Apple App Store reviews with no 500 cap (any country, newest/helpful/critical sort, star and date filters, developer replies), full app details with rating histogram, version history and App Privacy labels, search results, top charts, developer apps and similar apps.",
+          "users30d": 357,
+          "rating": 0,
+          "reviews": 0,
           "price": {
             "model": "PAY_PER_EVENT",
             "event": "review",
             "event_title": "Review",
-            "free_per_1k": 0.9,
-            "gold_per_1k": 0.6,
-            "tiered": true,
+            "free_per_1k": 0.1,
+            "gold_per_1k": 0.1,
+            "tiered": false,
             "per_run": false,
-            "start_fee": 5e-05,
+            "start_fee": null,
             "monthly": null,
             "note": "",
             "extras": [
               {
-                "event": "apify-default-dataset-item",
-                "title": "Dataset item stored",
-                "free_per_1k": 0.01,
-                "gold_per_1k": 0.01
+                "event": "app-details",
+                "title": "App details",
+                "free_per_1k": 0.5,
+                "gold_per_1k": 0.5
               },
               {
-                "event": "setup",
-                "title": "Setup",
-                "free_per_1k": 17.5,
-                "gold_per_1k": 17.5
-              },
-              {
-                "event": "rating-sorted-review",
-                "title": "Rating-sorted review",
-                "free_per_1k": 1.44,
-                "gold_per_1k": 1.25
+                "event": "app-list-item",
+                "title": "App in a list",
+                "free_per_1k": 0.2,
+                "gold_per_1k": 0.2
               }
             ]
           }
@@ -2973,13 +2967,13 @@
         "patent"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:57Z",
+      "fetched_at": "2026-12-17T22:19:03Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-patents-claims-intel-api",
         "title": "Google Patents & IP Claims Intel API ($1.50/1K)",
         "url": "https://apify.com/studio001/google-patents-claims-intel-api",
-        "description": "Zero-browser, $0-proxy Google Patents & IP Claims API ($1.50/1K Gold, 256MB RAM) querying official Google Patents XHR search JSON and patent SSR pages for abstracts, claims excerpts, assignees, inventors, CPC codes, citations & PDF URLs + Standby MCP.",
+        "description": "Zero-browser, $0-proxy Google Patents & IP Claims API ($1.50/1K Gold) querying official Google Patents XHR search JSON and patent SSR pages for abstracts, claims excerpts, assignees, inventors, CPC codes, citations & PDF URLs. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -3089,13 +3083,13 @@
         "keyword"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T20:59:59Z",
+      "fetched_at": "2026-12-17T22:19:05Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/keyword-autocomplete-multiengine-api",
         "title": "Keyword Autocomplete API (Google, YouTube, Amazon & DDG)",
         "url": "https://apify.com/studio001/keyword-autocomplete-multiengine-api",
-        "description": "Zero-browser, $0-proxy multi-engine keyword autocomplete & long-tail SEO API (256MB RAM) querying Google Search, YouTube, Amazon & DuckDuckGo in parallel with A-Z/question expansion, search intent classification, cross-engine consensus & Standby REST /mcp.",
+        "description": "Zero-browser, $0-proxy multi-engine keyword autocomplete & long-tail SEO API querying Google Search, YouTube, Amazon & DuckDuckGo in parallel with A-Z/question expansion, search intent classification & cross-engine consensus. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -3229,13 +3223,13 @@
         "play"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:01Z",
+      "fetched_at": "2026-12-17T22:19:07Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-play-apps-reviews-intel-api",
         "title": "Google Play Apps & Reviews Intel API ($1.50/1K)",
         "url": "https://apify.com/studio001/google-play-apps-reviews-intel-api",
-        "description": "Zero-browser, $0-proxy Google Play Store API ($1.50/1K Gold, 256MB RAM) extracting Android app search rankings, package metadata, exact installs, rating histograms, developer contacts, release notes & live batchexecute reviews + Standby MCP.",
+        "description": "Zero-browser, $0-proxy Google Play Store API ($1.50/1K Gold) extracting Android app search rankings, package metadata, exact installs, rating histograms, developer contacts, release notes & live batchexecute reviews. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -3338,13 +3332,13 @@
         "saramin"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:03Z",
+      "fetched_at": "2026-12-17T22:19:10Z",
       "our_search_position": 9,
       "ours": {
         "id": "studio001/saramin-wanted-korea-jobs-api",
         "title": "Saramin & Wanted Korea Jobs Intel API",
         "url": "https://apify.com/studio001/saramin-wanted-korea-jobs-api",
-        "description": "Zero-browser, $0-proxy Korean hiring intelligence querying Wanted Korea REST v4 JSON & Saramin Korea public search SSR at 256MB RAM with pre-billing deduplication, Standby REST /api/run & native /mcp.",
+        "description": "Zero-browser, $0-proxy Korean hiring intelligence querying Wanted Korea REST v4 JSON & Saramin Korea public search SSR with pre-billing deduplication. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -3447,7 +3441,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:05Z",
+      "fetched_at": "2026-12-17T22:19:12Z",
       "our_search_position": 10,
       "ours": {
         "id": "studio001/musinsa-kr-fashion-ranking-api",
@@ -3556,13 +3550,13 @@
         "ai"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:06Z",
+      "fetched_at": "2026-12-17T22:19:13Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/website-llms-txt-sitemap-ai-audit-api",
         "title": "Website llms.txt, robots.txt & AI Bot Audit API",
         "url": "https://apify.com/studio001/website-llms-txt-sitemap-ai-audit-api",
-        "description": "Zero-browser, $0-proxy AI readiness & SEO crawler auditor checking /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) & /sitemap.xml URLs at 256MB RAM with Standby /mcp.",
+        "description": "Zero-browser, $0-proxy AI readiness & SEO crawler auditor checking /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) & /sitemap.xml URLs. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -3671,7 +3665,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:08Z",
+      "fetched_at": "2026-12-17T22:19:15Z",
       "our_search_position": 6,
       "ours": {
         "id": "studio001/coupang-search-scraper",
@@ -3786,7 +3780,7 @@
         "coupang"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:10Z",
+      "fetched_at": "2026-12-17T22:19:17Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/coupang-product-detail-scraper",
@@ -3907,13 +3901,13 @@
         "oliveyoung"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:12Z",
+      "fetched_at": "2026-12-17T22:19:19Z",
       "our_search_position": 8,
       "ours": {
         "id": "studio001/oliveyoung-reviews-scraper",
         "title": "Olive Young Reviews Scraper (올리브영 리뷰) · $0.99/1K",
         "url": "https://apify.com/studio001/oliveyoung-reviews-scraper",
-        "description": "Zero-browser, $0-proxy Olive Young Korea & Global customer reviews scraper (올리브영 리뷰): unlimited cursor pagination past 100+ reviews, product options, photo URLs, 1-5 star rating distributions, keyword/bestseller lookup & EN/JA translation at 256MB RAM with /mcp.",
+        "description": "Zero-browser, $0-proxy Olive Young Korea & Global customer reviews scraper (올리브영 리뷰): unlimited cursor pagination past 100+ reviews, product options, photo URLs, 1-5 star rating distributions, keyword/bestseller lookup & EN/JA translation. Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -4009,13 +4003,13 @@
         "shopify"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:14Z",
+      "fetched_at": "2026-12-17T22:19:21Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/shopify-store-products-scraper",
         "title": "Shopify Store Products Scraper · $0.50/1K",
         "url": "https://apify.com/studio001/shopify-store-products-scraper",
-        "description": "Zero-browser, $0-proxy Shopify store catalog & products scraper: extract variants, SKUs, prices, compare-at discounts, stock availability, tags & collections via direct /products.json at 256MB RAM ($0.50/1K Free, $0.40/1K Gold) with native Standby /mcp.",
+        "description": "Zero-browser, $0-proxy Shopify store catalog & products scraper: extract variants, SKUs, prices, compare-at discounts, stock availability, tags & collections via direct /products.json ($0.50/1K Free, $0.40/1K Gold). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -4125,13 +4119,13 @@
         "trustpilot"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:16Z",
+      "fetched_at": "2026-12-17T22:19:23Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/trustpilot-reviews-scraper",
         "title": "Trustpilot Reviews Scraper · $0.99/1K",
         "url": "https://apify.com/studio001/trustpilot-reviews-scraper",
-        "description": "Zero-browser Trustpilot company reviews & ratings scraper: extract full review text, star ratings, verified badges, company replies, reviewer metadata & TrustScore at 256 MB RAM ($0.79/1K Gold, $0 on blocked/empty) with native Standby /mcp.",
+        "description": "Zero-browser Trustpilot company reviews & ratings scraper: extract full review text, star ratings, verified badges, company replies, reviewer metadata & TrustScore ($0.79/1K Gold, $0 on blocked/empty). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -4259,7 +4253,7 @@
         "flights"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:18Z",
+      "fetched_at": "2026-12-17T22:19:25Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/google-flights-scraper",
@@ -4380,13 +4374,13 @@
         "zillow"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:20Z",
+      "fetched_at": "2026-12-17T22:19:27Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/zillow-search-scraper",
         "title": "Zillow Real Estate Search Scraper · $1.40/1K",
         "url": "https://apify.com/studio001/zillow-search-scraper",
-        "description": "Zero-browser Zillow real estate search scraper for homes for sale, rentals & recently sold listings: prices, Zestimates, beds, baths, sqft, days on Zillow, lat/lng, broker & ZPIDs via direct SSR JSON ($0 direct + smart Cloud fallback) at 256MB RAM with /mcp.",
+        "description": "Zero-browser Zillow real estate search scraper for homes for sale, rentals & recently sold listings: prices, Zestimates, beds, baths, sqft, days on Zillow, lat/lng, broker & ZPIDs via direct SSR JSON ($0 direct + smart Cloud fallback). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -4482,13 +4476,13 @@
         "booking"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:22Z",
+      "fetched_at": "2026-12-17T22:19:29Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/booking-reviews-scraper",
         "title": "Booking.com Hotel Reviews Scraper · $1.40/1K",
         "url": "https://apify.com/studio001/booking-reviews-scraper",
-        "description": "Zero-browser Booking.com hotel reviews scraper extracting guest scores, pros/cons text, room type, traveler type, stay dates, nights stayed, helpful votes & hotel replies via GraphQL + Apollo SSR JSON at 256 MB RAM ($0.95/1K Gold, $0 on blocked/empty) with native Standby /mcp.",
+        "description": "Zero-browser Booking.com hotel reviews scraper extracting guest scores, pros/cons text, room type, traveler type, stay dates, nights stayed, helpful votes & hotel replies via GraphQL + Apollo SSR JSON ($0.95/1K Gold, $0 on blocked/empty). Works in MCP clients via mcp.apify.com.",
         "users30d": 0,
         "rating": 0,
         "reviews": 0,
@@ -4598,7 +4592,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:24Z",
+      "fetched_at": "2026-12-17T22:19:31Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-reviews-scraper",
@@ -4707,7 +4701,7 @@
         "musinsa"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:26Z",
+      "fetched_at": "2026-12-17T22:19:33Z",
       "our_search_position": 2,
       "ours": {
         "id": "studio001/musinsa-reviews-scraper",
@@ -4765,7 +4759,7 @@
         "naver"
       ],
       "status": "live",
-      "fetched_at": "2026-12-17T21:00:28Z",
+      "fetched_at": "2026-12-17T22:19:35Z",
       "our_search_position": null,
       "ours": {
         "id": "studio001/naver-place-search-scraper",

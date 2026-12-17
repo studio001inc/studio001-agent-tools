@@ -8220,7 +8220,7 @@ export default [
   {
     "name": "studio001--google-ads-transparency-direct-rpc",
     "title": "studio001/google-ads-transparency-direct-rpc",
-    "description": "This tool calls the Actor \"studio001/google-ads-transparency-direct-rpc\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Google Ads Transparency Center Scraper for competitor Search, Display & YouTube ad swipe files by domain or brand — 256MB HTTP/2 direct RPC (16x lighter than 4GB browsers, $0.70/1K Gold, $0 proxy markup, $0 on blocks), Standby /mcp & REST.",
+    "description": "This tool calls the Actor \"studio001/google-ads-transparency-direct-rpc\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Google Ads Transparency Center Scraper for competitor Search, Display & YouTube ad swipe files by domain or brand. Direct RPC, no browser ($0.70/1K Gold, $0 proxy markup, $0 on blocks). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Google Ads Transparency Direct-RPC Input",
       "description": "Extract verified Google Ads Transparency creatives, advertiser IDs, copy snippets, image assets, and YouTube video URLs at 256 MB RAM without a browser.",
@@ -8771,7 +8771,7 @@ export default [
   {
     "name": "studio001--similarweb-traffic-channel-intel-api",
     "title": "studio001/similarweb-traffic-channel-intel-api",
-    "description": "This tool calls the Actor \"studio001/similarweb-traffic-channel-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: No-login Similarweb traffic, visits, ranks, search split, keywords, countries, competitors & firmographics ($9.00/1K Gold, 256MB RAM). Callable via native MCP (/mcp) or real-time Standby REST API with zero account pools. $0 on failures.",
+    "description": "This tool calls the Actor \"studio001/similarweb-traffic-channel-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: No-login Similarweb traffic, visits, ranks, search split, keywords, countries, competitors & firmographics ($9.00/1K Gold). No account pools, $0 on failures. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Similarweb Traffic & Channel Intel API Input",
       "description": "Extract public Similarweb website traffic, ranks, organic/paid search split, top keywords, geography, competitors, tech stack, demographics & firmographics without login cookies.",
@@ -9537,7 +9537,7 @@ export default [
   {
     "name": "studio001--ai-search-aeo-brand-monitor",
     "title": "studio001/ai-search-aeo-brand-monitor",
-    "description": "This tool calls the Actor \"studio001/ai-search-aeo-brand-monitor\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Audit brand mentions, citation URLs, Share-of-Voice & weekly diffs across Google AI Overviews ($18/1K Gold), Perplexity, ChatGPT & Gemini ($15/1K BYOK) — built for AEO/SEO teams & Clay GTM. 256MB zero-browser HTTP ($0 on blocks), Standby /mcp & REST.",
+    "description": "This tool calls the Actor \"studio001/ai-search-aeo-brand-monitor\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Audit brand mentions, citation URLs, Share-of-Voice & weekly diffs across Google AI Overviews ($18/1K Gold), Perplexity, ChatGPT & Gemini ($15/1K BYOK) for AEO/SEO teams & Clay GTM. Zero-browser HTTP ($0 on blocks). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "AI Search AEO Brand Monitor Input",
       "description": "Measure brand Share-of-Voice, answer visibility, citations & weekly delta across Google AI Overviews, Perplexity, ChatGPT Search, and Gemini at 256 MB RAM.",
@@ -10230,7 +10230,7 @@ export default [
   {
     "name": "studio001--google-trends-keyword-intel-api",
     "title": "studio001/google-trends-keyword-intel-api",
-    "description": "This tool calls the Actor \"studio001/google-trends-keyword-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Spot breakout search demand & rising keywords early via Google Trends — timeseries growth deltas, regional geo maps, breakout queries, daily RSS & autocomplete for SEO, DTC & quant teams. 256MB HTTP/TLS zero-browser ($2.50/1K Gold, $0 on blocks), Standby /mcp & REST.",
+    "description": "This tool calls the Actor \"studio001/google-trends-keyword-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Spot breakout search demand & rising keywords early via Google Trends: timeseries growth deltas, regional geo maps, breakout queries, daily RSS & autocomplete for SEO, DTC & quant teams. Zero-browser HTTP ($2.50/1K Gold, $0 on blocks). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Google Trends Keyword & Trending Search Intel API Input",
       "description": "Extract Google Trends interest-over-time timeseries, peak/avg/delta %, regional geo demand, rising breakout queries, daily trending RSS searches, and Google Autocomplete long-tail keywords.",
@@ -11526,7 +11526,7 @@ export default [
   {
     "name": "studio001--ats-jobs-direct-api",
     "title": "studio001/ats-jobs-direct-api",
-    "description": "This tool calls the Actor \"studio001/ats-jobs-direct-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: No-login, $0-proxy Greenhouse, Lever & Ashby ATS Jobs Scraper ($1.20/1K Gold, 256MB RAM) querying official JSON job boards. Supports updatedSinceHours incremental crons, remote/keyword filters, salary parsing & native Standby /mcp.",
+    "description": "This tool calls the Actor \"studio001/ats-jobs-direct-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: No-login, $0-proxy Greenhouse, Lever & Ashby ATS Jobs Scraper ($1.20/1K Gold) querying official JSON job boards. Supports updatedSinceHours incremental crons, remote/keyword filters & salary parsing. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "ATS Jobs Direct API Input",
       "type": "object",
@@ -12072,7 +12072,7 @@ export default [
   {
     "name": "studio001--youtube-transcript-chapters-pro-api",
     "title": "studio001/youtube-transcript-chapters-pro-api",
-    "description": "This tool calls the Actor \"studio001/youtube-transcript-chapters-pro-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Turn YouTube videos into chapter-aligned RAG Markdown, SRT/VTT & LLM token stats — built for AI knowledge bases, vector pipelines & research agents. 256MB 4-tier Innertube + Whisper fallback ($1.20/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
+    "description": "This tool calls the Actor \"studio001/youtube-transcript-chapters-pro-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Turn YouTube videos into chapter-aligned RAG Markdown, SRT/VTT & LLM token stats for AI knowledge bases, vector pipelines & research agents. 4-tier Innertube + Whisper fallback ($1.20/1K Gold, $0 proxy markup, $0 on errors). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "YouTube Transcript & Chapters Pro API Input",
       "type": "object",
@@ -13332,7 +13332,7 @@ export default [
   {
     "name": "studio001--youtube-channel-search-pro-api",
     "title": "studio001/youtube-channel-search-pro-api",
-    "description": "This tool calls the Actor \"studio001/youtube-channel-search-pro-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Build YouTube creator outreach & sponsorship shortlists (@handle, exact subscriber/video counts, RSS feeds) without YouTube Data API v3's 100-search/day cap. 256MB direct Innertube HTTP ($1.50/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
+    "description": "This tool calls the Actor \"studio001/youtube-channel-search-pro-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Build YouTube creator outreach & sponsorship shortlists (@handle, exact subscriber/video counts, RSS feeds) without YouTube Data API v3's 100-search/day cap. Direct Innertube HTTP ($1.50/1K Gold, $0 proxy markup, $0 on errors). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "YouTube Channel Search Pro API Input",
       "type": "object",
@@ -13878,7 +13878,7 @@ export default [
   {
     "name": "studio001--naver-blog-cafe-pro-scraper",
     "title": "studio001/naver-blog-cafe-pro-scraper",
-    "description": "This tool calls the Actor \"studio001/naver-blog-cafe-pro-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Naver Blog & Cafe Scraper (네이버 블로그·카페 크롤러, $1.40/1K Gold, 256MB RAM). Extracts SmartEditor blog posts, tags, Cafe views/comments & Hangul-normalized RAG Markdown with $0 on locked posts—Standby /mcp & REST ready.",
+    "description": "This tool calls the Actor \"studio001/naver-blog-cafe-pro-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Naver Blog & Cafe Scraper (네이버 블로그 카페 크롤러, $1.40/1K Gold). Extracts SmartEditor blog posts, tags, Cafe views/comments & Hangul-normalized RAG Markdown with $0 on locked posts. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Naver Blog & Cafe Pro Scraper Input",
       "description": "Extract Korean Naver Blog and public Naver Cafe posts, full body text, hashtags, engagement metrics, and comments at 256 MB RAM with $0 billing on member-only or deleted posts.",
@@ -14417,7 +14417,7 @@ export default [
   {
     "name": "studio001--google-hotels-multi-ota-monitor",
     "title": "studio001/google-hotels-multi-ota-monitor",
-    "description": "This tool calls the Actor \"studio001/google-hotels-multi-ota-monitor\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Google Hotels Scraper for nightly & multi-OTA rate parity across Booking.com, Expedia, Agoda & Official Sites — 256MB direct AtySUc RPC ($2.00/1K Gold, $0 proxy markup, $0 on blocks). Zero-Config, Standby /mcp & REST ready.",
+    "description": "This tool calls the Actor \"studio001/google-hotels-multi-ota-monitor\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Google Hotels rate-parity scraper across Booking.com, Expedia, Agoda & Official Sites. Computes OTA undercutting gaps, multi-date booking curves, dataset re-checks & incremental price-drop diffs ($2.00/1K Gold, Platform costs included, $0 on blocks).",
     "inputSchema": {
       "title": "Google Hotels Multi-OTA Monitor Input",
       "type": "object",
@@ -15351,7 +15351,7 @@ export default [
   {
     "name": "studio001--shopify-app-store-intel-api",
     "title": "studio001/shopify-app-store-intel-api",
-    "description": "This tool calls the Actor \"studio001/shopify-app-store-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Scrape Shopify App Store rankings, structured pricing plans, Built for Shopify badges & merchant reviews — built for SaaS founders, PMs & AI agents. 256MB zero-browser SSR HTTP ($0.99/1K Free, $0.75/1K Gold, $0 proxy markup, $0 on 404/WAF blocks), Standby /mcp & REST ready.",
+    "description": "This tool calls the Actor \"studio001/shopify-app-store-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Scrape Shopify App Store rankings, structured pricing plans, Built for Shopify badges & merchant reviews for SaaS founders, PMs & AI agents. Zero-browser SSR HTTP ($0.99/1K Free, $0.75/1K Gold, $0 proxy markup, $0 on 404/WAF blocks). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Shopify App Store Scraper Input",
       "type": "object",
@@ -15941,7 +15941,7 @@ export default [
   {
     "name": "studio001--website-tech-stack-whois-profiler",
     "title": "studio001/website-tech-stack-whois-profiler",
-    "description": "This tool calls the Actor \"studio001/website-tech-stack-whois-profiler\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Enrich B2B lead lists with 65+ live website tech stack fingerprints, MX/SPF/DMARC email auth, IANA RDAP WHOIS age, TLS & /llms.txt AI-readiness — built for Clay, RevOps & security teams. 256MB zero-browser HTTP ($2.00/1K Gold, $0 proxy markup, $0 on errors), Standby /mcp & REST.",
+    "description": "This tool calls the Actor \"studio001/website-tech-stack-whois-profiler\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Enrich B2B lead lists with 65+ live website tech stack fingerprints, MX/SPF/DMARC email auth, IANA RDAP WHOIS age, TLS & /llms.txt AI-readiness for Clay, RevOps & security teams. Zero-browser HTTP ($2.00/1K Gold, $0 proxy markup, $0 on errors). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Website Tech Stack & WHOIS Profiler Input",
       "type": "object",
@@ -16545,7 +16545,7 @@ export default [
   {
     "name": "studio001--substack-newsletters-rag-api",
     "title": "studio001/substack-newsletters-rag-api",
-    "description": "This tool calls the Actor \"studio001/substack-newsletters-rag-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Substack Newsletter Scraper (256MB RAM, No Cookies) pulling archives & full posts from *.substack.com and custom domains into clean RAG Markdown, plain text, authors, tags & engagement ($0.50/1K Free, $0.40/1K Gold, $0 on errors). Standby /mcp & REST.",
+    "description": "This tool calls the Actor \"studio001/substack-newsletters-rag-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Substack Newsletter Scraper (No Cookies) pulling archives & full posts from *.substack.com and custom domains into clean RAG Markdown, plain text, authors, tags & engagement ($0.50/1K Free, $0.40/1K Gold, $0 on errors). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Substack Newsletter Scraper Input",
       "type": "object",
@@ -17070,7 +17070,7 @@ export default [
   {
     "name": "studio001--chrome-web-store-extensions-intel-api",
     "title": "studio001/chrome-web-store-extensions-intel-api",
-    "description": "This tool calls the Actor \"studio001/chrome-web-store-extensions-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Chrome Web Store API ($1.50/1K Gold, 256MB RAM) extracting search rankings, category catalogs, user counts, ratings, versions, manifest permissions, developer contacts & Featured badges via HTTP + Standby MCP.",
+    "description": "This tool calls the Actor \"studio001/chrome-web-store-extensions-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Chrome Web Store API ($1.50/1K Gold) extracting search rankings, category catalogs, user counts, ratings, versions, manifest permissions, developer contacts & Featured badges via HTTP. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Chrome Web Store Extensions Intel API Input",
       "type": "object",
@@ -17697,7 +17697,7 @@ export default [
   {
     "name": "studio001--enterprise-ats-workday-smartrecruiters-api",
     "title": "studio001/enterprise-ats-workday-smartrecruiters-api",
-    "description": "This tool calls the Actor \"studio001/enterprise-ats-workday-smartrecruiters-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: No-login, $0-proxy enterprise ATS job board API ($1.20/1K Gold, 256MB RAM) querying official JSON endpoints for Workday CXS, SmartRecruiters & Workable v3. Supports shorthand & full career URLs (auto-strips locales), incremental crons, remote/keyword filters & Standby REST /mcp.",
+    "description": "This tool calls the Actor \"studio001/enterprise-ats-workday-smartrecruiters-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: No-login, $0-proxy enterprise ATS job board API ($1.20/1K Gold) querying official JSON endpoints for Workday CXS, SmartRecruiters & Workable v3. Supports shorthand & full career URLs (auto-strips locales), incremental crons & remote/keyword filters. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Enterprise ATS Jobs API Input (Workday, SmartRecruiters & Workable)",
       "type": "object",
@@ -18204,7 +18204,7 @@ export default [
   {
     "name": "studio001--remote-jobs-multi-board-api",
     "title": "studio001/remote-jobs-multi-board-api",
-    "description": "This tool calls the Actor \"studio001/remote-jobs-multi-board-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy multi-board remote jobs API ($1.20/1K Gold, 256MB RAM) aggregating RemoteOK, We Work Remotely RSS, Himalayas & Jobicy with cross-board deduplication, USD salary normalization, incremental freshness filters, resilient per-board fault isolation & Standby REST /mcp.",
+    "description": "This tool calls the Actor \"studio001/remote-jobs-multi-board-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy multi-board remote jobs API ($1.20/1K Gold) aggregating RemoteOK, We Work Remotely RSS, Himalayas & Jobicy with cross-board deduplication, USD salary normalization, incremental freshness filters & per-board fault isolation. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Remote Jobs Multi-Board API Input (RemoteOK, WWR, Himalayas & Jobicy)",
       "type": "object",
@@ -18703,7 +18703,7 @@ export default [
   {
     "name": "studio001--apple-app-store-apps-reviews-api",
     "title": "studio001/apple-app-store-apps-reviews-api",
-    "description": "This tool calls the Actor \"studio001/apple-app-store-apps-reviews-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Apple App Store API ($1.50/1K Gold, 256MB RAM) extracting iOS/macOS app search rankings, bundle/ID metadata, pricing, ratings, versions & live paginated customer reviews via official iTunes Search & RSS JSON APIs + Standby MCP.",
+    "description": "This tool calls the Actor \"studio001/apple-app-store-apps-reviews-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Apple App Store API ($1.50/1K Gold) extracting iOS/macOS app search rankings, bundle/ID metadata, pricing, ratings, versions & live paginated customer reviews via official iTunes Search & RSS JSON APIs. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Apple App Store Apps & Reviews Intel API Input",
       "type": "object",
@@ -19347,7 +19347,7 @@ export default [
   {
     "name": "studio001--google-patents-claims-intel-api",
     "title": "studio001/google-patents-claims-intel-api",
-    "description": "This tool calls the Actor \"studio001/google-patents-claims-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Google Patents & IP Claims API ($1.50/1K Gold, 256MB RAM) querying official Google Patents XHR search JSON and patent SSR pages for abstracts, claims excerpts, assignees, inventors, CPC codes, citations & PDF URLs + Standby MCP.",
+    "description": "This tool calls the Actor \"studio001/google-patents-claims-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Google Patents & IP Claims API ($1.50/1K Gold) querying official Google Patents XHR search JSON and patent SSR pages for abstracts, claims excerpts, assignees, inventors, CPC codes, citations & PDF URLs. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Google Patents & IP Claims Intel API Input",
       "type": "object",
@@ -19856,7 +19856,7 @@ export default [
   {
     "name": "studio001--keyword-autocomplete-multiengine-api",
     "title": "studio001/keyword-autocomplete-multiengine-api",
-    "description": "This tool calls the Actor \"studio001/keyword-autocomplete-multiengine-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy multi-engine keyword autocomplete & long-tail SEO API (256MB RAM) querying Google Search, YouTube, Amazon & DuckDuckGo in parallel with A-Z/question expansion, search intent classification, cross-engine consensus & Standby REST /mcp.",
+    "description": "This tool calls the Actor \"studio001/keyword-autocomplete-multiengine-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy multi-engine keyword autocomplete & long-tail SEO API querying Google Search, YouTube, Amazon & DuckDuckGo in parallel with A-Z/question expansion, search intent classification & cross-engine consensus. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Keyword Autocomplete & Long-Tail SEO API Input (Google, YouTube, Amazon, DDG)",
       "type": "object",
@@ -20364,7 +20364,7 @@ export default [
   {
     "name": "studio001--google-play-apps-reviews-intel-api",
     "title": "studio001/google-play-apps-reviews-intel-api",
-    "description": "This tool calls the Actor \"studio001/google-play-apps-reviews-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Google Play Store API ($1.50/1K Gold, 256MB RAM) extracting Android app search rankings, package metadata, exact installs, rating histograms, developer contacts, release notes & live batchexecute reviews + Standby MCP.",
+    "description": "This tool calls the Actor \"studio001/google-play-apps-reviews-intel-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Google Play Store API ($1.50/1K Gold) extracting Android app search rankings, package metadata, exact installs, rating histograms, developer contacts, release notes & live batchexecute reviews. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Google Play Apps & Reviews Intel API Input",
       "type": "object",
@@ -21167,7 +21167,7 @@ export default [
   {
     "name": "studio001--saramin-wanted-korea-jobs-api",
     "title": "studio001/saramin-wanted-korea-jobs-api",
-    "description": "This tool calls the Actor \"studio001/saramin-wanted-korea-jobs-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Korean hiring intelligence querying Wanted Korea REST v4 JSON & Saramin Korea public search SSR at 256MB RAM with pre-billing deduplication, Standby REST /api/run & native /mcp.",
+    "description": "This tool calls the Actor \"studio001/saramin-wanted-korea-jobs-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Korean hiring intelligence querying Wanted Korea REST v4 JSON & Saramin Korea public search SSR with pre-billing deduplication. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Saramin & Wanted Korea Jobs Intel API Input",
       "type": "object",
@@ -22294,7 +22294,7 @@ export default [
   {
     "name": "studio001--website-llms-txt-sitemap-ai-audit-api",
     "title": "studio001/website-llms-txt-sitemap-ai-audit-api",
-    "description": "This tool calls the Actor \"studio001/website-llms-txt-sitemap-ai-audit-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy AI readiness & SEO crawler auditor checking /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) & /sitemap.xml URLs at 256MB RAM with Standby /mcp.",
+    "description": "This tool calls the Actor \"studio001/website-llms-txt-sitemap-ai-audit-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy AI readiness & SEO crawler auditor checking /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) & /sitemap.xml URLs. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Website llms.txt, robots.txt & AI Bot Audit API Input",
       "type": "object",
@@ -22798,7 +22798,7 @@ export default [
     "description": "This tool calls the Actor \"studio001/coupang-search-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Coupang Korea search and incremental change feed ($0.99/1K Free, $0.79/1K Gold). Compare a previous dataset for price, rank, rating, review, Rocket and stock changes; emit only changes and chain results to SKU detail.",
     "inputSchema": {
       "title": "Coupang Search Scraper (쿠팡 검색) Input",
-      "description": "Fast zero-browser Coupang Korea (coupang.com) keyword search scraper at 256 MB RAM with Rocket Delivery badges, organicRank (ad-free), KRW prices, ratings, and Standby /mcp.",
+      "description": "Fast zero-browser Coupang Korea (coupang.com) keyword search scraper with Rocket Delivery badges, organicRank (ad-free), KRW prices and ratings.",
       "type": "object",
       "required": [],
       "properties": {
@@ -24337,7 +24337,7 @@ export default [
   {
     "name": "studio001--oliveyoung-reviews-scraper",
     "title": "studio001/oliveyoung-reviews-scraper",
-    "description": "This tool calls the Actor \"studio001/oliveyoung-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Olive Young Korea & Global customer reviews scraper (올리브영 리뷰): unlimited cursor pagination past 100+ reviews, product options, photo URLs, 1-5 star rating distributions, keyword/bestseller lookup & EN/JA translation at 256MB RAM with /mcp.",
+    "description": "This tool calls the Actor \"studio001/oliveyoung-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Olive Young Korea & Global customer reviews scraper (올리브영 리뷰): unlimited cursor pagination past 100+ reviews, product options, photo URLs, 1-5 star rating distributions, keyword/bestseller lookup & EN/JA translation. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Olive Young Reviews Scraper (올리브영 리뷰) Input",
       "description": "Extract cursor-paginated Olive Young Korea & Global customer reviews with built-in EN/JA translation, purchased options, review photos, and 1-5 star rating distributions at $0 proxy cost and 256 MB RAM.",
@@ -24979,7 +24979,7 @@ export default [
   {
     "name": "studio001--shopify-store-products-scraper",
     "title": "studio001/shopify-store-products-scraper",
-    "description": "This tool calls the Actor \"studio001/shopify-store-products-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Shopify store catalog & products scraper: extract variants, SKUs, prices, compare-at discounts, stock availability, tags & collections via direct /products.json at 256MB RAM ($0.50/1K Free, $0.40/1K Gold) with native Standby /mcp.",
+    "description": "This tool calls the Actor \"studio001/shopify-store-products-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Shopify store catalog & products scraper: extract variants, SKUs, prices, compare-at discounts, stock availability, tags & collections via direct /products.json ($0.50/1K Free, $0.40/1K Gold). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Shopify Store Products Scraper Input",
       "description": "Extract full Shopify store product catalogs, variants, SKUs, prices, compare-at discounts, stock availability, tags, images, and collections via direct HTTP/1.1 JSON at 256 MB RAM ($0 proxy).",
@@ -25688,7 +25688,7 @@ export default [
   {
     "name": "studio001--trustpilot-reviews-scraper",
     "title": "studio001/trustpilot-reviews-scraper",
-    "description": "This tool calls the Actor \"studio001/trustpilot-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Trustpilot company reviews & ratings scraper: extract full review text, star ratings, verified badges, company replies, reviewer metadata & TrustScore at 256 MB RAM ($0.79/1K Gold, $0 on blocked/empty) with native Standby /mcp.",
+    "description": "This tool calls the Actor \"studio001/trustpilot-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Trustpilot company reviews & ratings scraper: extract full review text, star ratings, verified badges, company replies, reviewer metadata & TrustScore ($0.79/1K Gold, $0 on blocked/empty). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Trustpilot Reviews Scraper Input",
       "description": "Zero-browser Trustpilot reviews & TrustScore extractor. Enter company domains or full Trustpilot review URLs and click Start — business metadata and company replies are included at $0 extra add-on cost.",
@@ -27037,7 +27037,7 @@ export default [
   {
     "name": "studio001--zillow-search-scraper",
     "title": "studio001/zillow-search-scraper",
-    "description": "This tool calls the Actor \"studio001/zillow-search-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Zillow real estate search scraper for homes for sale, rentals & recently sold listings: prices, Zestimates, beds, baths, sqft, days on Zillow, lat/lng, broker & ZPIDs via direct SSR JSON ($0 direct + smart Cloud fallback) at 256MB RAM with /mcp.",
+    "description": "This tool calls the Actor \"studio001/zillow-search-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Zillow real estate search scraper for homes for sale, rentals & recently sold listings: prices, Zestimates, beds, baths, sqft, days on Zillow, lat/lng, broker & ZPIDs via direct SSR JSON ($0 direct + smart Cloud fallback). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Zillow Real Estate Search Scraper Input",
       "description": "Extract structured Zillow real estate search listings (for sale, for rent, or recently sold) directly from Zillow SSR __NEXT_DATA__ JSON with zero browser overhead, smart Cloud fallback, canary bleed protection, and 256 MB RAM.",
@@ -27670,7 +27670,7 @@ export default [
   {
     "name": "studio001--booking-reviews-scraper",
     "title": "studio001/booking-reviews-scraper",
-    "description": "This tool calls the Actor \"studio001/booking-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Booking.com hotel reviews scraper extracting guest scores, pros/cons text, room type, traveler type, stay dates, nights stayed, helpful votes & hotel replies via GraphQL + Apollo SSR JSON at 256 MB RAM ($0.95/1K Gold, $0 on blocked/empty) with native Standby /mcp.",
+    "description": "This tool calls the Actor \"studio001/booking-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Booking.com hotel reviews scraper extracting guest scores, pros/cons text, room type, traveler type, stay dates, nights stayed, helpful votes & hotel replies via GraphQL + Apollo SSR JSON ($0.95/1K Gold, $0 on blocked/empty). Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
       "title": "Booking.com Hotel Reviews Scraper Input",
       "description": "Zero-browser Booking.com hotel reviews extractor. Enter one or more Booking.com hotel URLs and click Start — full pros/cons text, guest scores, room type, traveler type, stay dates, nights stayed, helpful votes & hotel replies are included at $0 add-on cost.",

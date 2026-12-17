@@ -299,7 +299,7 @@ main{max-width:1180px;margin:0 auto;padding:24px 20px 80px}
 .method-details ul{max-width:65ch;font-size:13.5px;color:var(--text-muted);margin-top:8px}
 .method-details li{margin:4px 0}
 
-/* 55-Actor High-Density Master Catalog + Collapsible Comparison */
+/* High-Density Master Catalog + Collapsible Comparison */
 .catalog-head{
   display:grid;
   grid-template-columns:minmax(0,1fr) 114px 86px 86px 96px 96px 76px;

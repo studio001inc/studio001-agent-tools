@@ -12,7 +12,7 @@ def render_mcp_builder(data):
   <div class="section-head">
     <div>
       <h2 id="builder-heading">Interactive MCP &amp; API Config Builder</h2>
-      <p class="section-lead">Pin a focused Actor subset for your agent context window and copy ready-to-paste configs for nine MCP clients, the Apify REST API (cURL), Python, or n8n.</p>
+      <p class="section-lead">Pin a focused Actor subset for your agent context window and copy ready-to-paste configs for MCP clients, the Apify REST API (cURL), Python, or n8n.</p>
     </div>
     <span class="badge badge-accent">{total_count} Schemas Verified</span>
   </div>

@@ -1,4 +1,4 @@
-"""Shared UI constants, short category labels, and verified smokeInput payloads for all 55 Actors.
+"""Shared UI constants, short category labels, and verified smokeInput payloads for every catalog Actor.
 
 Every Actor slug in scripts/catalog.py must exist in SAMPLE_INPUTS so the interactive
 MCP & API Builder never falls back to a generic placeholder payload.

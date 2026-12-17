@@ -1,6 +1,6 @@
 {
   "name": "studio001-agent-tools",
-  "version": "2.0.10",
+  "version": "2.0.11",
   "description": "40 pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, Google Hotels & Flights, Zillow, Trustpilot reviews, website tech stack/WHOIS, Substack RAG, Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, YouTube/Instagram transcripts, Korean e-commerce. Needs an Apify API token.",
   "mcpServers": {
     "studio001-apify": {

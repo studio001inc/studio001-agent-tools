@@ -19,7 +19,7 @@
   "catalog": {
     "name": "Studio 001 Apify Agent Tools",
     "serverName": "dev.studio001/agent-tools",
-    "version": "2.0.10",
+    "version": "2.0.11",
     "toolCount": 40,
     "liveToolCount": 40,
     "llmsTxt": "https://studio001.dev/llms.txt",

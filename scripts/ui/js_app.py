@@ -1,4 +1,4 @@
-"""Client-side interactivity JS: theme toggle, Hero MCP bar, 55-Actor catalog filter, and 9-tab MCP builder."""
+"""Client-side interactivity JS: theme toggle, Hero MCP bar, Actor catalog filter, and 9-tab MCP builder."""
 import json
 
 from ui.js_diag import DIAG_JS
@@ -109,7 +109,7 @@ APP_JS_HEAD = r"""
 """
 
 APP_JS_TAIL = r"""
-  // ---------- 55-Actor Master Catalog Search, Filters & Collapsible Comparison ----------
+  // ---------- Master Catalog Search, Filters & Collapsible Comparison ----------
   const catSearch = document.getElementById("catalog-search");
   const catRows = Array.from(document.querySelectorAll(".catalog-row"));
   const catCountEl = document.getElementById("catalog-count");

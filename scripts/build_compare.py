@@ -361,7 +361,7 @@ def render_html(data):
     title = "Studio 001 · Zero-Browser Data APIs, MCP Hub &amp; Live Apify Price Audit"
     desc = (
         f"Zero-browser pay-per-event data APIs and one-URL MCP server across {len(rows)} Apify Actors. "
-        "Search the live catalog, inspect honest 3-competitor Store pricing, build 9-client MCP configs, "
+        "Search the live catalog, inspect honest 3-competitor Store pricing, build MCP and API configs, "
         "or run the zero-login browser DNS diagnostic."
     )
 
