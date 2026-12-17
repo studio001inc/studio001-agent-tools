@@ -62,7 +62,9 @@ def status(url):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.status
         except urllib.error.HTTPError as e:
-            if method == "HEAD" and e.code in (403, 405, 404, 429):
+            # Some servers refuse or loop on HEAD (opendart.fss.or.kr answers every HEAD with a 302 to an error
+            # page); those links are judged by a real GET, which must still succeed.
+            if method == "HEAD" and e.code in (301, 302, 303, 307, 308, 403, 405, 404, 429):
                 continue
             return e.code
         except Exception as e:

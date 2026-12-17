@@ -783,7 +783,7 @@ table.cmp-table{
 <header class="policy-head">
 <h1 id="policy-title">Privacy Policy</h1>
 <p class="policy-lead">How Studio 001 handles data on this website, on our open MCP endpoints, and in our Apify Actors.</p>
-<p class="policy-date">Effective <time datetime="2026-12-16">December 16, 2026</time></p>
+<p class="policy-date">Effective <time datetime="2026-12-18">December 18, 2026</time></p>
 </header>
 <section class="policy-summary" aria-labelledby="summary-h">
 <h2 id="summary-h">In short</h2>
@@ -845,6 +845,7 @@ table.cmp-table{
 <li>Our Actors use your input to collect the data you asked for from the websites and services each Actor is built for.</li>
 <li>The email verification Actor (<code>b2b-email-finder-smtp-mx-verifier</code>) checks each address's syntax and its domain's DNS records (MX, SPF, DMARC). It looks up the domain, not the full address, through Cloudflare's public DNS resolver, or Google Public DNS if that request fails. It does not ask mail servers whether a mailbox exists, and we run no relay server for it. If you give it the address of your own SMTP relay, it sends each address to that relay.</li>
 <li>The AI search visibility Actor (<code>ai-search-aeo-brand-monitor</code>) sends your queries to the search and AI answer services you choose, with Google as the default. For Perplexity, it can use OpenRouter with our API key when you do not provide your own key (<a href="https://openrouter.ai/privacy">OpenRouter privacy policy</a>).</li>
+<li>The Korean DART filings Actor (<code>dart-korea-filings-intel-api</code>) gets filing lists from the OpenDART API run by Korea's Financial Supervisory Service, using our API key when you do not provide your own key (<a href="https://opendart.fss.or.kr/intro/terms.do">OpenDART terms</a>). It matches company names to DART company codes inside the run, so OpenDART receives those codes and date ranges, not the names or title keywords you entered.</li>
 <li>If you give an Actor your own API key for another service, the Actor sends that service the data it needs for the job, using your key.</li>
 </ul>
 <p>What Apify shows us: according to Apify's documentation, Actor developers see metrics aggregated across all runs, such as revenue, costs, user counts, and run success rates (<a href="https://docs.apify.com/actors/monetize#actor-analytics">Actor analytics</a>). A developer can also see a run's input, log, and output when the user shares that run, for example by turning on “Share run data with developers” in Apify settings or by including a run link in an issue report (<a href="https://docs.apify.com/account/collaboration/general-resource-access#automatically-sharing-runs-with-public-actor-creators">run sharing</a>).</p>
