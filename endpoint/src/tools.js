@@ -7520,10 +7520,10 @@ export default [
             100
           ]
         },
-        "monitorKey": {
+        "monitorName": {
           "title": "Monitor name (감시 이름)",
           "type": "string",
-          "description": "Name this watch, for example sunscreen-top-20, and schedule the same input. Each run compares its products with the last run of the same name, then saves the new snapshot in a key-value store in your own Apify account (coupang-search-detail-pro-monitors). A product is reported removed after two runs in a row without it. Run one monitorKey at a time. Leave empty to skip tracking."
+          "description": "Name this watch, for example sunscreen-top-20, and schedule the same input. Each run compares its products with the last run of the same name, then saves the new snapshot in a key-value store in your own Apify account (coupang-search-detail-pro-monitors). A product is reported removed after two runs in a row without it. Run one monitorName at a time. Leave empty to skip tracking."
         },
         "alertOn": {
           "title": "What counts as an alert (알림 기준)",
@@ -7549,13 +7549,13 @@ export default [
         "onlyChanges": {
           "title": "Only return and bill alerts (변화만 출력)",
           "type": "boolean",
-          "description": "Needs monitorKey or previousDatasetId and search queries. Search rows that are not alerts are skipped at $0 and their product pages are not opened. Product-detail rows (productUrls, datasets) cost a page each and are always returned. If nothing changed, you get one $0 no_changes row.",
+          "description": "Needs monitorName or previousDatasetId and search queries. Search rows that are not alerts are skipped at $0 and their product pages are not opened. Product-detail rows (productUrls, datasets) cost a page each and are always returned. If nothing changed, you get one $0 no_changes row.",
           "default": false
         },
         "previousDatasetId": {
           "title": "Compare with a previous dataset (직전 데이터셋 비교)",
           "type": "string",
-          "description": "Optional dataset from an earlier run of this Actor, Coupang Search Scraper or Coupang Product Detail Scraper (up to 10,000 rows). Used for the comparison instead of the monitorKey snapshot. The run gets read-only access to this dataset.",
+          "description": "Optional dataset from an earlier run of this Actor, Coupang Search Scraper or Coupang Product Detail Scraper (up to 10,000 rows). Used for the comparison instead of the monitorName snapshot. The run gets read-only access to this dataset.",
           "resourceType": "dataset",
           "nullable": true
         },
@@ -8156,7 +8156,7 @@ export default [
                             "null"
                           ]
                         },
-                        "monitorKey": {
+                        "monitorName": {
                           "type": [
                             "string",
                             "null"
