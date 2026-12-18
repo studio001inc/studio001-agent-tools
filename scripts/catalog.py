@@ -36,7 +36,7 @@ ACTORS = [
      "job": "Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings.",
      "query": "olive young", "must": ["olive"]},
     {"slug": "coupang-search-detail-pro-api", "group": "ecommerce", "status": "live",
-     "job": "Chain Coupang search datasets into SKU details with seller, options, specifications, organic rank, Rocket, price and stock.",
+     "job": "Search Coupang with organic rank, Rocket, price and stock, add each result's product page (brand, category, options), and monitor price, stock and new or removed products between runs.",
      "query": "coupang", "must": ["coupang"]},
     {"slug": "google-ads-transparency-direct-rpc", "group": "competitive", "status": "live",
      "job": "List an advertiser's search, image and video ads from the Google Ads Transparency Center.",
