@@ -3,8 +3,7 @@ from catalog import PAGES_URL, store_url
 from ui.chrome import render_footer, render_head_meta, render_site_header
 from ui.js_diag import STACK_RULE_COUNT
 from ui.mcp_builder import render_mcp_builder
-from ui.samples import (GLAMA_CONNECTOR_URL, N8N_EMAIL_TEMPLATE_URL, N8N_TECHSTACK_TEMPLATE_URL,
-                        N8N_TEMPLATES_URL, esc, live_price_snippet)
+from ui.samples import GLAMA_CONNECTOR_URL, N8N_EMAIL_TEMPLATE_URL, N8N_TEMPLATES_URL, esc, live_price_snippet
 
 
 def render_diagnostic_hero(data):
@@ -127,7 +126,6 @@ def render_diagnostic_section(data, standalone=False):
             </div>
             <div class="diag-cta-links">
               <a class="btn btn-primary btn-sm" href="{esc(store_url('website-tech-stack-whois-profiler'))}">Apify Store</a>
-              <a class="btn btn-sm" href="{esc(N8N_TECHSTACK_TEMPLATE_URL)}">n8n Workflow</a>
             </div>
           </div>
         </div>

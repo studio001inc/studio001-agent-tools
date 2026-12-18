@@ -23564,7 +23564,7 @@ export default [
   {
     "name": "studio001--coupang-product-detail-scraper",
     "title": "studio001/coupang-product-detail-scraper",
-    "description": "This tool calls the Actor \"studio001/coupang-product-detail-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Coupang Korea product detail scraper (쿠팡 상세) at 256MB RAM ($5.80/1K Gold, Platform costs included). Extracts salePrice, originalPrice, discountPct, unitPrice, Rocket Wow, seller, stock, rating, breadcrumbs, options, specs & images—$0 on blocks.",
+    "description": "This tool calls the Actor \"studio001/coupang-product-detail-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Coupang Korea product detail scraper (쿠팡 상세): exact SKU prices, Rocket Wow, seller, stock and options. Feed it a Coupang search dataset to check every SKU and track price, seller and stock changes ($5.80/1K Gold, Platform costs included, $0 on blocked/invalid SKUs).",
     "inputSchema": {
       "title": "Coupang Product Detail Scraper (쿠팡 상세) Input",
       "description": "Extract SKU-exact Coupang Korea (coupang.com) product details—KRW prices, discounts, unit prices, Rocket Wow/Delivery badges, seller, stock, ratings, category breadcrumbs, options, specs & images. Chain search datasets and track incremental price/stock/seller changes with $0 charge on blocked or invalid SKUs.",
@@ -23592,9 +23592,9 @@ export default [
           ]
         },
         "inputDatasetId": {
-          "title": "Input Dataset ID (Chain Coupang Search #56)",
+          "title": "Input Dataset ID (Chain Coupang Search Scraper)",
           "type": "string",
-          "description": "Optional Apify Dataset ID from Coupang Search Scraper (#56) or another Actor (up to 1,000 rows). Automatically extracts productUrl/url/productId and preserves itemId/vendorItemId for SKU-exact detail enrichment. Grants READ access automatically. Alias: datasetId.",
+          "description": "Optional Apify Dataset ID from Coupang Search Scraper or another Actor (up to 1,000 rows). Automatically extracts productUrl/url/productId and preserves itemId/vendorItemId for SKU-exact detail enrichment. Grants READ access automatically. Alias: datasetId.",
           "resourceType": "dataset",
           "nullable": true,
           "example": "a1b2c3d4e5f6g7h8i"
@@ -23608,7 +23608,7 @@ export default [
         "datasetItems": {
           "title": "Inline Dataset Rows (n8n / Make / API)",
           "type": "array",
-          "description": "Optional JSON rows (e.g. from #56 Coupang Search output) supplied directly without creating an intermediate dataset.",
+          "description": "Optional JSON rows (e.g. from Coupang Search Scraper output) supplied directly without creating an intermediate dataset.",
           "example": [
             {
               "productId": "1473062788",
@@ -23618,7 +23618,7 @@ export default [
           ],
           "items": {
             "title": "Inline Dataset Rows (n8n / Make / API)",
-            "description": "Optional JSON rows (e.g. from #56 Coupang Search output) supplied directly without creating an intermediate dataset.",
+            "description": "Optional JSON rows (e.g. from Coupang Search Scraper output) supplied directly without creating an intermediate dataset.",
             "type": "object"
           }
         },
@@ -28926,10 +28926,10 @@ export default [
   {
     "name": "studio001--musinsa-reviews-scraper",
     "title": "studio001/musinsa-reviews-scraper",
-    "description": "This tool calls the Actor \"studio001/musinsa-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Extract Musinsa Korea product reviews (무신사 상품 후기·체형·사이즈): ratings, structured sizeFit/color/thickness surveys, height/weight, datasetId chaining from #43 Ranking & incremental previousDatasetId/sinceDate sync ($0.99 Free / $0.70 Gold, Platform costs included).",
+    "description": "This tool calls the Actor \"studio001/musinsa-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Extract Musinsa Korea product reviews (무신사 상품 후기·체형·사이즈): ratings, structured sizeFit/color/thickness surveys, height/weight, datasetId chaining from Musinsa Fashion Ranking & incremental previousDatasetId/sinceDate sync ($0.99 Free / $0.70 Gold, Platform costs included).",
     "inputSchema": {
       "title": "Musinsa Reviews Scraper (무신사 리뷰) Input",
-      "description": "Extract Musinsa Korea product reviews (무신사 상품 후기) with star ratings, reviewer body measurements (height/weight/gender), structured sizeFit/color/thickness surveys, datasetId chaining from #43 Musinsa Ranking, and incremental monitoring ($0 on skipped/filtered/empty rows).",
+      "description": "Extract Musinsa Korea product reviews (무신사 상품 후기) with star ratings, reviewer body measurements (height/weight/gender), structured sizeFit/color/thickness surveys, datasetId chaining from Musinsa Korea Fashion Ranking, and incremental monitoring ($0 on skipped/filtered/empty rows).",
       "type": "object",
       "properties": {
         "targets": {
@@ -29019,7 +29019,7 @@ export default [
           ]
         },
         "inputDatasetId": {
-          "title": "Input Dataset ID (Upstream #43 Ranking / Product List)",
+          "title": "Input Dataset ID (Upstream Musinsa Ranking / Product List)",
           "type": "string",
           "description": "Optional Apify dataset ID (e.g., from studio001/musinsa-kr-fashion-ranking-api). Auto-reads goodsNo, productId, productUrl, or canonicalUrl from up to 1,000 rows without falling back to demo SKUs. Grants READ access automatically.",
           "resourceType": "dataset",
