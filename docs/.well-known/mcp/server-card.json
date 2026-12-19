@@ -190,7 +190,7 @@
         {
           "name": "studio001/oliveyoung-reviews-scraper",
           "status": "live",
-          "description": "Scrape unlimited cursor-paginated Olive Young Korea & Global reviews (올리브영 리뷰) with EN/JA translation, photos & 1-5 star histograms.",
+          "description": "Korean shoppers' Olive Young reviews (올리브영 리뷰) of Global products in Olive Young's English or Japanese translation with the Korean original, plus star filters, date windows and dataset chaining from Olive Young Scraper.",
           "url": "https://apify.com/studio001/oliveyoung-reviews-scraper?fpr=fp2m8h"
         },
         {

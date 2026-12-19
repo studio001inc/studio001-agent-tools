@@ -117,7 +117,7 @@ ACTORS = [
      "job": "Extract SKU-exact Coupang Korea details (쿠팡 상세) with Coupang Search Scraper datasetId chaining, price/seller/stock diffs, Rocket Wow, options & specs ($5.80/1K Gold).",
      "query": "coupang detail", "must": ["coupang"]},
     {"slug": "oliveyoung-reviews-scraper", "group": "ecommerce", "status": "live",
-     "job": "Scrape unlimited cursor-paginated Olive Young Korea & Global reviews (올리브영 리뷰) with EN/JA translation, photos & 1-5 star histograms.",
+     "job": "Korean shoppers' Olive Young reviews (올리브영 리뷰) of Global products in Olive Young's English or Japanese translation with the Korean original, plus star filters, date windows and dataset chaining from Olive Young Scraper.",
      "query": "oliveyoung review", "must": ["oliveyoung"]},
     {"slug": "shopify-store-products-scraper", "group": "ecommerce", "status": "live",
      "job": "Extract full Shopify store product catalogs, variants, SKUs, prices, compare-at discounts & stock flags via direct JSON ($0 proxy).",

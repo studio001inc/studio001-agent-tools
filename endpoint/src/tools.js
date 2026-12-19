@@ -6827,10 +6827,10 @@ export default [
   {
     "name": "studio001--oliveyoung-global-kr-beauty-api",
     "title": "studio001/oliveyoung-global-kr-beauty-api",
-    "description": "This tool calls the Actor \"studio001/oliveyoung-global-kr-beauty-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: No-login Olive Young Global & Korea (올리브영) beauty scraper ($0.99/1K Free, $0.79/1K Gold, Platform costs included). Split-proxy routing ($0 Global proxy, auto KR) extracting USD/KRW prices, discounts, Top 100 Best Sellers, ratings & reviews—$0 on errors, MCP ready.",
+    "description": "This tool calls the Actor \"studio001/oliveyoung-global-kr-beauty-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Olive Young (올리브영) product data from the Global store (USD and other currencies) and the Korean store (KRW): keyword search, Global Top 100 best sellers and trending keywords, with prices, discounts, ratings, review counts and store flags. $0.99/1K, no product fee on empty runs.",
     "inputSchema": {
       "title": "OliveYoung Global & KR Beauty API Input",
-      "description": "Extract K-Beauty products, USD/KRW prices, discounts, ratings, review counts, Top 100 Best Sellers, and trending search keywords across OliveYoung Global and OliveYoung Korea at 256 MB RAM.",
+      "description": "Olive Young (올리브영) products with USD/KRW prices, discounts, ratings, review counts, Global Top 100 best sellers and trending search keywords, from Olive Young Global and Olive Young Korea.",
       "type": "object",
       "properties": {
         "queries": {
@@ -6875,15 +6875,15 @@ export default [
         "storefront": {
           "title": "Storefront Target (스토어 타겟 — Search Mode)",
           "type": "string",
-          "description": "Select global (global.oliveyoung.com USD/EN, $0 proxy), kr (oliveyoung.co.kr KRW/KO, auto KR Residential on Cloud), or both simultaneously.\nExample values: \"global\"",
+          "description": "global (global.oliveyoung.com, USD and other currencies), kr (oliveyoung.co.kr, KRW; read through a residential proxy in South Korea on Apify), or both.\nExample values: \"global\"",
           "enum": [
             "global",
             "kr",
             "both"
           ],
           "enumTitles": [
-            "Global Storefront (global.oliveyoung.com — USD/EN, $0 Proxy)",
-            "KR Domestic Storefront (oliveyoung.co.kr — KRW/KO)",
+            "Global Storefront (global.oliveyoung.com, USD/EN)",
+            "KR Domestic Storefront (oliveyoung.co.kr, KRW/KO)",
             "Both Global & KR Storefronts (글로벌+한국몰 동시 비교)"
           ],
           "default": "global",
@@ -6930,7 +6930,7 @@ export default [
         "proxyConfiguration": {
           "title": "Proxy Configuration",
           "type": "object",
-          "description": "Split-proxy default {}: Global (global.oliveyoung.com) stays $0 proxy-free, while KR (oliveyoung.co.kr) automatically routes via KR Residential proxy on Apify Cloud unless explicitly disabled ({useApifyProxy: false}).\nExample values: {}",
+          "description": "Leave {}. On Apify the Korean store is read through a residential proxy in South Korea and a blocked Global request is retried once through it; the cost is included. Set a custom proxy only if you need to.\nExample values: {}",
           "default": {},
           "properties": {
             "useApifyProxy": {
@@ -24498,16 +24498,16 @@ export default [
   {
     "name": "studio001--oliveyoung-reviews-scraper",
     "title": "studio001/oliveyoung-reviews-scraper",
-    "description": "This tool calls the Actor \"studio001/oliveyoung-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Olive Young Korea & Global customer reviews scraper (올리브영 리뷰): unlimited cursor pagination past 100+ reviews, product options, photo URLs, 1-5 star rating distributions, keyword/bestseller lookup & EN/JA translation. Works in MCP clients via mcp.apify.com.",
+    "description": "This tool calls the Actor \"studio001/oliveyoung-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Olive Young reviews (올리브영 리뷰) of Global products: Korean shoppers' reviews in Olive Young's English or Japanese translation with the Korean original, options, photos and star counts. Date windows, skip-what-you-have runs, dataset chaining. No review fee on empty runs.",
     "inputSchema": {
       "title": "Olive Young Reviews Scraper (올리브영 리뷰) Input",
-      "description": "Extract cursor-paginated Olive Young Korea & Global customer reviews with built-in EN/JA translation, purchased options, review photos, and 1-5 star rating distributions at $0 proxy cost and 256 MB RAM.",
+      "description": "Korean customer reviews of Olive Young Global products, in Olive Young's English or Japanese translation with the Korean original, by product ID, Global URL, keyword, best sellers, or a dataset from Olive Young Scraper.",
       "type": "object",
       "properties": {
         "targets": {
           "title": "Targets (Product IDs, URLs, Keywords, or 'bestsellers')",
           "type": "array",
-          "description": "Mixed list of Olive Young review targets: direct product IDs ('GA240824996'), Olive Young Global URLs ('https://global.oliveyoung.com/product/detail?prdtNo=GA240824996'), search keywords ('sunscreen', 'mediheal', '선크림'), or 'bestsellers' / 'top' to resolve Top Best Sellers automatically. Overlapping reviews across targets are deduplicated before billing.\nExample values: [\"GA240824996\",\"sunscreen\"]",
+          "description": "Mixed list of Olive Young review targets: Global product IDs ('GA240824996'), Olive Young Global URLs ('https://global.oliveyoung.com/product/detail?prdtNo=GA240824996'), English search keywords ('sunscreen', 'mediheal') searched on Olive Young Global, or 'bestsellers' / 'top' for the current Global best sellers. Up to 200 targets a run. Overlapping reviews across targets are deduplicated before billing.\n\n[Description truncated]\nExample values: [\"GA240824996\",\"sunscreen\"]",
           "items": {
             "type": "string"
           },
@@ -24515,57 +24515,97 @@ export default [
             "GA240824996",
             "sunscreen"
           ],
+          "maxItems": 200,
           "examples": [
             "GA240824996",
             "sunscreen"
           ]
         },
         "language": {
-          "title": "Review Translation Language (번역 언어)",
+          "title": "Review Text Language (리뷰 언어)",
           "type": "string",
-          "description": "Built-in Olive Young translation language returned for Korea domestic customer reviews and option names.\nExample values: \"en\"",
+          "description": "Language of the contents field: Olive Young's own English or Japanese translation, or the Korean original.\nExample values: \"en\"",
           "enum": [
             "en",
-            "ja"
+            "ja",
+            "ko"
           ],
           "enumTitles": [
-            "English (en)",
-            "Japanese (ja)"
+            "English translation (en)",
+            "Japanese translation (ja)",
+            "Korean original (ko)"
           ],
           "default": "en",
           "examples": [
             "en"
           ]
         },
+        "includeOriginalText": {
+          "title": "Add the Korean original (원문 함께)",
+          "type": "boolean",
+          "description": "Adds originalContents, the review as the customer wrote it in Korean, next to the translation in contents. Costs nothing extra. With language 'ko' both fields hold the original.\nExample values: true",
+          "default": true,
+          "examples": [
+            true
+          ]
+        },
         "orderBy": {
           "title": "Review Sort Order (리뷰 정렬)",
           "type": "string",
-          "description": "Server-side cursor pagination sort order for customer reviews.\nExample values: \"created_at:desc\"",
+          "description": "Order in which reviews are returned. With a per-product limit, the order decides which reviews you get. With a date window the Actor reads the window newest first, stops at its edge, and then sorts the reviews inside it into this order.\nExample values: \"created_at:desc\"",
           "enum": [
             "created_at:desc",
+            "created_at:asc",
             "rating:desc",
             "rating:asc"
           ],
           "enumTitles": [
-            "Newest First (created_at:desc)",
-            "Highest Rating First (rating:desc)",
-            "Lowest Rating First (rating:asc)"
+            "Newest first (created_at:desc)",
+            "Oldest first (created_at:asc)",
+            "Highest rating first (rating:desc)",
+            "Lowest rating first (rating:asc)"
           ],
           "default": "created_at:desc",
           "examples": [
             "created_at:desc"
           ]
         },
-        "photoOnly": {
-          "title": "Photo Reviews Only (포토 리뷰만)",
-          "type": "boolean",
-          "description": "When enabled, passes types=PHOTO to return only customer reviews that include uploaded review photos.",
-          "default": false
+        "reviewsNewerThan": {
+          "title": "Only Reviews Newer Than (기간)",
+          "type": "string",
+          "description": "Keep only reviews written on or after this point: a date like 2026-12-01 (midnight Korea time), or a period counted back from the run start: 24h, 7d, 2w, 1m (30 days). The window is read newest first and stops at its edge. Empty keeps all dates.",
+          "example": "7d"
+        },
+        "starRatings": {
+          "title": "Star Ratings (별점 선택)",
+          "type": "array",
+          "description": "Keep only these star ratings, for example 1 and 2 for complaints. Empty keeps all ratings.",
+          "items": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "enumTitles": [
+              "1 star",
+              "2 stars",
+              "3 stars",
+              "4 stars",
+              "5 stars"
+            ]
+          },
+          "example": [
+            "1",
+            "2"
+          ]
         },
         "minRating": {
           "title": "Minimum Star Rating (최소 별점 1-5)",
           "type": "integer",
-          "description": "Optional minimum star rating filter (1 to 5). Setting 1 returns all ratings (1-5 stars); setting 4 returns 4-5 star reviews server-side.\nExample values: 1",
+          "description": "Minimum star rating (1 to 5). 1 keeps every rating; 4 keeps 4 and 5 stars. Combined with Star Ratings when both are set.\nExample values: 1",
           "minimum": 1,
           "maximum": 5,
           "default": 1,
@@ -24573,12 +24613,18 @@ export default [
             1
           ]
         },
+        "photoOnly": {
+          "title": "Photo Reviews Only (포토 리뷰만)",
+          "type": "boolean",
+          "description": "Return only reviews with customer photos.",
+          "default": false
+        },
         "maxReviewsPerProduct": {
           "title": "Max Reviews Per Product (상품당 최대 리뷰 수)",
           "type": "integer",
-          "description": "Maximum customer reviews to extract per product (1 to 500) using cursor pagination past the legacy 100-review cap.\nExample values: 20",
+          "description": "Maximum reviews per product (1 to 2,000), read 50 at a time with Olive Young's cursor pagination.\nExample values: 20",
           "minimum": 1,
-          "maximum": 500,
+          "maximum": 2000,
           "default": 20,
           "unit": "reviews",
           "examples": [
@@ -24588,7 +24634,7 @@ export default [
         "maxProductsPerKeyword": {
           "title": "Max Products Per Keyword / Bestsellers (키워드당 최대 상품 수)",
           "type": "integer",
-          "description": "Maximum reviewed products to resolve and scrape for each keyword query or 'bestsellers'/'top' target (1 to 10).\nExample values: 2",
+          "description": "Maximum products to read for each keyword or 'bestsellers' target (1 to 10).\nExample values: 2",
           "minimum": 1,
           "maximum": 10,
           "default": 2,
@@ -24600,24 +24646,55 @@ export default [
         "includeRatingDistribution": {
           "title": "Include 1-5 Star Rating Distribution (별점 분포 포함)",
           "type": "boolean",
-          "description": "When enabled, fetches the exact 1-5 star rating histogram, total rating count, and weighted average rating for each product.\nExample values: true",
+          "description": "Adds the product's 1-5 star counts, total and average rating to every row (one request per product).\nExample values: true",
           "default": true,
           "examples": [
             true
           ]
         },
+        "inputDatasetId": {
+          "title": "Input Dataset (from Olive Young Scraper)",
+          "type": "string",
+          "description": "Optional dataset whose rows name Olive Young Global products, such as a studio001/oliveyoung-global-kr-beauty-api run. Reads prdtNo, productId or productUrl from up to 1,000 rows; Korean store rows are skipped with one $0 row. When set, the sample targets above are ignored.",
+          "resourceType": "dataset",
+          "nullable": true
+        },
+        "datasetField": {
+          "title": "Dataset Field (optional)",
+          "type": "string",
+          "description": "Field holding the product ID or URL when it is not prdtNo, productId or productUrl. Dot paths work (product.id)."
+        },
+        "maxProducts": {
+          "title": "Max Products From the Dataset",
+          "type": "integer",
+          "description": "Maximum Global products read from the input dataset (1 to 200).\nExample values: 50",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 50,
+          "unit": "products",
+          "examples": [
+            50
+          ]
+        },
+        "previousDatasetId": {
+          "title": "Previous Run Dataset (skip reviews you already have)",
+          "type": "string",
+          "description": "Optional dataset of an earlier run of this Actor (up to 100,000 rows). Reviews already in it are skipped and not billed; with newest first, a product stops at its first review you already have. Quiet-day rows carry that review ID forward, so each run's dataset can feed the next. Use the same filters as that run.",
+          "resourceType": "dataset",
+          "nullable": true
+        },
         "maxTotalChargeUsd": {
           "title": "Max Total Charge (USD)",
           "type": "number",
-          "description": "Optional hard Pay-Per-Event spending cap in USD for this run. Billing stops gracefully before exceeding this ceiling.",
+          "description": "Optional spend cap in USD for this run (0 or empty means no cap). The run stops collecting at the cap and returns a $0 row saying so.",
           "minimum": 0,
           "unit": "USD",
           "example": 1
         },
         "proxyConfiguration": {
-          "title": "Proxy Configuration (Optional — $0 Direct Default)",
+          "title": "Proxy Configuration (optional)",
           "type": "object",
-          "description": "Optional proxy override. Defaults to {useApifyProxy: false} ($0 proxy cost) because Olive Young's direct review and Global search APIs do not require proxies.\nExample values: {\"useApifyProxy\":false}",
+          "description": "Leave off. The Actor connects directly first and, on Apify, retries blocked products once through an Apify residential proxy in South Korea. Set your own proxy only if you need to.\nExample values: {\"useApifyProxy\":false}",
           "default": {
             "useApifyProxy": false
           },
@@ -24842,6 +24919,24 @@ export default [
                             "null"
                           ]
                         },
+                        "isTranslated": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "originalLanguage": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "originalContents": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
                         "images": {
                           "type": [
                             "array",
@@ -24940,6 +25035,15 @@ export default [
                             "string",
                             "null"
                           ]
+                        },
+                        "carriedReviewIds": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": "string"
+                          }
                         }
                       }
                     }
