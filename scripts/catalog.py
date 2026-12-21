@@ -111,7 +111,7 @@ ACTORS = [
      "job": "Audit /llms.txt, /llms-full.txt, /robots.txt AI bot rules (GPTBot, ClaudeBot, PerplexityBot) and XML sitemaps cleanly.",
      "query": "llms.txt", "must": ["ai"]},
     {"slug": "coupang-search-scraper", "group": "ecommerce", "status": "live",
-     "job": "Track Coupang search, price, organic rank, reviews, Rocket and stock changes with previousDatasetId and onlyChanges ($0.99/1K Free, $0.79/1K Gold).",
+     "job": "Track Coupang search with batch keywords, named price/stock/rank monitors, previousDatasetId diffs and onlyChanges alerts ($0.99/1K Free, $0.79/1K Gold).",
      "query": "coupang search", "must": ["coupang"]},
     {"slug": "coupang-product-detail-scraper", "group": "ecommerce", "status": "live",
      "job": "Extract SKU-exact Coupang Korea details (쿠팡 상세) with Coupang Search Scraper datasetId chaining, price/seller/stock diffs, Rocket Wow, options & specs ($5.80/1K Gold).",
