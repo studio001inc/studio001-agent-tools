@@ -11117,33 +11117,49 @@ export default [
   {
     "name": "studio001--b2b-email-finder-smtp-mx-verifier",
     "title": "studio001/b2b-email-finder-smtp-mx-verifier",
-    "description": "This tool calls the Actor \"studio001/b2b-email-finder-smtp-mx-verifier\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Validate emails by syntax, disposable domain and MX, SPF and DMARC records, chain any Apify dataset, harvest public contacts and suggest the likeliest corporate address for a name. Apify blocks port 25, so mailboxes are not SMTP-checked unless you add your own relay; unchecked results cost $0.",
+    "description": "This tool calls the Actor \"studio001/b2b-email-finder-smtp-mx-verifier\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Collect organizational role emails, official company phones and social links from domains or chained datasets. Personal emails, free webmail, personal mobiles and name guesses are excluded. $1.50/1K Free, $0.90 Gold; empty, personal-only and failed domains cost $0.",
     "inputSchema": {
-      "title": "Email Validator & B2B Email Finder Input",
+      "title": "Website Business Contacts Input",
       "type": "object",
       "properties": {
         "emailsToVerify": {
-          "title": "Emails to Verify Directly",
+          "title": "Organizational Emails to Check",
           "type": "array",
-          "description": "Email addresses to check by syntax, disposable domain and MX, SPF and DMARC records. Comma/newline strings are also accepted.\nExample values: [\"security@stripe.com\"]",
+          "description": "Optional published role or department addresses such as security@stripe.com. Personal addresses and free webmail are redacted and cost $0. Comma/newline strings are accepted.\nExample values: [\"security@stripe.com\"]",
           "maxItems": 5000,
           "example": [
             "security@stripe.com",
-            "alice@acme.io"
+            "sales@figma.com"
           ],
           "items": {
-            "title": "Emails to Verify Directly",
-            "description": "Email addresses to check by syntax, disposable domain and MX, SPF and DMARC records. Comma/newline strings are also accepted.",
+            "title": "Organizational Emails to Check",
+            "description": "Optional published role or department addresses such as security@stripe.com. Personal addresses and free webmail are redacted and cost $0. Comma/newline strings are accepted.",
             "type": "string"
           },
           "examples": [
             "security@stripe.com"
           ]
         },
+        "domainsToHarvest": {
+          "title": "Company Domains or Website URLs",
+          "type": "array",
+          "description": "Domains or company URLs to inspect for published role emails, official company phones and official social links.",
+          "maxItems": 5000,
+          "default": [],
+          "example": [
+            "stripe.com",
+            "figma.com"
+          ],
+          "items": {
+            "title": "Company Domains or Website URLs",
+            "description": "Domains or company URLs to inspect for published role emails, official company phones and official social links.",
+            "type": "string"
+          }
+        },
         "inputDatasetId": {
           "title": "Input Dataset ID (Chain Another Actor)",
           "type": "string",
-          "description": "Readable Apify Dataset ID from Apollo, LinkedIn, Google Maps or any other Actor. The Dataset picker grants this run READ access. Rows are streamed in pages and merged with direct inputs. Alias: datasetId.",
+          "description": "Readable Apify Dataset ID containing company website/domain fields or published organizational email fields. The Dataset picker grants READ access. Alias: datasetId.",
           "resourceType": "dataset",
           "nullable": true,
           "example": "a1b2c3d4e5f6g7h8i"
@@ -11151,7 +11167,7 @@ export default [
         "emailField": {
           "title": "Dataset Email Field",
           "type": "string",
-          "description": "Field containing email values. Dot paths such as contact.email are supported. The default also detects Email, emailAddress, workEmail and contactEmail.\nExample values: \"email\"",
+          "description": "Field containing published role-address values. Dot paths such as contact.email are supported. Personal addresses are excluded after extraction.\nExample values: \"email\"",
           "default": "email",
           "examples": [
             "email"
@@ -11160,73 +11176,34 @@ export default [
         "datasetItems": {
           "title": "Inline Dataset Rows (n8n / Make / API)",
           "type": "array",
-          "description": "Optional JSON rows or email strings supplied directly instead of inputDatasetId. Supports the same emailField and automatic lead/domain detection.",
+          "description": "Optional JSON rows supplied instead of inputDatasetId. Supports domain, companyDomain, website, companyWebsite and role-email fields; personal lead rows are not expanded into guessed addresses.",
           "example": [
             {
-              "email": "alice@acme.io"
+              "domain": "stripe.com"
             },
             {
-              "firstName": "Patrick",
-              "lastName": "Collison",
-              "domain": "stripe.com"
+              "email": "security@stripe.com"
             }
           ],
           "items": {
             "title": "Inline Dataset Rows (n8n / Make / API)",
-            "description": "Optional JSON rows or email strings supplied directly instead of inputDatasetId. Supports the same emailField and automatic lead/domain detection.",
+            "description": "Optional JSON rows supplied instead of inputDatasetId. Supports domain, companyDomain, website, companyWebsite and role-email fields; personal lead rows are not expanded into guessed addresses.",
             "type": "object"
-          }
-        },
-        "leads": {
-          "title": "Leads to Find & Check",
-          "type": "array",
-          "description": "Optional {firstName, lastName, domain} rows. Without an SMTP route the Actor returns the likeliest corporate address pattern, marked mx_valid_smtp_unchecked; with your own relay it stops on the first valid or catch-all match.",
-          "maxItems": 5000,
-          "default": [],
-          "example": [
-            {
-              "firstName": "Patrick",
-              "lastName": "Collison",
-              "domain": "stripe.com"
-            }
-          ],
-          "items": {
-            "title": "Leads to Find & Check",
-            "description": "Optional {firstName, lastName, domain} rows. Without an SMTP route the Actor returns the likeliest corporate address pattern, marked mx_valid_smtp_unchecked; with your own relay it stops on the first valid or catch-all match.",
-            "type": "object"
-          }
-        },
-        "domainsToHarvest": {
-          "title": "Domains to Inspect & Harvest",
-          "type": "array",
-          "description": "Domains or company URLs for MX/SPF/DMARC audit and public contact-page email discovery.",
-          "maxItems": 5000,
-          "default": [],
-          "example": [
-            "stripe.com",
-            "figma.com"
-          ],
-          "items": {
-            "title": "Domains to Inspect & Harvest",
-            "description": "Domains or company URLs for MX/SPF/DMARC audit and public contact-page email discovery.",
-            "type": "string"
           }
         },
         "mode": {
           "title": "Execution Mode",
           "type": "string",
-          "description": "auto runs every supplied target type. verify, leads and domain restrict the run to one target type.\nExample values: \"auto\"",
+          "description": "Auto runs every supplied target type. Verify checks published role addresses only; domain inspects company websites only.\nExample values: \"auto\"",
           "enum": [
             "auto",
             "verify",
-            "leads",
             "domain"
           ],
           "enumTitles": [
             "Auto (Run all supplied targets)",
-            "Verify Emails Only",
-            "Find & Verify Leads Only",
-            "Inspect & Harvest Domains Only"
+            "Check Role Emails Only",
+            "Inspect Company Domains Only"
           ],
           "default": "auto",
           "examples": [
@@ -11246,39 +11223,24 @@ export default [
           ]
         },
         "crawlPublicPages": {
-          "title": "Harvest Public Contact Pages",
+          "title": "Collect Public Contact Pages",
           "type": "boolean",
-          "description": "For domain audits, inspect public contact, legal and privacy pages and check up to 3 discovered contacts per domain.\nExample values: true",
+          "description": "Inspect public home, contact, about and policy pages with bounded streaming. Disable only for a DNS-only domain audit, which does not qualify for a contact charge by itself.\nExample values: true",
           "default": true,
           "examples": [
             true
           ]
         },
-        "maxPatternsPerLead": {
-          "title": "Max Patterns Per Lead",
-          "type": "integer",
-          "description": "Maximum ranked email permutations tested per lead before stopping (1-20).\nExample values: 8",
-          "default": 8,
-          "minimum": 1,
-          "maximum": 20,
-          "examples": [
-            8
-          ]
-        },
         "smtpMode": {
-          "title": "SMTP Probe Mode",
+          "title": "Email Check Depth",
           "type": "string",
-          "description": "auto checks syntax, disposable domains and MX/SPF/DMARC and ends there (status mx_valid_smtp_unchecked); it adds an SMTP mailbox check only when you pass your own smtpRelayUrl in raw JSON. mx_only never runs SMTP. relay needs smtpRelayUrl. direct needs outbound port 25, which Apify Cloud blocks, so on Apify it ends at once with a smtp_route_unavailable row.\nExample values: \"auto\"",
+          "description": "Both choices check syntax and MX/SPF/DMARC without using any Studio 001 relay environment. Auto may use a caller-supplied raw relay; mx_only never runs a mailbox-level check.\nExample values: \"auto\"",
           "enum": [
             "auto",
-            "direct",
-            "relay",
             "mx_only"
           ],
           "enumTitles": [
-            "Auto (Recommended)",
-            "Direct TCP port 25 (blocked on Apify Cloud)",
-            "Your own HTTP relay (needs smtpRelayUrl)",
+            "Auto",
             "MX / DNS only"
           ],
           "default": "auto",
@@ -11420,6 +11382,30 @@ export default [
                             "null"
                           ]
                         },
+                        "businessEmails": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "harvestedEmails": {
+                          "type": "array",
+                          "items": {
+                            "type": "object"
+                          }
+                        },
+                        "phones": {
+                          "type": "array",
+                          "items": {
+                            "type": "object"
+                          }
+                        },
+                        "socialLinks": {
+                          "type": "array",
+                          "items": {
+                            "type": "object"
+                          }
+                        },
                         "verificationStatus": {
                           "type": [
                             "string",
@@ -11449,6 +11435,12 @@ export default [
                             "boolean",
                             "null"
                           ]
+                        },
+                        "mxHosts": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
                         },
                         "hasSpf": {
                           "type": [
@@ -23092,7 +23084,7 @@ export default [
         "proxyConfiguration": {
           "title": "Proxy Configuration",
           "type": "object",
-          "description": "Apify Proxy configuration. Apify UNBLOCKER is enabled by default for reliable zero-browser Coupang access (any conflicting country flags are automatically stripped at runtime).\nExample values: {\"useApifyProxy\":true,\"apifyProxyGroups\":[\"UNBLOCKER\"]}",
+          "description": "Apify Proxy configuration. Apify UNBLOCKER is enabled by default for Coupang pages (any conflicting country flags are automatically stripped at runtime).\nExample values: {\"useApifyProxy\":true,\"apifyProxyGroups\":[\"UNBLOCKER\"]}",
           "default": {
             "useApifyProxy": true,
             "apifyProxyGroups": [
@@ -23812,7 +23804,7 @@ export default [
         "proxyConfiguration": {
           "title": "Proxy Configuration",
           "type": "object",
-          "description": "Apify Proxy settings. Keep Apify UNBLOCKER enabled on Apify Cloud for Akamai-safe product detail extraction. Conflicting country flags are auto-stripped at runtime.\nExample values: {\"useApifyProxy\":true,\"apifyProxyGroups\":[\"UNBLOCKER\"]}",
+          "description": "Apify Proxy settings. Keep Apify UNBLOCKER enabled on Apify Cloud for product detail requests. Conflicting country flags are auto-stripped at runtime.\nExample values: {\"useApifyProxy\":true,\"apifyProxyGroups\":[\"UNBLOCKER\"]}",
           "default": {
             "useApifyProxy": true,
             "apifyProxyGroups": [
@@ -24552,7 +24544,7 @@ export default [
         "orderBy": {
           "title": "Review Sort Order (리뷰 정렬)",
           "type": "string",
-          "description": "Order in which reviews are returned. With a per-product limit, the order decides which reviews you get. With a date window the Actor reads the window newest first, stops at its edge, and then sorts the reviews inside it into this order.\nExample values: \"created_at:desc\"",
+          "description": "Order in which reviews are returned. With a per-product limit, the order decides which reviews you get. With a date window the Actor reads the window newest first, stops at its edge, and then sorts the reviews inside it into this order. With previousDatasetId, new reviews come oldest first (the ones right after what you have), so a run that stops early still leaves a clean place for the next one.\nExample values: \"created_at:desc\"",
           "enum": [
             "created_at:desc",
             "created_at:asc",
@@ -24646,7 +24638,7 @@ export default [
         "includeRatingDistribution": {
           "title": "Include 1-5 Star Rating Distribution (별점 분포 포함)",
           "type": "boolean",
-          "description": "Adds the product's 1-5 star counts, total and average rating to every row (one request per product).\nExample values: true",
+          "description": "Adds the product's 1-5 star counts, total and average rating to its review rows (one request per product with reviews). Quiet days of a date window or previousDatasetId run skip it, and it is left out when the run is close to its time limit.\nExample values: true",
           "default": true,
           "examples": [
             true
@@ -24679,7 +24671,7 @@ export default [
         "previousDatasetId": {
           "title": "Previous Run Dataset (skip reviews you already have)",
           "type": "string",
-          "description": "Optional dataset of an earlier run of this Actor (up to 100,000 rows). Reviews already in it are skipped and not billed; with newest first, a product stops at its first review you already have. Quiet-day rows carry that review ID forward, so each run's dataset can feed the next. Use the same filters as that run.",
+          "description": "Optional dataset of an earlier run of this Actor (up to 100,000 rows). Reviews already in it are skipped and not billed. Each product is read down to its first review you already have; new reviews come oldest first, and when more arrived than maxReviewsPerProduct the next run continues from there. Every run's dataset keeps each product's place (up to 2,000 products), so each run's dataset can feed the next. Use the same filters as that run.",
           "resourceType": "dataset",
           "nullable": true
         },
@@ -25037,6 +25029,15 @@ export default [
                           ]
                         },
                         "carriedReviewIds": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "carriedProductIds": {
                           "type": [
                             "array",
                             "null"

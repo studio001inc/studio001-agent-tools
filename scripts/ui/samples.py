@@ -9,7 +9,6 @@ from catalog import ACTORS, CONTACT, GROUPS, NAMESPACE, PAGES_URL, REPO_URL, STO
 
 CLIENTS_REPO = "https://github.com/studio001inc/studio001-apify-clients"
 N8N_TEMPLATES_URL = f"{CLIENTS_REPO}/tree/main/n8n"
-N8N_EMAIL_TEMPLATE_URL = f"{CLIENTS_REPO}/blob/main/n8n/b2b_email_verify_crm_hygiene.json"
 GLAMA_CONNECTOR_URL = "https://glama.ai/mcp/connectors/io.github.studio001inc/studio001-agent-tools"
 GLAMA_SERVER_URL = "https://glama.ai/mcp/servers/studio001inc/studio001-agent-tools"
 GLAMA_BADGE_URL = f"{GLAMA_CONNECTOR_URL}/badges/score.svg"
@@ -31,8 +30,8 @@ GROUP_SHORT_LABELS = {
 # Verified minimal valid input payloads sourced from each Actor's inputSchema / actors_manifest.json smokeInput.
 SAMPLE_INPUTS = {
     "b2b-email-finder-smtp-mx-verifier": {
-        "emailsToVerify": ["founder@stripe.com"],
-        "smtpMode": "auto",
+        "domainsToHarvest": ["stripe.com"],
+        "crawlPublicPages": True,
     },
     "website-tech-stack-whois-profiler": {
         "domains": ["apify.com", "stripe.com"],

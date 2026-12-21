@@ -528,7 +528,7 @@ def render_llms(data):
     by = {r["slug"]: r for r in data["rows"]}
     out = ["# Studio 001 agent tools", "",
            "> One MCP server URL that pins all Studio 001 pay-per-event Apify Actors (TikTok Shop, Google Ads "
-           "Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, YouTube and Instagram "
+           "Transparency, Similarweb, AI-search visibility, website business contacts, ATS jobs, YouTube and Instagram "
            "transcripts, Korean e-commerce, Google Hotels). Needs an Apify API token sent as `Authorization: Bearer <token>`.",
            "", f"MCP URL (streamable HTTP): {mcp_url()}", "",
            f"Lean MCP URL (no Store search, docs or tasks): {mcp_url(lean=True)}", "",

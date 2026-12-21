@@ -18,13 +18,13 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "studio001-apify"
 URL = mcp_url()
 LEAN_URL = mcp_url(lean=True)
-VERSION = "2.0.14"
+VERSION = "2.0.15"
 ASSETS_BASE = PAGES_URL.rstrip("/") + "/assets"
 PUBLIC_CONTACT = "hello@studio001.co.kr"
 REGISTRY_NAME = "dev.studio001/agent-tools"
 DESC = (f"{len(ACTORS)} pay-per-event Studio 001 Apify Actors in one MCP server: TikTok Shop, Shopify App Store, "
         "Google Hotels & Flights, Zillow, Trustpilot reviews, website tech stack/WHOIS, Substack RAG, "
-        "Google Ads Transparency, Similarweb, AI-search visibility, B2B email verification, ATS jobs, "
+        "Google Ads Transparency, Similarweb, AI-search visibility, website business contacts, ATS jobs, "
         "YouTube/Instagram transcripts, Korean e-commerce. Needs an Apify API token.")
 
 

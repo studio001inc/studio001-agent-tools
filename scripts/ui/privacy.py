@@ -4,8 +4,8 @@ from ui.chrome import render_footer, render_head_meta, render_site_header
 from ui.js_app import THEME_JS
 from ui.samples import esc
 
-EFFECTIVE_ISO = "2026-12-18"
-EFFECTIVE_TEXT = "December 18, 2026"
+EFFECTIVE_ISO = "2026-12-21"
+EFFECTIVE_TEXT = "December 21, 2026"
 OPEN_ENDPOINTS = [
     "agent-tools",
     "shopify-app-store-mcp",
@@ -127,11 +127,13 @@ def render_privacy_html():
             f"you make available to it, rather than your whole account ({_a(APIFY_ACTOR_TERMS, 'Apify Actor terms')}).",
             "Our Actors use your input to collect the data you asked for from the websites and services each "
             "Actor is built for.",
-            "The email verification Actor (<code>b2b-email-finder-smtp-mx-verifier</code>) checks each address's "
-            "syntax and its domain's DNS records (MX, SPF, DMARC). It looks up the domain, not the full address, "
-            "through Cloudflare's public DNS resolver, or Google Public DNS if that request fails. It does not ask "
-            "mail servers whether a mailbox exists, and we run no relay server for it. If you give it the address "
-            "of your own SMTP relay, it sends each address to that relay.",
+            "The website business contacts Actor (<code>b2b-email-finder-smtp-mx-verifier</code>) inspects company "
+            "domains and published organizational role addresses that you supply or that it finds on public company "
+            "pages. It returns role mailboxes, official company telephone links and official social profiles; personal "
+            "addresses, free webmail, personal mobile numbers and name-based guesses are excluded. It checks address "
+            "syntax and domain DNS records (MX, SPF, DMARC), looking up only the domain through Cloudflare's public "
+            "DNS resolver, or Google Public DNS if that request fails. We run no relay server for it. Mailbox-level "
+            "checks run only through a caller-supplied SMTP relay; MX-only mode does not contact mail servers.",
             "The AI search visibility Actor (<code>ai-search-aeo-brand-monitor</code>) sends your queries to the "
             "search and AI answer services you choose, with Google as the default. For Perplexity, it can use "
             "OpenRouter with our API key when you do not provide your own key "
@@ -154,7 +156,7 @@ def render_privacy_html():
         "<b>Apify</b> runs the Actors, stores your runs in your Apify account, and handles billing "
         f"({_a(APIFY_PRIVACY, 'Apify privacy policy')}).",
         f"<b>Glama</b> serves the score badge in the footer ({_a(GLAMA_PRIVACY, 'Glama privacy policy')}).",
-        f"The DNS diagnostic and the email verification Actor use {_a(CLOUDFLARE_DNS_PRIVACY, 'Cloudflare public DNS')} "
+        f"The DNS diagnostic and the website business contacts Actor use {_a(CLOUDFLARE_DNS_PRIVACY, 'Cloudflare public DNS')} "
         f"and {_a(GOOGLE_DNS_PRIVACY, 'Google Public DNS')}. The diagnostic also uses {_a(RDAP_ORG, 'rdap.org')}.",
     ]))
 

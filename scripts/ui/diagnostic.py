@@ -3,7 +3,7 @@ from catalog import PAGES_URL, store_url
 from ui.chrome import render_footer, render_head_meta, render_site_header
 from ui.js_diag import STACK_RULE_COUNT
 from ui.mcp_builder import render_mcp_builder
-from ui.samples import GLAMA_CONNECTOR_URL, N8N_EMAIL_TEMPLATE_URL, N8N_TEMPLATES_URL, esc, live_price_snippet
+from ui.samples import GLAMA_CONNECTOR_URL, N8N_TEMPLATES_URL, esc, live_price_snippet
 
 
 def render_diagnostic_hero(data):
@@ -22,6 +22,7 @@ def render_diagnostic_hero(data):
 
 def render_diagnostic_section(data, standalone=False):
     tech_price = live_price_snippet(data, "website-tech-stack-whois-profiler", "$2.00", "$3.00")
+    contact_price = live_price_snippet(data, "b2b-email-finder-smtp-mx-verifier", "$0.90", "$1.50")
     section_cls = "page-section" if not standalone else "diag-standalone-sec"
     standalone_link = (
         '<a class="btn btn-sm" href="./diagnostic.html">Open Standalone Page</a>'
@@ -105,17 +106,16 @@ def render_diagnostic_section(data, standalone=False):
 
       <div class="diag-cta">
         <h3>Need checks a browser cannot execute?</h3>
-        <p>Browser DoH cannot read CORS-blocked HTTP headers or <code>llms.txt</code>, inspect TLS certificates, chain a scraped lead list, or batch 10,000 domains. Run our pay-per-event Actors ($0 on errors):</p>
+        <p>Browser DoH cannot read CORS-blocked HTTP headers or <code>llms.txt</code>, inspect TLS certificates, chain a scraped lead list, or batch 5,000 domains. Run our pay-per-event Actors ($0 on errors):</p>
         <div class="diag-cta-grid">
           <div class="diag-cta-item">
             <div>
               <div class="diag-cta-slug">studio001/b2b-email-finder-smtp-mx-verifier</div>
-              <div class="diag-cta-price">$0 for results without an SMTP check</div>
-              <div class="diag-cta-desc">Bulk syntax, disposable-domain and MX/SPF/DMARC checks, public contact harvesting and likeliest-pattern suggestions. No SMTP mailbox check.</div>
+              <div class="diag-cta-price">{esc(contact_price)} &middot; $0 start fee</div>
+              <div class="diag-cta-desc">Organizational role emails, official company phones and social links with MX/SPF/DMARC evidence. One <code>business-contact-site</code> charge per qualifying domain; personal-only, empty and failed domains cost $0.</div>
             </div>
             <div class="diag-cta-links">
               <a class="btn btn-primary btn-sm" href="{esc(store_url('b2b-email-finder-smtp-mx-verifier'))}">Apify Store</a>
-              <a class="btn btn-sm" href="{esc(N8N_EMAIL_TEMPLATE_URL)}">n8n Workflow</a>
             </div>
           </div>
           <div class="diag-cta-item">

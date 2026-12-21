@@ -783,7 +783,7 @@ table.cmp-table{
 <header class="policy-head">
 <h1 id="policy-title">Privacy Policy</h1>
 <p class="policy-lead">How Studio 001 handles data on this website, on our open MCP endpoints, and in our Apify Actors.</p>
-<p class="policy-date">Effective <time datetime="2026-12-18">December 18, 2026</time></p>
+<p class="policy-date">Effective <time datetime="2026-12-21">December 21, 2026</time></p>
 </header>
 <section class="policy-summary" aria-labelledby="summary-h">
 <h2 id="summary-h">In short</h2>
@@ -843,7 +843,7 @@ table.cmp-table{
 <li>Apify runs our Actors and bills you for them. A run happens in your own Apify account. Its input, results, and log are stored there under Apify's terms and <a href="https://docs.apify.com/legal/privacy-policy">privacy policy</a>.</li>
 <li>Every Studio 001 Actor offered through these endpoints uses Apify's limited permissions. Apify's Actor terms describe this as access to the Actor's own storage, the data it generates, and resources you make available to it, rather than your whole account (<a href="https://docs.apify.com/legal/actor-terms-and-conditions">Apify Actor terms</a>).</li>
 <li>Our Actors use your input to collect the data you asked for from the websites and services each Actor is built for.</li>
-<li>The email verification Actor (<code>b2b-email-finder-smtp-mx-verifier</code>) checks each address's syntax and its domain's DNS records (MX, SPF, DMARC). It looks up the domain, not the full address, through Cloudflare's public DNS resolver, or Google Public DNS if that request fails. It does not ask mail servers whether a mailbox exists, and we run no relay server for it. If you give it the address of your own SMTP relay, it sends each address to that relay.</li>
+<li>The website business contacts Actor (<code>b2b-email-finder-smtp-mx-verifier</code>) inspects company domains and published organizational role addresses that you supply or that it finds on public company pages. It returns role mailboxes, official company telephone links and official social profiles; personal addresses, free webmail, personal mobile numbers and name-based guesses are excluded. It checks address syntax and domain DNS records (MX, SPF, DMARC), looking up only the domain through Cloudflare's public DNS resolver, or Google Public DNS if that request fails. We run no relay server for it. Mailbox-level checks run only through a caller-supplied SMTP relay; MX-only mode does not contact mail servers.</li>
 <li>The AI search visibility Actor (<code>ai-search-aeo-brand-monitor</code>) sends your queries to the search and AI answer services you choose, with Google as the default. For Perplexity, it can use OpenRouter with our API key when you do not provide your own key (<a href="https://openrouter.ai/privacy">OpenRouter privacy policy</a>).</li>
 <li>If you give an Actor your own API key for another service, the Actor sends that service the data it needs for the job, using your key.</li>
 </ul>
@@ -856,7 +856,7 @@ table.cmp-table{
 <li><b>GitHub</b> hosts the website on GitHub Pages (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>).</li>
 <li><b>Apify</b> runs the Actors, stores your runs in your Apify account, and handles billing (<a href="https://docs.apify.com/legal/privacy-policy">Apify privacy policy</a>).</li>
 <li><b>Glama</b> serves the score badge in the footer (<a href="https://glama.ai/policies/privacy-policy">Glama privacy policy</a>).</li>
-<li>The DNS diagnostic and the email verification Actor use <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare public DNS</a> and <a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS</a>. The diagnostic also uses <a href="https://about.rdap.org/">rdap.org</a>.</li>
+<li>The DNS diagnostic and the website business contacts Actor use <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare public DNS</a> and <a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS</a>. The diagnostic also uses <a href="https://about.rdap.org/">rdap.org</a>.</li>
 </ul>
 </section>
 <section class="policy-section" id="contact" aria-labelledby="contact-h">

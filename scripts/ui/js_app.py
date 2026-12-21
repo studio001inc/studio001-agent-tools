@@ -536,13 +536,13 @@ APP_JS_TAIL = r"""
     sendToBuilderBtn.addEventListener("click", function () {
       if (!lastDiagTarget) return;
       if (lastDiagTarget.mode === "email") {
-        customSamples["b2b-email-finder-smtp-mx-verifier"] = { emailsToVerify: [lastDiagTarget.email], smtpMode: "auto" };
+        customSamples["b2b-email-finder-smtp-mx-verifier"] = { domainsToHarvest: [lastDiagTarget.domain], crawlPublicPages: true };
         customSamples["website-tech-stack-whois-profiler"] = { domains: [lastDiagTarget.domain], includeDns: true, includeRdap: true };
         selected.add("b2b-email-finder-smtp-mx-verifier");
         primarySlug = "b2b-email-finder-smtp-mx-verifier";
       } else {
         customSamples["website-tech-stack-whois-profiler"] = { domains: [lastDiagTarget.domain], includeDns: true, includeRdap: true };
-        customSamples["b2b-email-finder-smtp-mx-verifier"] = { domainsToHarvest: [lastDiagTarget.domain], smtpMode: "auto" };
+        customSamples["b2b-email-finder-smtp-mx-verifier"] = { domainsToHarvest: [lastDiagTarget.domain], crawlPublicPages: true };
         selected.add("website-tech-stack-whois-profiler");
         primarySlug = "website-tech-stack-whois-profiler";
       }

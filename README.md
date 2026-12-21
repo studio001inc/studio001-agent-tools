@@ -4,7 +4,7 @@
 [![Studio 001 Apify Agent Tools — Serverdex Report Card A](https://serverdex.io/server/io-github-studio001inc-studio001-agent-tools/report-badge.svg)](https://serverdex.io/server/io-github-studio001inc-studio001-agent-tools?utm_source=report-badge)
 
 One MCP server URL that pins all 40 commercial Studio 001 pure-RUN Actors on Apify into a single tool list, so an AI agent
-can call them directly without browsing a store. Covers Korea commerce & local search (Coupang Search & Detail, Olive Young Products & Reviews, Musinsa Rankings & Fit Reviews, Naver Place Search/Reviews & Blog/Cafe, Saramin/Wanted Jobs) and global high-demand commercial workflows (Instagram Reels Transcripts & 3s Hooks, Bulk B2B Email Finder/Verifier, TikTok Shop US Products/Best Sellers/Storefronts, Google Hotels/Flights/Ads/Trends/Patents, Shopify Stores & App Store, Trustpilot, Zillow, Booking.com, YouTube Transcripts & Channels, Similarweb, AI Search AEO, ATS Jobs, App Store & Google Play Reviews, Substack RAG, and Website Tech Stack/llms.txt Audits).
+can call them directly without browsing a store. Covers Korea commerce & local search (Coupang Search & Detail, Olive Young Products & Reviews, Musinsa Rankings & Fit Reviews, Naver Place Search/Reviews & Blog/Cafe, Saramin/Wanted Jobs) and global high-demand commercial workflows (Instagram Reels Transcripts & 3s Hooks, Website Business Contacts, TikTok Shop US Products/Best Sellers/Storefronts, Google Hotels/Flights/Ads/Trends/Patents, Shopify Stores & App Store, Trustpilot, Zillow, Booking.com, YouTube Transcripts & Channels, Similarweb, AI Search AEO, ATS Jobs, App Store & Google Play Reviews, Substack RAG, and Website Tech Stack/llms.txt Audits).
 
 Every Actor is pay-per-event on Apify: you pay per delivered item at the price shown on its Store page,
 and you can cap any run with `maxTotalChargeUsd`. Listings, input fields and current prices live at
@@ -104,7 +104,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
-| [`studio001/b2b-email-finder-smtp-mx-verifier`](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier?fpr=fp2m8h) | Check emails by syntax, disposable domain and MX/SPF/DMARC, chaining any Apify dataset. No SMTP mailbox check; unchecked results are not charged. | $0.75 Free / $0.49 Gold per 1K (event: Verified deliverable email) | Live |
+| [`studio001/b2b-email-finder-smtp-mx-verifier`](https://apify.com/studio001/b2b-email-finder-smtp-mx-verifier?fpr=fp2m8h) | Collect organizational role emails, official company phones and social links from domains or chained datasets. Personal emails, free webmail, personal mobiles and name guesses are excluded; empty, personal-only and failed domains cost $0. | $1.50 Free / $0.90 Gold per 1K (event: Company domain with business contacts) | Live |
 | [`studio001/ats-jobs-direct-api`](https://apify.com/studio001/ats-jobs-direct-api?fpr=fp2m8h) | Pull open jobs straight from Greenhouse, Lever and Ashby job boards as hiring signals. | $2.00 Free / $1.20 Gold per 1K (event: ATS job posting extracted) | Live |
 | [`studio001/website-tech-stack-whois-profiler`](https://apify.com/studio001/website-tech-stack-whois-profiler?fpr=fp2m8h) | Detect 50+ website technologies, email provider (MX/SPF/DMARC), IANA RDAP domain age, TLS cert and llms.txt AI readiness. | $3.00 Free / $2.00 Gold per 1K (event: Website domain profiled) | Live |
 | [`studio001/enterprise-ats-workday-smartrecruiters-api`](https://apify.com/studio001/enterprise-ats-workday-smartrecruiters-api?fpr=fp2m8h) | Extract Fortune 500 open jobs directly from Workday CXS, SmartRecruiters and Workable JSON career portals. | $2.00 Free / $1.20 Gold per 1K (event: Enterprise ATS job posting extracted) | Live |
@@ -134,7 +134,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/google-flights-scraper`](https://apify.com/studio001/google-flights-scraper?fpr=fp2m8h) | Extract real-time Google Flights fares, airlines, flight numbers, stops, layovers, durations, CO2 emissions & booking tokens at $0 proxy cost. | $0.99 Free / $0.70 Gold per 1K (event: Google Flights itinerary scraped) | Live |
 | [`studio001/booking-reviews-scraper`](https://apify.com/studio001/booking-reviews-scraper?fpr=fp2m8h) | Extract verified Booking.com hotel reviews with pros/cons text, 1-10 guest scores, room type, stay dates & hotel replies (zero add-ons). | $1.40 Free / $0.95 Gold per 1K (event: Booking.com review extracted) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-19T15:46:26Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-21T06:35:35Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Glama MCP Directory
