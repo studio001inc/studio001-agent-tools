@@ -14754,13 +14754,13 @@ export default [
         "includeAllOtaOffers": {
           "title": "Include Multi-OTA Price Breakdown & Parity Metrics",
           "type": "boolean",
-          "description": "When true, fetches per-hotel OTA rate matrices (Booking.com, Expedia, Agoda, Hotels.com, Trip.com, Official Site) and computes rateParityStatus, parityGapAmount, parityGapPct, and freeCancellationAvailable.",
+          "description": "When true, fetches per-hotel OTA rate matrices (Booking.com, Expedia, Agoda, Hotels.com, Trip.com, Official Site) and computes rateParityStatus, parityGapAmount, parityGapPct, and freeCancellationAvailable (true, false, or null when Google does not say).",
           "default": false
         },
         "freeCancellationOnly": {
           "title": "Free Cancellation Offers Only",
           "type": "boolean",
-          "description": "When true (with includeAllOtaOffers enabled or watched-hotel re-checks), returns only hotels offering at least one free-cancellation OTA rate.",
+          "description": "Keeps only hotels where Google shows at least one free-cancellation rate. Requires includeAllOtaOffers: true, or a watched-hotel re-check. Hotels whose rates carry no cancellation mark are left out, because Google does not say either way.",
           "default": false
         },
         "maxOtaEntitiesPerQuery": {
@@ -24599,7 +24599,7 @@ export default [
         "targets": {
           "title": "Targets (Product IDs, URLs, Keywords, or 'bestsellers')",
           "type": "array",
-          "description": "Mixed list of Olive Young review targets: Global product IDs ('GA240824996'), Olive Young Global URLs ('https://global.oliveyoung.com/product/detail?prdtNo=GA240824996'), English search keywords ('sunscreen', 'mediheal') searched on Olive Young Global, or 'bestsellers' / 'top' for the current Global best sellers. Up to 200 targets a run. Overlapping reviews across targets are deduplicated before billing.\n\n[Description truncated]\nExample values: [\"GA240824996\",\"sunscreen\"]",
+          "description": "Olive Young Global product IDs ('GA240824996'), Global product URLs ('https://global.oliveyoung.com/product/detail?prdtNo=GA240824996'), English search keywords ('sunscreen', 'mediheal'), or 'bestsellers' / 'top' for the current Global best sellers. Up to 200 a run; a review that several targets show is returned and billed once. When you set inputDatasetId, the two sample targets (GA240824996, sunscreen) are ignored.\nExample values: [\"GA240824996\",\"sunscreen\"]",
           "items": {
             "type": "string"
           },
@@ -24665,7 +24665,7 @@ export default [
         "reviewsNewerThan": {
           "title": "Only Reviews Newer Than (기간)",
           "type": "string",
-          "description": "Keep only reviews written on or after this point: a date like 2026-12-01 (midnight Korea time), or a period counted back from the run start: 24h, 7d, 2w, 1m (30 days). The window is read newest first and stops at its edge. Empty keeps all dates.",
+          "description": "Keep only reviews written on or after this point: a date like 2026-12-01 (midnight Korea time), or a period counted back from the run start: 24h, 7d, 2w, 1m (30 days). The window is read newest first and stops at its edge. Empty keeps all dates. Olive Young shows Korean reviews on its Global site in batches, often one to two days after they were written, so 24h can return little; for a daily feed use previousDatasetId.",
           "example": "7d"
         },
         "starRatings": {
@@ -24726,7 +24726,7 @@ export default [
         "maxProductsPerKeyword": {
           "title": "Max Products Per Keyword / Bestsellers (키워드당 최대 상품 수)",
           "type": "integer",
-          "description": "Maximum products to read for each keyword or 'bestsellers' target (1 to 10).\nExample values: 2",
+          "description": "Products to return reviews for per keyword or 'bestsellers' (1 to 10), best match first. Products without a matching review of any age do not count.\nExample values: 2",
           "minimum": 1,
           "maximum": 10,
           "default": 2,
@@ -24771,14 +24771,14 @@ export default [
         "previousDatasetId": {
           "title": "Previous Run Dataset (skip reviews you already have)",
           "type": "string",
-          "description": "Optional dataset of an earlier run of this Actor (up to 100,000 rows). Reviews already in it are skipped and not billed. Each product continues right after the last review you have, oldest first, and when more arrived than maxReviewsPerProduct the next run goes on from there. Every run's dataset keeps each product's place (up to 2,000 products), so each run's dataset can feed the next. Use the same filters as that run.",
+          "description": "Dataset of this Actor's last run (up to 100,000 rows): its reviews are not returned or billed again. Each product goes on after the last review you have, oldest first; its last five days are read again for reviews published late, and what your limits leave out comes with the next run. Use the same filters and leave reviewsNewerThan empty. Reviews older than a first run that was cut short are not fetched later.",
           "resourceType": "dataset",
           "nullable": true
         },
         "maxTotalChargeUsd": {
           "title": "Max Total Charge (USD)",
           "type": "number",
-          "description": "Optional spend cap in USD for this run (0 or empty means no cap). The run stops collecting at the cap and returns a $0 row saying so.",
+          "description": "Optional spend cap in USD for this run (0 or empty means no cap). The run returns reviews until the cap is reached and adds a $0 row saying so.",
           "minimum": 0,
           "unit": "USD",
           "example": 1
@@ -24786,7 +24786,7 @@ export default [
         "proxyConfiguration": {
           "title": "Proxy Configuration (optional)",
           "type": "object",
-          "description": "Leave off. The Actor connects directly first and, on Apify, retries blocked products once through an Apify residential proxy in South Korea. Set your own proxy only if you need to.\nExample values: {\"useApifyProxy\":false}",
+          "description": "Leave off. The Actor connects directly first and, on Apify, retries blocked products through an Apify residential proxy in South Korea. Set your own proxy only if you need to.\nExample values: {\"useApifyProxy\":false}",
           "default": {
             "useApifyProxy": false
           },
@@ -25137,23 +25137,11 @@ export default [
                             "null"
                           ]
                         },
-                        "carriedReviewIds": {
+                        "chainState": {
                           "type": [
-                            "array",
+                            "string",
                             "null"
-                          ],
-                          "items": {
-                            "type": "string"
-                          }
-                        },
-                        "carriedProductIds": {
-                          "type": [
-                            "array",
-                            "null"
-                          ],
-                          "items": {
-                            "type": "string"
-                          }
+                          ]
                         }
                       }
                     }
