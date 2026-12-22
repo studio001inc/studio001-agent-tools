@@ -4914,7 +4914,7 @@ export default [
         "categories": {
           "title": "US Categories (IDs, Slugs, URLs, or 'all')",
           "type": "array",
-          "description": "TikTok Shop US category IDs (e.g. '601450'), L1 slugs ('womenswear-underwear', 'home-supplies', 'beauty-personal-care'), full /us/c/... URLs, ['all'] (all 28 L1 categories), or curated presets: 'ai-ugc-safe' / 'fashion-home' (Womenswear, Fashion Accessories, Shoes, Luggage & Bags, Home Supplies, Kitchenware), 'fashion' (5 apparel/accessories verticals), and 'home' (Home Supplies, Kitchenware, Textiles, Furniture).\nExample values: [\"601450\"]",
+          "description": "A category page is a sample of about 15 to 19 products that TikTok picks per visitor and changes within minutes, ranked here by sold_count; for previousDatasetId chains use queries. Accepts category IDs (e.g. '601450'), L1 slugs ('womenswear-underwear', 'beauty-personal-care'), full /us/c/...\n\n[Description truncated]\nExample values: [\"601450\"]",
           "items": {
             "type": "string"
           },
@@ -5050,7 +5050,7 @@ export default [
         "previousDatasetId": {
           "title": "Previous Snapshot Dataset ID (Velocity & Rank Diff)",
           "type": "string",
-          "description": "Optional prior run dataset ID (up to 25,000 products). Grants READ access automatically and populates rank_delta, sold_delta, estimated_gmv_delta_usd, price_delta_pct, is_new_entrant, change_type, and alert_reasons. For a daily chain pass the last run's dataset unchanged: an onlyMovers or onlyNewEntrants run keeps every product it compared in a $0 first row (BASELINE_KEPT).",
+          "description": "Optional prior run dataset ID (up to 25,000 products). Grants READ access automatically and populates rank_delta, sold_delta, estimated_gmv_delta_usd, price_delta_pct, is_new_entrant, change_type, and alert_reasons. For a daily chain pass the last run's dataset unchanged: an onlyMovers or onlyNewEntrants run keeps every product it compared in a $0 first row (BASELINE_KEPT). Chain keyword queries: a category returns a different sample every run, so most of it comes back as new and is billed.",
           "resourceType": "dataset",
           "nullable": true
         },
@@ -23920,7 +23920,7 @@ export default [
         "previousDatasetId": {
           "title": "Previous Snapshot Dataset ID (직전 비교 데이터셋 ID)",
           "type": "string",
-          "description": "Optional Apify Dataset ID from a prior run (up to 10,000 rows). Matches by exact (productId, itemId, vendorItemId) and adds changeType, priceChangeAmount, priceChangePct, isPriceDrop, sellerChanged, rocketTypeChanged, and stockStatusChanged.",
+          "description": "Optional Apify Dataset ID from a prior run (up to 10,000 rows). Matches by exact (productId, itemId, vendorItemId) and adds changeType, priceChangeAmount, priceChangePct, isPriceDrop, sellerChanged, rocketTypeChanged, and stockStatusChanged. For a daily chain pass the last run's dataset unchanged: with onlyChanges it starts with a $0 baseline_kept row that keeps every SKU compared.",
           "resourceType": "dataset",
           "nullable": true,
           "example": "x9y8z7w6v5u4t3s2r"
@@ -24406,6 +24406,18 @@ export default [
                         "unchangedSkipped": {
                           "type": [
                             "integer",
+                            "null"
+                          ]
+                        },
+                        "chainState": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "message": {
+                          "type": [
+                            "string",
                             "null"
                           ]
                         },
