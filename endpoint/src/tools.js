@@ -1280,7 +1280,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -2365,7 +2365,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -2406,7 +2406,7 @@ export default [
   {
     "name": "search-apify-docs",
     "title": "Search Apify docs",
-    "description": "Search Apify and Crawlee documentation using full-text search.\nDo not also search the Apify Store unless the user asks to find Actors.\n\nYou must explicitly select which documentation source to search using the docSource parameter:\n\n• docSource=\"apify\" - Apify:\n  Apify Platform documentation including: Platform features, SDKs (JS, Python), CLI, REST API, Academy (web scraping fundamentals), Actor development and deployment\n\n• docSource=\"crawlee-js\" - Crawlee (JavaScript):\n  Crawlee is a web scraping library for JavaScript. It handles blocking, crawling, proxies, and browsers for you.\n\n• docSource=\"crawlee-py\" - Crawlee (Python):\n  Crawlee is a web scraping library for Python. It handles blocking, crawling, proxies, and browsers for you.\n\nThe results will include the URL of the documentation page (which may include an anchor),\nand a limited piece of content that matches the search query.\n\nFetch the full content of the document using the fetch-apify-docs tool by providing the URL.\n\nWhen results contain both platform documentation (`docs.apify.com/platform`) and Academy content (`docs.apify.com/academy`) on the same topic, prefer the platform documentation.",
+    "description": "Search Apify and Crawlee documentation using full-text search.\nUse this when the user asks how something on Apify or in Crawlee works or how to do it: building, deploying, and publishing Actors, input schema, SDKs, CLI, REST API, storages, webhooks, schedules, integrations, account, billing, and limits. The documentation is updated often, so an answer from memory, even with an offer to check the documentation afterwards, is often out of date.\nDo not also search the Apify Store unless the user asks to find Actors.\n\nYou must explicitly select which documentation source to search using the docSource parameter:\n\n• docSource=\"apify\" - Apify:\n  Apify Platform documentation including: Platform features, SDKs (JS, Python), CLI, REST API, Academy (web scraping fundamentals), Actor development and deployment\n\n• docSource=\"crawlee-js\" - Crawlee (JavaScript):\n  Crawlee is a web scraping library for JavaScript. It manages crawling, browsers, and request queues.\n\n• docSource=\"crawlee-py\" - Crawlee (Python):\n  Crawlee is a web scraping library for Python. It manages crawling, browsers, and request queues.\n\nThe results will include the URL of the documentation page (which may include an anchor),\nand a limited piece of content that matches the search query.\n\nFetch the full content of the document using the fetch-apify-docs tool by providing the URL.\n\nWhen results contain both platform documentation (`docs.apify.com/platform`) and Academy content (`docs.apify.com/academy`) on the same topic, prefer the platform documentation.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -2486,7 +2486,7 @@ export default [
   {
     "name": "fetch-apify-docs",
     "title": "Fetch Apify docs",
-    "description": "Fetch the full content of an Apify or Crawlee documentation page by its URL.\nUse this after finding a relevant page with the search-apify-docs tool.\n\nUSAGE:\n- Use when you need the complete content of a specific docs page for detailed answers.\n\nUSAGE EXAMPLES:\n- user_input: Fetch https://docs.apify.com/platform/actors/running#builds\n- user_input: Fetch https://docs.apify.com/academy\n- user_input: Fetch https://crawlee.dev/docs/guides/basic-concepts",
+    "description": "Fetch the full content of an Apify or Crawlee documentation page by its URL.\nUse this when the user gives a docs.apify.com or crawlee.dev URL: it returns the page's Markdown source.\nUse this after finding a relevant page with the search-apify-docs tool.\n\nUSAGE:\n- Use when you need the complete content of a specific docs page for detailed answers.\n\nUSAGE EXAMPLES:\n- user_input: Fetch https://docs.apify.com/platform/actors/running#builds\n- user_input: Fetch https://docs.apify.com/academy\n- user_input: Fetch https://crawlee.dev/docs/guides/basic-concepts",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -3488,7 +3488,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -4032,7 +4032,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -4877,7 +4877,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -5095,7 +5095,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -5766,7 +5766,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -5954,7 +5954,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -6799,7 +6799,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -6942,7 +6942,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -7396,7 +7396,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -7653,7 +7653,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -8351,7 +8351,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -8516,7 +8516,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -8902,7 +8902,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -9049,7 +9049,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -9668,7 +9668,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -9865,7 +9865,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -10361,7 +10361,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -10569,7 +10569,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -11089,7 +11089,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -11649,7 +11649,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -12195,7 +12195,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -12357,7 +12357,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -12747,7 +12747,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -12965,7 +12965,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -13457,7 +13457,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -13567,7 +13567,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -14003,7 +14003,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -14120,7 +14120,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -14542,7 +14542,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -14802,7 +14802,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -15476,7 +15476,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -16066,7 +16066,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -16670,7 +16670,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -17195,7 +17195,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -17822,7 +17822,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -18329,7 +18329,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -18828,7 +18828,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -19472,7 +19472,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -19981,7 +19981,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -20489,7 +20489,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -21292,7 +21292,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -21814,7 +21814,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -22419,7 +22419,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -22920,7 +22920,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -23129,7 +23129,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -23789,7 +23789,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -23921,7 +23921,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -24562,7 +24562,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -24800,7 +24800,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -25314,7 +25314,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -25452,7 +25452,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -26023,7 +26023,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -26164,7 +26164,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -26727,7 +26727,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -26891,7 +26891,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -27372,7 +27372,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -27513,7 +27513,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -28005,7 +28005,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -28133,7 +28133,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -28610,7 +28610,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -28741,7 +28741,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -29261,7 +29261,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -29418,14 +29418,14 @@ export default [
         "previousDatasetId": {
           "title": "Previous Reviews Dataset ID (Incremental Baseline)",
           "type": "string",
-          "description": "Optional prior Musinsa Reviews dataset ID (up to 25,000 rows). Grants READ access automatically, tags every review with isNewReview, and skips already-collected reviewIds at $0 when onlyNewReviews is enabled.",
+          "description": "The dataset of your last run of this monitor, unchanged (up to 101,000 rows). Its first row carries every review number the chain has returned, so no review is billed twice. With sort 'new', only reviews you do not have come back, oldest first, read from two days behind your newest one. Grants READ access automatically.",
           "resourceType": "dataset",
           "nullable": true
         },
         "onlyNewReviews": {
           "title": "Only Emit & Bill New Reviews (신규 리뷰만 수집)",
           "type": "boolean",
-          "description": "When previousDatasetId is supplied, filter out already-collected reviewIds before billing ($0 on duplicates) and stop paginating early when sort='new'.\nExample values: true",
+          "description": "With previousDatasetId, skip reviews the chain already returned ($0). Off: return them again, billed, tagged isNewReview=false.\nExample values: true",
           "default": true,
           "examples": [
             true
@@ -29494,7 +29494,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -29887,6 +29887,12 @@ export default [
                             "string",
                             "null"
                           ]
+                        },
+                        "chainState": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
                         }
                       }
                     }
@@ -30059,7 +30065,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
@@ -30183,7 +30189,7 @@ export default [
             "apifyProxyGroups": {
               "title": "Apify Proxy Groups",
               "type": "array",
-              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address. Note that there is a chance of being blocked because of the activity of other users.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world. These IPs are the least likely to be blocked.",
+              "description": "Select specific Apify Proxy groups to use (e.g., RESIDENTIAL, DATACENTER).\n**DATACENTER:**\nThe fastest and cheapest option. It uses datacenters to change your IP address.\n\n**RESIDENTIAL:**\nIP addresses located in homes and offices around the world.",
               "items": {
                 "type": "string",
                 "title": "Proxy group name",
@@ -30697,7 +30703,7 @@ export default [
         },
         "usageNotice": {
           "type": "string",
-          "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+          "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
         }
       },
       "required": [
