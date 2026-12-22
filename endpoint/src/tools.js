@@ -24771,7 +24771,7 @@ export default [
         "previousDatasetId": {
           "title": "Previous Run Dataset (skip reviews you already have)",
           "type": "string",
-          "description": "Optional dataset of an earlier run of this Actor (up to 100,000 rows). Reviews already in it are skipped and not billed. Each product is read down to its first review you already have; new reviews come oldest first, and when more arrived than maxReviewsPerProduct the next run continues from there. Every run's dataset keeps each product's place (up to 2,000 products), so each run's dataset can feed the next. Use the same filters as that run.",
+          "description": "Optional dataset of an earlier run of this Actor (up to 100,000 rows). Reviews already in it are skipped and not billed. Each product continues right after the last review you have, oldest first, and when more arrived than maxReviewsPerProduct the next run goes on from there. Every run's dataset keeps each product's place (up to 2,000 products), so each run's dataset can feed the next. Use the same filters as that run.",
           "resourceType": "dataset",
           "nullable": true
         },
@@ -25055,6 +25055,15 @@ export default [
                             "boolean",
                             "null"
                           ]
+                        },
+                        "foundOnProductIds": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": "string"
+                          }
                         },
                         "isPublished": {
                           "type": [
