@@ -5050,7 +5050,7 @@ export default [
         "previousDatasetId": {
           "title": "Previous Snapshot Dataset ID (Velocity & Rank Diff)",
           "type": "string",
-          "description": "Optional prior run dataset ID (up to 25,000 products). Grants READ access automatically and populates rank_delta, sold_delta, estimated_gmv_delta_usd, price_delta_pct, is_new_entrant, change_type, and alert_reasons.",
+          "description": "Optional prior run dataset ID (up to 25,000 products). Grants READ access automatically and populates rank_delta, sold_delta, estimated_gmv_delta_usd, price_delta_pct, is_new_entrant, change_type, and alert_reasons. For a daily chain pass the last run's dataset unchanged: an onlyMovers or onlyNewEntrants run keeps every product it compared in a $0 first row (BASELINE_KEPT).",
           "resourceType": "dataset",
           "nullable": true
         },
@@ -5574,6 +5574,12 @@ export default [
                         "alert_reasons": {
                           "type": [
                             "array",
+                            "null"
+                          ]
+                        },
+                        "chainState": {
+                          "type": [
+                            "string",
                             "null"
                           ]
                         },
@@ -7555,7 +7561,7 @@ export default [
         "previousDatasetId": {
           "title": "Compare with a previous dataset (직전 데이터셋 비교)",
           "type": "string",
-          "description": "Optional dataset from an earlier run of this Actor, Coupang Search Scraper or Coupang Product Detail Scraper (up to 10,000 rows). Used for the comparison instead of the monitorName snapshot. The run gets read-only access to this dataset.",
+          "description": "Optional dataset from an earlier run of this Actor, Coupang Search Scraper or Coupang Product Detail Scraper (up to 10,000 rows). Used for the comparison instead of the monitorName snapshot. The run gets read-only access to this dataset. For a daily chain pass the last run's dataset unchanged: a change-only run keeps every product it compared in a $0 first row (baseline_kept).",
           "resourceType": "dataset",
           "nullable": true
         },
@@ -8147,6 +8153,12 @@ export default [
                         "lastSeenOrganicRank": {
                           "type": [
                             "integer",
+                            "null"
+                          ]
+                        },
+                        "chainState": {
+                          "type": [
+                            "string",
                             "null"
                           ]
                         },
@@ -23091,7 +23103,7 @@ export default [
         "previousDatasetId": {
           "title": "Previous Dataset ID",
           "type": "string",
-          "description": "Optional prior Apify dataset ID used to annotate new, changed, and unchanged products. Enter an Apify dataset ID, not a URL. Takes precedence over the monitorName snapshot.",
+          "description": "Optional prior Apify dataset ID used to annotate new, changed, and unchanged products. Enter an Apify dataset ID, not a URL. Takes precedence over the monitorName snapshot. For a daily chain pass the last run's dataset unchanged: a change-only run keeps every product it compared in a $0 first row (baseline_kept).",
           "resourceType": "dataset",
           "nullable": true
         },
@@ -23613,6 +23625,12 @@ export default [
                           ]
                         },
                         "message": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "chainState": {
                           "type": [
                             "string",
                             "null"
