@@ -14786,7 +14786,7 @@ export default [
         "previousDatasetId": {
           "title": "Previous Snapshot Dataset ID",
           "type": "string",
-          "description": "Optional Apify Dataset ID from a prior run (up to 10,000 rows). Matches by (entityKey, checkIn) first, then falls back to entityKey for rolling schedules. Adds priceChangeAmount, priceChangePct, isPriceDrop, lowestOtaChanged, and parityStatusChanged.",
+          "description": "Optional Apify Dataset ID of the run before this one, passed on as it is: a full or a change-only dataset (up to 10,000 rows). Matches by (entityKey, checkIn) first, then falls back to entityKey for rolling schedules. Adds priceChangeAmount, priceChangePct, isPriceDrop, lowestOtaChanged, and parityStatusChanged.",
           "resourceType": "dataset",
           "nullable": true,
           "example": "x9y8z7w6v5u4t3s2r"
@@ -14794,7 +14794,7 @@ export default [
         "onlyChanges": {
           "title": "Output & Bill Only Changed / New Hotels",
           "type": "boolean",
-          "description": "Requires previousDatasetId. Emits and bills only hotels that are new or changed in price, lowest OTA, parity status, or availability ($0 on unchanged hotels).",
+          "description": "Requires previousDatasetId. Emits and bills only hotels that are new or changed in price, lowest OTA, parity status, or availability ($0 on unchanged hotels). The dataset works as the next previousDatasetId, also after a run without changes.",
           "default": false
         },
         "proxyConfiguration": {
@@ -15221,6 +15221,18 @@ export default [
                         "unchangedSkipped": {
                           "type": [
                             "integer",
+                            "null"
+                          ]
+                        },
+                        "chainState": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "message": {
+                          "type": [
+                            "string",
                             "null"
                           ]
                         },
