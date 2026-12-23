@@ -24,7 +24,7 @@ GROUPS = [
 # status: "live" (public in the Apify Store) or "launching" (scheduled, not public yet).
 ACTORS = [
     {"slug": "tiktok-shop-products-sellers-api", "group": "ecommerce", "status": "live",
-     "job": "Pull TikTok Shop US products by category, keyword, store or product URL with SKU stock, star split, delivery days and seller quality, plus datasetId chaining and previousDatasetId price/stock/rank change tracking ($2.40/1K Gold).",
+     "job": "Pull TikTok Shop US products by category, keyword or store with price range, units sold, rating and seller quality, plus datasetId chaining and previousDatasetId price/sales/rank change tracking; product pages (SKU stock) are not available right now ($2.40/1K Gold).",
      "query": "tiktok shop", "must": ["tiktok shop", "product"]},
     {"slug": "tiktok-shop-best-sellers-scraper", "group": "ecommerce", "status": "live",
      "job": "Track TikTok Shop US best sellers across 28 categories with estimated GMV, brand_name, FBT badges, datasetId chaining and previousDatasetId rank/sales velocity diffs ($1.80/1K Gold).",

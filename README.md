@@ -73,7 +73,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 
 | Actor | What it does | Main price (Free / Gold tier) | Status |
 |---|---|---|---|
-| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api?fpr=fp2m8h) | Pull TikTok Shop US products by category, keyword, store or product URL with SKU stock, star split, delivery days and seller quality, plus datasetId chaining and previousDatasetId price/stock/rank change tracking ($2.40/1K Gold). | $3.00 Free / $2.40 Gold per 1K (event: TikTok Shop listing product scraped); also TikTok Shop full PDP & seller/SKU detail scraped $6.00 Free / $4.50 Gold per 1K | Live |
+| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api?fpr=fp2m8h) | Pull TikTok Shop US products by category, keyword or store with price range, units sold, rating and seller quality, plus datasetId chaining and previousDatasetId price/sales/rank change tracking; product pages (SKU stock) are not available right now ($2.40/1K Gold). | $3.00 Free / $2.40 Gold per 1K (event: TikTok Shop listing product scraped); also TikTok Shop full PDP & seller/SKU detail scraped $6.00 Free / $4.50 Gold per 1K | Live |
 | [`studio001/tiktok-shop-best-sellers-scraper`](https://apify.com/studio001/tiktok-shop-best-sellers-scraper?fpr=fp2m8h) | Track TikTok Shop US best sellers across 28 categories with estimated GMV, brand_name, FBT badges, datasetId chaining and previousDatasetId rank/sales velocity diffs ($1.80/1K Gold). | $2.50 Free / $1.80 Gold per 1K (event: TikTok Shop best seller product ranked) | Live |
 | [`studio001/tiktok-shop-seller-store-scraper`](https://apify.com/studio001/tiktok-shop-seller-store-scraper?fpr=fp2m8h) | Audit TikTok Shop US seller stores: shop sales, followers, rating, official badge, feedback and reply rates, and the top 50 best sellers with store rank, plus seller-ID chaining and previousDatasetId change tracking ($1.80/1K Gold). | $2.50 Free / $1.80 Gold per 1K (event: TikTok Shop store product scraped); also TikTok Shop store product enriched with PDP SKU & stock $5.00 Free / $3.80 Gold per 1K | Live |
 | [`studio001/oliveyoung-global-kr-beauty-api`](https://apify.com/studio001/oliveyoung-global-kr-beauty-api?fpr=fp2m8h) | Track Olive Young (Global and Korea) beauty products, prices and best-seller rankings. | $0.99 Free / $0.79 Gold per 1K (event: Olive Young product or keyword extracted) | Live |
@@ -134,7 +134,7 @@ It returns the input schema and the charged events. Reading Actor details costs 
 | [`studio001/google-flights-scraper`](https://apify.com/studio001/google-flights-scraper?fpr=fp2m8h) | Extract real-time Google Flights fares, airlines, flight numbers, stops, layovers, durations, CO2 emissions & booking tokens at $0 proxy cost. | $0.99 Free / $0.70 Gold per 1K (event: Google Flights itinerary scraped) | Live |
 | [`studio001/booking-reviews-scraper`](https://apify.com/studio001/booking-reviews-scraper?fpr=fp2m8h) | Extract verified Booking.com hotel reviews with pros/cons text, 1-10 guest scores, room type, stay dates & hotel replies (zero add-ons). | $1.40 Free / $0.95 Gold per 1K (event: Booking.com review extracted) | Live |
 
-_Prices read live from the Apify Store API at 2026-12-23T01:33:29Z (UTC). The Store page is the source of truth._
+_Prices read live from the Apify Store API at 2026-12-23T16:14:44Z (UTC). The Store page is the source of truth._
 <!-- ACTOR-TABLE:END -->
 
 ## Glama MCP Directory

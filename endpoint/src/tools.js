@@ -188,7 +188,7 @@ export default [
                   },
                   "eventDescriptionsNote": {
                     "type": "string",
-                    "description": "Note explaining that event descriptions were omitted and full details are available via fetch-actor-details"
+                    "description": "Note explaining that event descriptions were omitted"
                   }
                 },
                 "required": [
@@ -604,7 +604,7 @@ export default [
                 },
                 "eventDescriptionsNote": {
                   "type": "string",
-                  "description": "Note explaining that event descriptions were omitted and full details are available via fetch-actor-details"
+                  "description": "Note explaining that event descriptions were omitted"
                 }
               },
               "required": [
@@ -3843,10 +3843,10 @@ export default [
   {
     "name": "studio001--tiktok-shop-products-sellers-api",
     "title": "studio001/tiktok-shop-products-sellers-api",
-    "description": "This tool calls the Actor \"studio001/tiktok-shop-products-sellers-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Scrape TikTok Shop US products from categories, keywords, seller stores, or product URLs: price, units sold, rating, SKU stock, star split, delivery days, and seller quality. Chain IDs from other datasets and track price, stock, sales, and rank changes; unchanged rows can cost $0. $2.40/1K Gold.",
+    "description": "This tool calls the Actor \"studio001/tiktok-shop-products-sellers-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Scrape TikTok Shop US products from categories, keywords, or seller stores: price, units sold, rating, shipping badges, and seller quality. Chain IDs from other datasets and track price, sales, and rank changes; unchanged rows can cost $0. $2.40/1K Gold.",
     "inputSchema": {
-      "title": "TikTok Shop Products, Sellers & Product Details Input",
-      "description": "Scrape TikTok Shop US products from categories, search keywords, seller stores, or product URLs. Chain IDs from another dataset and compare against a previous run to get price, stock, sales, and rank changes.",
+      "title": "TikTok Shop Products & Sellers Input",
+      "description": "Scrape TikTok Shop US products from categories, search keywords, or seller stores. Chain IDs from another dataset and compare against a previous run to get price, sales, and rank changes.",
       "type": "object",
       "properties": {
         "categoryUrls": {
@@ -3898,9 +3898,9 @@ export default [
           "default": []
         },
         "productUrls": {
-          "title": "Product URLs or product IDs",
+          "title": "Product URLs or product IDs (not available now)",
           "type": "array",
-          "description": "TikTok Shop product page URLs or 19-digit product IDs. Returns SKU variants, stock, star split, delivery days, and seller quality scores.",
+          "description": "Not available right now: TikTok answers product pages with a bot check. Product URLs and 19-digit product IDs return $0 error rows. Use keywords, stores, or categories.",
           "items": {
             "type": "string"
           },
@@ -3927,9 +3927,9 @@ export default [
           ]
         },
         "includeProductDetails": {
-          "title": "Open each product page (SKUs, stock, reviews)",
+          "title": "Open each product page (not available now)",
           "type": "boolean",
-          "description": "For category, keyword, or store runs, fetches each product's page for SKU variants, stock, star split, delivery days, and seller quality. Billed at the product-detail rate.",
+          "description": "Not available right now: TikTok answers product pages with a bot check. With this on you get the list row at the list price, without SKU variants, stock, star split, or delivery days.",
           "default": false
         },
         "minSoldCount": {
@@ -3950,7 +3950,7 @@ export default [
         "inputDatasetId": {
           "title": "Input dataset ID (chain from another run)",
           "type": "string",
-          "description": "Apify dataset whose rows contain product_id, product URLs, seller_id, store URLs, category_id, or query fields (up to 1,000 rows), e.g. the output of TikTok Shop Top Products. Product IDs are opened as product pages.",
+          "description": "Apify dataset whose rows contain product_id, product URLs, seller_id, store URLs, category_id, or query fields (up to 1,000 rows), e.g. the output of TikTok Shop Top Products with mode set to store. On auto, rows with a product ID are read as product pages, which return nothing right now.",
           "resourceType": "dataset",
           "nullable": true
         },
@@ -3972,14 +3972,14 @@ export default [
         "previousDatasetId": {
           "title": "Previous run dataset ID (track changes)",
           "type": "string",
-          "description": "Dataset from an earlier run of this Actor (up to 25,000 rows). Each product gets change_type (new, changed, unchanged), price, sold, rating, review, stock, and position deltas, and alert_reasons.",
+          "description": "Dataset from an earlier run of this Actor (up to 25,000 rows). Each product gets change_type (new, changed, unchanged), price, sold, rating, review, and position deltas, and alert_reasons. For a daily chain pass the last run's dataset unchanged, also when it only lists changes: its $0 chain_state row holds every product returned so far.",
           "resourceType": "dataset",
           "nullable": true
         },
         "alertOn": {
           "title": "What counts as a change",
           "type": "string",
-          "description": "Which differences from the previous run mark a product as changed.\nExample values: \"any\"",
+          "description": "Which differences from the previous run mark a product as changed. price_stock compares the price only while product pages are not available.\nExample values: \"any\"",
           "enum": [
             "any",
             "price_stock",
@@ -4000,7 +4000,7 @@ export default [
         "onlyChanged": {
           "title": "Only return and bill changed products",
           "type": "boolean",
-          "description": "With a previous run dataset, unchanged products are skipped and cost $0. If nothing changed you get one $0 NO_CHANGES row.",
+          "description": "With a previous run dataset, unchanged products are skipped and cost $0. If nothing changed you get a $0 NO_CHANGES row.",
           "default": false
         },
         "maxConcurrency": {
@@ -4697,6 +4697,12 @@ export default [
                         "alert_reasons": {
                           "type": [
                             "array",
+                            "null"
+                          ]
+                        },
+                        "chainState": {
+                          "type": [
+                            "string",
                             "null"
                           ]
                         },
@@ -5832,9 +5838,9 @@ export default [
           ]
         },
         "includeSkuDetails": {
-          "title": "Open each product page (SKUs, stock, reviews)",
+          "title": "Open each product page (not available now)",
           "type": "boolean",
-          "description": "Fetches each store product's page for SKU variants, stock, stock status, star split, delivery days, and review samples. Billed at the store-pdp-enriched rate.",
+          "description": "Not available right now: TikTok answers product pages with a bot check. With this on you get the store row at the store-row price, without SKU variants, stock, star split, or delivery days.",
           "default": false
         },
         "sortBy": {
@@ -5900,14 +5906,14 @@ export default [
         "previousDatasetId": {
           "title": "Previous run dataset ID (track changes)",
           "type": "string",
-          "description": "Dataset from an earlier run of this Actor (up to 25,000 rows). Each product gets change_type (new, changed, unchanged), price, sold, rating, review, stock, and store_position deltas, and alert_reasons.",
+          "description": "Dataset from an earlier run of this Actor (up to 25,000 rows). Each product gets change_type (new, changed, unchanged), price, sold, rating, review, and store_position deltas, and alert_reasons. For a daily chain pass the last run's dataset unchanged, also when it only lists changes: its $0 chain_state row holds every product returned so far.",
           "resourceType": "dataset",
           "nullable": true
         },
         "alertOn": {
           "title": "What counts as a change",
           "type": "string",
-          "description": "Which differences from the previous run mark a product as changed.\nExample values: \"any\"",
+          "description": "Which differences from the previous run mark a product as changed. price_stock compares the price only while product pages are not available.\nExample values: \"any\"",
           "enum": [
             "any",
             "price_stock",
@@ -5928,7 +5934,7 @@ export default [
         "onlyChanged": {
           "title": "Only return and bill changed products",
           "type": "boolean",
-          "description": "With a previous run dataset, unchanged products are skipped and cost $0. If nothing changed you get one $0 NO_CHANGES row.",
+          "description": "With a previous run dataset, unchanged products are skipped and cost $0. If nothing changed you get a $0 NO_CHANGES row.",
           "default": false
         },
         "maxConcurrency": {
@@ -6625,6 +6631,12 @@ export default [
                         "alert_reasons": {
                           "type": [
                             "array",
+                            "null"
+                          ]
+                        },
+                        "chainState": {
+                          "type": [
+                            "string",
                             "null"
                           ]
                         },

@@ -10,16 +10,16 @@
     {
       "name": "apify-tiktok-shop-winning-products",
       "type": "skill-md",
-      "description": "Find winning TikTok Shop US products and audit the sellers behind them with three Apify Actors. studio001/tiktok-shop-best-sellers-scraper ranks best sellers per category or keyword with sold_count, estimated_gmv_usd and a sales_velocity_tier. studio001/tiktok-shop-products-sellers-api searches by keyword or pulls one product page with SKUs, stock and review samples. studio001/tiktok-shop-seller-store-scraper audits a seller storefront: shop_sold_count, followers, rating and the catalog. Use when the user asks for TikTok Shop winning products, best sellers in a category, product research for dropshipping or Amazon-to-TikTok sourcing, what sells in a niche, TikTok Shop GMV estimates, a competitor's TikTok Shop store, a seller's catalog and pricing, SKU stock checks, or a weekly TikTok Shop trend watch. US storefront only, public data, no login. All three routed Actors are built by this skill's author (see Disclosure).",
+      "description": "Find winning TikTok Shop US products and audit the sellers behind them with three Apify Actors. studio001/tiktok-shop-best-sellers-scraper ranks best sellers per category or keyword with sold_count, estimated_gmv_usd and a sales_velocity_tier. studio001/tiktok-shop-products-sellers-api searches by keyword, category or store. studio001/tiktok-shop-seller-store-scraper audits a seller storefront: shop_sold_count, followers, rating and the catalog. Use when the user asks for TikTok Shop winning products, best sellers in a category, product research for dropshipping or Amazon-to-TikTok sourcing, what sells in a niche, TikTok Shop GMV estimates, a competitor's TikTok Shop store, a seller's catalog and pricing, or a weekly TikTok Shop trend watch. US storefront only, public data, no login. All three routed Actors are built by this skill's author (see Disclosure).",
       "url": "https://raw.githubusercontent.com/studio001inc/studio001-agent-tools/main/skills/apify-tiktok-shop-winning-products/SKILL.md",
       "repositoryUrl": "https://github.com/studio001inc/studio001-agent-tools/blob/main/skills/apify-tiktok-shop-winning-products/SKILL.md",
-      "digest": "sha256:c5edbff57df93830a68b2ec678745c3bd857e7c651a4d49265c74ef5917e352e"
+      "digest": "sha256:12db0bc8542135cbe48af9ac20300c5ac3fe704c5310779acae6d5b63f618e51"
     }
   ],
   "catalog": {
     "name": "Studio 001 Apify Agent Tools",
     "serverName": "dev.studio001/agent-tools",
-    "version": "2.0.17",
+    "version": "2.0.18",
     "toolCount": 40,
     "liveToolCount": 40,
     "llmsTxt": "https://studio001.dev/llms.txt",

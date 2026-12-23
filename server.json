@@ -3,7 +3,7 @@
   "name": "io.github.studio001inc/studio001-agent-tools",
   "title": "Studio 001 Apify Agent Tools",
   "description": "40 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B leads, ads, travel, RAG.",
-  "version": "2.0.17",
+  "version": "2.0.18",
   "websiteUrl": "https://studio001.dev/",
   "icons": [
     {
