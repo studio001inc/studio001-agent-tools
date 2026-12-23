@@ -21866,7 +21866,7 @@ export default [
   {
     "name": "studio001--musinsa-kr-fashion-ranking-api",
     "title": "studio001/musinsa-kr-fashion-ranking-api",
-    "description": "This tool calls the Actor \"studio001/musinsa-kr-fashion-ranking-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Musinsa Korea live fashion product rankings API at 256MB RAM (Platform costs included) extracting top ranked apparel/shoes, brand names, KRW sale prices, discount ratios, live viewer counts, categories & MCP.",
+    "description": "This tool calls the Actor \"studio001/musinsa-kr-fashion-ranking-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Get Musinsa (무신사) best-seller rankings by category, gender, and period: rank, brand, product, KRW price, discount, review count, and live viewers. Up to 500 products per category. $0.44 per 1,000 products, $0.30 on Gold, $0 when nothing comes back.",
     "inputSchema": {
       "title": "Musinsa Korea Fashion Ranking & Catalog API Input",
       "type": "object",
@@ -21874,14 +21874,14 @@ export default [
         "categories": {
           "title": "Ranking Category Codes",
           "type": "array",
-          "description": "List of Musinsa category codes (e.g. \"000\" All, \"001\" Tops, \"002\" Outerwear, \"003\" Pants, \"103\" Shoes, \"004\" Bags, \"104\" Beauty, \"100\" One-piece/Skirts, \"120\" Hats) or 2-depth subcategory codes (e.g. \"001004\" Hoodies) or friendly names (\"tops\", \"shoes\", \"전체\", \"상의\"). Overlapping items are deduplicated by musinsa:{categoryCode}:{gender}:{id} before billing.\nExample values: [\"000\",\"001\"]",
+          "description": "Musinsa category codes, for example \"000\" all, \"001\" tops, \"002\" outerwear, \"003\" pants, \"103\" shoes, \"004\" bags, \"104\" beauty, \"100\" dresses and skirts, \"120\" hats. Subcategory codes (\"001004\" hoodies) and names (\"tops\", \"shoes\", \"전체\", \"상의\") work too. A category listed twice is read and charged once.\nExample values: [\"000\",\"001\"]",
           "default": [
             "000",
             "001"
           ],
           "items": {
             "title": "Ranking Category Codes",
-            "description": "List of Musinsa category codes (e.g. \"000\" All, \"001\" Tops, \"002\" Outerwear, \"003\" Pants, \"103\" Shoes, \"004\" Bags, \"104\" Beauty, \"100\" One-piece/Skirts, \"120\" Hats) or 2-depth subcategory codes (e.g. \"001004\" Hoodies) or friendly names (\"tops\", \"shoes\", \"전체\", \"상의\"). Overlapping items are deduplicated by musinsa:{categoryCode}:{gender}:{id} before billing.",
+            "description": "Musinsa category codes, for example \"000\" all, \"001\" tops, \"002\" outerwear, \"003\" pants, \"103\" shoes, \"004\" bags, \"104\" beauty, \"100\" dresses and skirts, \"120\" hats. Subcategory codes (\"001004\" hoodies) and names (\"tops\", \"shoes\", \"전체\", \"상의\") work too. A category listed twice is read and charged once.",
             "type": "string"
           },
           "examples": [
@@ -21892,16 +21892,16 @@ export default [
         "storeCode": {
           "title": "Musinsa Store Code",
           "type": "string",
-          "description": "Target Musinsa storefront code for TAB_OUTLINED discovery and ranking sections (verified: \"musinsa\", \"boutique\", \"player\", \"beauty\", \"kids\", \"outlet\").\nExample values: \"musinsa\"",
+          "description": "Which Musinsa store to rank: \"musinsa\" (main), \"boutique\", \"player\", \"beauty\", \"kids\", or \"outlet\".\nExample values: \"musinsa\"",
           "default": "musinsa",
           "examples": [
             "musinsa"
           ]
         },
         "gender": {
-          "title": "Gender Filter (gf)",
+          "title": "Gender",
           "type": "string",
-          "description": "Musinsa gender ranking filter (QUERY_UPDATEDAT gf parameter): \"A\" (All Genders / 전체), \"M\" (Men / 남성), or \"F\" (Women / 여성).\nExample values: \"A\"",
+          "description": "Whose ranking to return: \"A\" all (전체), \"M\" men (남성), or \"F\" women (여성).\nExample values: \"A\"",
           "enum": [
             "A",
             "M",
@@ -21920,7 +21920,7 @@ export default [
         "period": {
           "title": "Ranking Period",
           "type": "string",
-          "description": "Musinsa ranking aggregation window: \"REALTIME\" (실시간), \"DAILY\" (1일), \"WEEKLY\" (1주), or \"MONTHLY\" (1개월).\nExample values: \"REALTIME\"",
+          "description": "Period the ranking covers: \"REALTIME\" (실시간), \"DAILY\" (1일), \"WEEKLY\" (1주), or \"MONTHLY\" (1개월).\nExample values: \"REALTIME\"",
           "enum": [
             "REALTIME",
             "DAILY",
@@ -21941,13 +21941,13 @@ export default [
         "sectionId": {
           "title": "Section ID Override (Optional)",
           "type": "string",
-          "description": "Optional Musinsa ranking sectionId override (e.g. \"200\" for New/default on musinsa, \"199\" for Overall All-Time, \"201\" for Soaring). Leave empty to use the store's live TAB_OUTLINED default.",
+          "description": "Another ranking list on the main store: \"200\" new (default), \"199\" overall, \"201\" rising. Leave empty for the store's default list.",
           "default": ""
         },
         "maxProductsPerCategory": {
           "title": "Max Products Per Category",
           "type": "integer",
-          "description": "Maximum ranked products to extract per category (automatically paginates via link.next across 101-102 items/page, 1-500).\nExample values: 20",
+          "description": "Ranked products to return per category, 1 to 500.\nExample values: 20",
           "default": 20,
           "minimum": 1,
           "maximum": 500,
@@ -21958,7 +21958,7 @@ export default [
         "maxConcurrency": {
           "title": "Max Concurrent Requests",
           "type": "integer",
-          "description": "Polite HTTP concurrency semaphore across api.musinsa.com section requests (bounded 1-8).\nExample values: 3",
+          "description": "Categories read at the same time, 1 to 8.\nExample values: 3",
           "default": 3,
           "minimum": 1,
           "maximum": 8,
@@ -21969,7 +21969,7 @@ export default [
         "maxTotalChargeUsd": {
           "title": "Max Total Charge (USD)",
           "type": "number",
-          "description": "Optional hard Pay-Per-Event spending cap in USD for this run. Billing halts immediately before exceeding this ceiling.",
+          "description": "Optional spending cap for this run in USD. The run stops charging before it passes this amount.",
           "minimum": 0
         },
         "waitSecs": {
@@ -26093,10 +26093,10 @@ export default [
   {
     "name": "studio001--trustpilot-reviews-scraper",
     "title": "studio001/trustpilot-reviews-scraper",
-    "description": "This tool calls the Actor \"studio001/trustpilot-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser Trustpilot company reviews & ratings scraper: extract full review text, star ratings, verified badges, company replies, reviewer metadata & TrustScore ($0.79/1K Gold, $0 on blocked/empty). Works in MCP clients via mcp.apify.com.",
+    "description": "This tool calls the Actor \"studio001/trustpilot-reviews-scraper\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Get the newest Trustpilot reviews of any company: rating, full text, date, verified status, company reply and TrustScore. Up to 200 reviews per company. $0.45 per 1,000 reviews, $0.38 on Gold, $0 when a company is not found or no review matches.",
     "inputSchema": {
       "title": "Trustpilot Reviews Scraper Input",
-      "description": "Zero-browser Trustpilot reviews & TrustScore extractor. Enter company domains or full Trustpilot review URLs and click Start — business metadata and company replies are included at $0 extra add-on cost.",
+      "description": "Enter company domains or Trustpilot review URLs and click Start. Each review comes with the company reply and TrustScore at no extra charge. Up to 200 reviews per company.",
       "type": "object",
       "required": [],
       "properties": {
@@ -26123,10 +26123,10 @@ export default [
         "maxReviewsPerDomain": {
           "title": "Max Reviews Per Domain",
           "type": "integer",
-          "description": "Maximum number of Trustpilot reviews to extract per company domain (Trustpilot paginates 20 reviews per page; up to 1,000 reviews per domain).\nExample values: 20",
+          "description": "Reviews to return per company, up to 200. Trustpilot shows 10 public pages of 20 reviews for each company and filter, and this Actor does not go past them.\nExample values: 20",
           "default": 20,
           "minimum": 1,
-          "maximum": 1000,
+          "maximum": 200,
           "unit": "reviews",
           "examples": [
             20
@@ -26189,7 +26189,7 @@ export default [
         "proxyConfiguration": {
           "title": "Proxy Configuration",
           "type": "object",
-          "description": "Apify Proxy configuration. Apify Web Unblocker (UNBLOCKER) is pre-configured by default for zero-browser AWS WAF-safe Trustpilot extraction (conflicting country flags are auto-stripped).\nExample values: {\"useApifyProxy\":true,\"apifyProxyGroups\":[\"UNBLOCKER\"]}",
+          "description": "Leave the preset as it is. Other proxy settings usually return no reviews.\nExample values: {\"useApifyProxy\":true,\"apifyProxyGroups\":[\"UNBLOCKER\"]}",
           "default": {
             "useApifyProxy": true,
             "apifyProxyGroups": [
