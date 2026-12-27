@@ -11709,10 +11709,10 @@ export default [
         "boards": {
           "title": "ATS Career Boards or URLs",
           "type": "array",
-          "description": "**REQUIRED** List of board specifiers (e.g. \"greenhouse:stripe\", \"lever:spotify\", \"ashby:openai\") or full URLs (\"https://boards.greenhouse.io/stripe\", \"https://jobs.lever.co/spotify\", \"https://jobs.ashbyhq.com/openai\").\nExample values: [\"greenhouse:stripe\",\"ashby:openai\"]",
+          "description": "**REQUIRED** List of board specifiers (e.g. \"greenhouse:stripe\", \"lever:palantir\", \"ashby:openai\") or full URLs (\"https://boards.greenhouse.io/stripe\", \"https://jobs.lever.co/palantir\", \"https://jobs.ashbyhq.com/openai\").\nExample values: [\"greenhouse:stripe\",\"ashby:openai\"]",
           "items": {
             "title": "ATS Career Boards or URLs",
-            "description": "**REQUIRED** List of board specifiers (e.g. \"greenhouse:stripe\", \"lever:spotify\", \"ashby:openai\") or full URLs (\"https://boards.greenhouse.io/stripe\", \"https://jobs.lever.co/spotify\", \"https://jobs.ashbyhq.com/openai\").",
+            "description": "**REQUIRED** List of board specifiers (e.g. \"greenhouse:stripe\", \"lever:palantir\", \"ashby:openai\") or full URLs (\"https://boards.greenhouse.io/stripe\", \"https://jobs.lever.co/palantir\", \"https://jobs.ashbyhq.com/openai\").",
             "type": "string"
           },
           "examples": [
@@ -17886,18 +17886,18 @@ export default [
   {
     "name": "studio001--enterprise-ats-workday-smartrecruiters-api",
     "title": "studio001/enterprise-ats-workday-smartrecruiters-api",
-    "description": "This tool calls the Actor \"studio001/enterprise-ats-workday-smartrecruiters-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: No-login, $0-proxy enterprise ATS job board API ($1.20/1K Gold) querying official JSON endpoints for Workday CXS, SmartRecruiters & Workable v3. Supports shorthand & full career URLs (auto-strips locales), incremental crons & remote/keyword filters. Works in MCP clients via mcp.apify.com.",
+    "description": "This tool calls the Actor \"studio001/enterprise-ats-workday-smartrecruiters-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: SmartRecruiters and Workable job boards as clean JSON from their public APIs. Pass a company or career URL, filter by keyword, location, remote or last N hours. $1.20/1K Gold, no login, no proxy. Workday boards are accepted but often refused, at $0 per job. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
-      "title": "Enterprise ATS Jobs API Input (Workday, SmartRecruiters & Workable)",
+      "title": "Enterprise ATS Jobs Input (SmartRecruiters, Workable & Workday)",
       "type": "object",
       "properties": {
         "boards": {
           "title": "Enterprise ATS Boards or Career URLs",
           "type": "array",
-          "description": "**REQUIRED** List of board specifiers (e.g. \"smartrecruiters:BoschGroup\", \"workday:adobe:wd5:external_experienced\", \"workable:blueground\") or full URLs (\"https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced\", \"https://jobs.smartrecruiters.com/BoschGroup\", \"https://apply.workable.com/blueground\").\nExample values: [\"smartrecruiters:BoschGroup\",\"workable:blueground\"]",
+          "description": "**REQUIRED** List of boards, e.g. \"smartrecruiters:BoschGroup\", \"workable:blueground\", or full URLs (\"https://jobs.smartrecruiters.com/BoschGroup\", \"https://apply.workable.com/blueground\"). Workday (\"workday:adobe:wd5:external_experienced\" or the career URL) often answers HTTP 429: on December 27, 2026, 3 of 10 Workday boards returned jobs. A refused board adds one \"rate_limited\" row and no job charge.\nExample values: [\"smartrecruiters:BoschGroup\",\"workable:blueground\"]",
           "items": {
             "title": "Enterprise ATS Boards or Career URLs",
-            "description": "**REQUIRED** List of board specifiers (e.g. \"smartrecruiters:BoschGroup\", \"workday:adobe:wd5:external_experienced\", \"workable:blueground\") or full URLs (\"https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced\", \"https://jobs.smartrecruiters.com/BoschGroup\", \"https://apply.workable.com/blueground\").",
+            "description": "**REQUIRED** List of boards, e.g. \"smartrecruiters:BoschGroup\", \"workable:blueground\", or full URLs (\"https://jobs.smartrecruiters.com/BoschGroup\", \"https://apply.workable.com/blueground\"). Workday (\"workday:adobe:wd5:external_experienced\" or the career URL) often answers HTTP 429: on December 27, 2026, 3 of 10 Workday boards returned jobs. A refused board adds one \"rate_limited\" row and no job charge.",
             "type": "string"
           },
           "examples": [
@@ -21356,9 +21356,9 @@ export default [
   {
     "name": "studio001--saramin-wanted-korea-jobs-api",
     "title": "studio001/saramin-wanted-korea-jobs-api",
-    "description": "This tool calls the Actor \"studio001/saramin-wanted-korea-jobs-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Zero-browser, $0-proxy Korean hiring intelligence querying Wanted Korea REST v4 JSON & Saramin Korea public search SSR with pre-billing deduplication. Works in MCP clients via mcp.apify.com.",
+    "description": "This tool calls the Actor \"studio001/saramin-wanted-korea-jobs-api\" and retrieves its output results.\nUse this tool instead of the \"call-actor\" if user requests this specific Actor.\nActor description: Open jobs from Wanted (원티드), Korea's tech and startup job board, as clean JSON from its public API. Search in Korean or English, no duplicates. $1.20/1K Gold, no login, no proxy. Saramin (사람인) can be selected but does not answer on Apify now, at $0 per job. Works in MCP clients via mcp.apify.com.",
     "inputSchema": {
-      "title": "Saramin & Wanted Korea Jobs Intel API Input",
+      "title": "Wanted Korea Jobs Input (원티드 채용공고)",
       "type": "object",
       "properties": {
         "queries": {
@@ -21379,13 +21379,13 @@ export default [
         "sources": {
           "title": "Job Board Sources",
           "type": "array",
-          "description": "Enabled Korean job boards: \"wanted\" (fast Wanted Korea REST v4 JSON API, default), \"saramin\" (Saramin Korea public SSR search), or both (\"both\" expands to [\"wanted\", \"saramin\"]). Empty/no-match queries resolve cleanly at $0 item charge.\nExample values: [\"wanted\"]",
+          "description": "\"wanted\" (default) reads Wanted's JSON API. \"saramin\" (사람인) can be selected but does not answer on Apify now: on December 27, 2026, all 10 Saramin searches timed out. Adding it takes about 50 seconds longer for every keyword and returns Wanted jobs only. No job charge for a failed source.\nExample values: [\"wanted\"]",
           "default": [
             "wanted"
           ],
           "items": {
             "title": "Job Board Sources",
-            "description": "Enabled Korean job boards: \"wanted\" (fast Wanted Korea REST v4 JSON API, default), \"saramin\" (Saramin Korea public SSR search), or both (\"both\" expands to [\"wanted\", \"saramin\"]). Empty/no-match queries resolve cleanly at $0 item charge.",
+            "description": "\"wanted\" (default) reads Wanted's JSON API. \"saramin\" (사람인) can be selected but does not answer on Apify now: on December 27, 2026, all 10 Saramin searches timed out. Adding it takes about 50 seconds longer for every keyword and returns Wanted jobs only. No job charge for a failed source.",
             "type": "string"
           },
           "examples": [
